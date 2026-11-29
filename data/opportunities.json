@@ -24498,7 +24498,12 @@
     "source_name": "www.si.com",
     "source_url": "https://www.si.com/soccer/best-players-available-free-transfers-summer-2026-ranked",
     "discovered_at": "2026-09-21T12:28:38.789633",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq"
+    },
+    "tm_enriched": false
   },
   {
     "id": "86bc7d6332a8368a99dfbf6b6f9072fb",
@@ -32762,15 +32767,118 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "ea942790f846ed0d5c11282a00b2e476",
-    "player_name": "Di Gregorio",
+    "id": "9814dafae0789bfe8fff3709f9da28f8",
+    "player_name": "Paolo Sammarco",
     "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "D'altronde, che il numero uno fosse un ruolo che i dirigenti bianconeri avevano deciso di rinforzare nell'estate del 2026 si era capito già nei mesi scorsi, quando si è provato a sondare la disponibilità di Mike Maignan di trasferirsi alla Continassa a parametro zero. Il recente rinnovo del francese col Milan, però, impone ora di percorrere altre strade. E, nell'attesa di capire se nelle casse juventine entreranno i 60 milioni garantiti dalla partecipazione alla prossima Champions League, si scandaglia il mercato alla ricerca di occasioni. Se il budget di Comolli in estate fosse risicato, ecco che la pista principale porterebbe a Liverpool, da quel 33enne brasiliano con un passato nella Roma... di Spalletti. Alisson, infatti, era il portiere di coppa dell'ultima avventura in giallorosso [...] ## Il brasiliano, in scadenza nel 2027 con il Liverpool, garantirebbe affidabilità e, soprattutto, esperienza. E ha già lavorato con Spalletti a Roma\n\nTu chiamale se vuoi, occasioni. Alle prese con quella che potrebbe essere una vera rivoluzione tra i pali nella prossima estate (con Di Gregorio sotto esame dopo i recenti errori, Perin che vorrebbe tornare a giocare titolare e Pinsoglio che pensa al ritiro), la Juve guarda soprattutto alla Premier League. E, oltre a Vicario, mette gli occhi pure su Alisson Becker, portiere del Liverpool con il contratto in scadenza nel 2027.\n\n## juve, si apre la pista alisson\n\n—",
-    "ob1_score": 66,
-    "source_name": "www.gazzetta.it",
-    "source_url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/24-02-2026/juve-vicario-e-alisson-per-il-dopo-di-gregorio.shtml",
-    "discovered_at": "2026-11-29T06:33:51.864572",
+    "opportunity_type": "talento",
+    "description": "Tecnico del Lumezzane commenta il pareggio 2-2",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450058",
+    "discovered_at": "2026-11-29T20:09:58.755315",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "f1faf16c4d0514c710ed02aaefe1b107",
+    "player_name": "Alberto Colombo",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Tecnico del Monopoli soddisfatto per la vittoria all'Arechi",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450059",
+    "discovered_at": "2026-11-29T20:09:58.755752",
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/alberto-colombo/profil/spieler/22236",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/alberto-colombo/profil/spieler/22236"
+    },
+    "tm_enriched": false
+  },
+  {
+    "id": "c1b08fd22a48d894ec42d1a63905c63e",
+    "player_name": "Simone Banchieri",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Tecnico del Renate elogiato per la terza vittoria recente",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450115",
+    "discovered_at": "2026-11-29T20:09:58.755956",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "2155faa2b58925fc8a9e82cae712fbf1",
+    "player_name": "Destiny Egharevba",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Attaccante citato nel match report",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450110",
+    "discovered_at": "2026-11-29T20:09:58.756185",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "7fc7b8af38e306bec2fe9d69626ce648",
+    "player_name": "Della Morte",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Citato nella risposta del Bari",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450105",
+    "discovered_at": "2026-11-29T20:09:58.756388",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "0086ac4d8830e9fe591b4d3b92d667b2",
+    "player_name": "Ismael Cajazzo",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "primo gol in Serie B per Ismael Cajazzo",
+    "ob1_score": 65,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460640",
+    "discovered_at": "2026-11-29T20:09:58.756582",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "4fb98a1146ed66735636a3a56edf8131",
+    "player_name": "Roberto Musso",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Roberto Musso citato in intervista a Cittadella",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460629",
+    "discovered_at": "2026-11-29T20:09:58.756772",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "cab8a2b8ea39353aa9ef1ffe384a9c14",
+    "player_name": "Daniele Bonera",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Daniele Bonera menzionato nella sfida Cittadella vs Pro Vercelli",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460629",
+    "discovered_at": "2026-11-29T20:09:58.756963",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "94354023f4e80fcae40212a0fde02688",
+    "player_name": "Emilio Longo",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Emilio Longo analizza il pareggio di Catania",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460637",
+    "discovered_at": "2026-11-29T20:09:58.757192",
     "league_id": "italy_serie_c_d"
   }
 ]
