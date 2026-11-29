@@ -21682,7 +21682,14 @@
     "source_name": "www.tuttomercatoweb.com",
     "source_url": "https://www.tuttomercatoweb.com/redazione/camillo-demichelis-1104",
     "discovered_at": "2026-09-07T21:22:35.631122",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:unknown",
+    "tm_url": "https://www.transfermarkt.it/martin-demichelis/profil/spieler/2963",
+    "player_profile": {
+      "enrichment_source": "Enrichment:unknown",
+      "tm_url": "https://www.transfermarkt.it/martin-demichelis/profil/spieler/2963"
+    },
+    "tm_enriched": false
   },
   {
     "id": "0559db0a96468392c142449fa5376b4c",
@@ -32743,18 +32750,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "f0a829788b1f466cffeaa8a30d19f4e3",
-    "player_name": "Manuel Iori",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Citato in articolo su Novara, Iori",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450030",
-    "discovered_at": "2026-11-28T19:44:35.930344",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "3a12803118c4555497cfb2a4a082ad2c",
     "player_name": "Alessandro Raimo",
     "region": "ITALY",
@@ -32764,6 +32759,18 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450022",
     "discovered_at": "2026-11-28T19:44:35.930802",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "ea942790f846ed0d5c11282a00b2e476",
+    "player_name": "Di Gregorio",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "D'altronde, che il numero uno fosse un ruolo che i dirigenti bianconeri avevano deciso di rinforzare nell'estate del 2026 si era capito già nei mesi scorsi, quando si è provato a sondare la disponibilità di Mike Maignan di trasferirsi alla Continassa a parametro zero. Il recente rinnovo del francese col Milan, però, impone ora di percorrere altre strade. E, nell'attesa di capire se nelle casse juventine entreranno i 60 milioni garantiti dalla partecipazione alla prossima Champions League, si scandaglia il mercato alla ricerca di occasioni. Se il budget di Comolli in estate fosse risicato, ecco che la pista principale porterebbe a Liverpool, da quel 33enne brasiliano con un passato nella Roma... di Spalletti. Alisson, infatti, era il portiere di coppa dell'ultima avventura in giallorosso [...] ## Il brasiliano, in scadenza nel 2027 con il Liverpool, garantirebbe affidabilità e, soprattutto, esperienza. E ha già lavorato con Spalletti a Roma\n\nTu chiamale se vuoi, occasioni. Alle prese con quella che potrebbe essere una vera rivoluzione tra i pali nella prossima estate (con Di Gregorio sotto esame dopo i recenti errori, Perin che vorrebbe tornare a giocare titolare e Pinsoglio che pensa al ritiro), la Juve guarda soprattutto alla Premier League. E, oltre a Vicario, mette gli occhi pure su Alisson Becker, portiere del Liverpool con il contratto in scadenza nel 2027.\n\n## juve, si apre la pista alisson\n\n—",
+    "ob1_score": 66,
+    "source_name": "www.gazzetta.it",
+    "source_url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/24-02-2026/juve-vicario-e-alisson-per-il-dopo-di-gregorio.shtml",
+    "discovered_at": "2026-11-29T06:33:51.864572",
     "league_id": "italy_serie_c_d"
   }
 ]
