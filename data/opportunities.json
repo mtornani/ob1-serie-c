@@ -21683,13 +21683,44 @@
     "source_url": "https://www.tuttomercatoweb.com/redazione/camillo-demichelis-1104",
     "discovered_at": "2026-09-07T21:22:35.631122",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:unknown",
+    "enrichment_source": "Enrichment:regex",
     "tm_url": "https://www.transfermarkt.it/martin-demichelis/profil/spieler/2963",
     "player_profile": {
-      "enrichment_source": "Enrichment:unknown",
-      "tm_url": "https://www.transfermarkt.it/martin-demichelis/profil/spieler/2963"
+      "enrichment_source": "Enrichment:regex",
+      "tm_url": "https://www.transfermarkt.it/martin-demichelis/profil/spieler/2963",
+      "foot": "destro",
+      "height_cm": 184,
+      "birth_date": "1980-12-20",
+      "current_club": "Ritiro"
     },
-    "tm_enriched": false
+    "tm_enriched": true,
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Ritiro",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:31:44.189748+00:00",
+            "url": "https://www.transfermarkt.it/martin-demichelis/profil/spieler/2963"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "46",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:31:44.189753+00:00",
+            "url": "https://www.transfermarkt.it/martin-demichelis/profil/spieler/2963",
+            "nota": "da data di nascita 1980-12-20"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "height_cm": 184,
+    "birth_date": "1980-12-20",
+    "current_club": "Ritiro",
+    "role_name": "Difensore centrale",
+    "role": "Difensore centrale"
   },
   {
     "id": "0559db0a96468392c142449fa5376b4c",
@@ -27285,13 +27316,57 @@
     "source_url": "https://www.sportitalia.it/2026/10/03/caso-ronaldo-le-parole-di-jorge-jesus-e-bruno-fernandes/",
     "discovered_at": "2026-10-08T05:20:43.608763",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:groq",
+    "enrichment_source": "Enrichment:sports-skills",
     "tm_url": "https://www.transfermarkt.it/bruno-fernandes/profil/spieler/240306",
     "player_profile": {
-      "enrichment_source": "Enrichment:groq",
-      "tm_url": "https://www.transfermarkt.it/bruno-fernandes/profil/spieler/240306"
+      "enrichment_source": "Enrichment:sports-skills",
+      "tm_url": "https://www.transfermarkt.it/bruno-fernandes/profil/spieler/240306",
+      "foot": "destro",
+      "market_value": 35000000,
+      "market_value_formatted": "35,00 mln €",
+      "height_cm": 183,
+      "birth_date": "1994-09-08",
+      "current_club": "Manchester United"
     },
-    "tm_enriched": false
+    "tm_enriched": true,
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Manchester United",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:31:44.189632+00:00",
+            "url": "https://www.transfermarkt.it/bruno-fernandes/profil/spieler/240306"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "35000000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:31:44.189696+00:00",
+            "url": "https://www.transfermarkt.it/bruno-fernandes/profil/spieler/240306"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "32",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:31:44.189707+00:00",
+            "url": "https://www.transfermarkt.it/bruno-fernandes/profil/spieler/240306",
+            "nota": "da data di nascita 1994-09-08"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 35000000,
+    "market_value_formatted": "35,00 mln €",
+    "height_cm": 183,
+    "birth_date": "1994-09-08",
+    "current_club": "Manchester United",
+    "age": 32,
+    "role_name": "Trequartista",
+    "role": "Trequartista"
   },
   {
     "id": "d45d7cc4d5636b5e8bfa35df7ba2eee5",
@@ -30647,7 +30722,42 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=448506",
     "discovered_at": "2026-11-03T23:01:30.388570",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "1.FC Schwalmstadt",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:31:44.189774+00:00",
+            "url": "https://www.transfermarkt.it/carlo-breves/profil/spieler/1551350"
+          }
+        ],
+        "contract_expires": [
+          {
+            "valore": "2027-06-30",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:31:44.189777+00:00",
+            "url": "https://www.transfermarkt.it/carlo-breves/profil/spieler/1551350"
+          }
+        ]
+      }
+    },
+    "nationality": "Germany",
+    "enrichment_source": "Enrichment:groq",
+    "contract_expires": "2027-06-30",
+    "tm_url": "https://www.transfermarkt.it/carlo-breves/profil/spieler/1551350",
+    "current_club": "1.FC Schwalmstadt",
+    "player_profile": {
+      "nationality": "Germany",
+      "enrichment_source": "Enrichment:groq",
+      "contract_expires": "2027-06-30",
+      "tm_url": "https://www.transfermarkt.it/carlo-breves/profil/spieler/1551350",
+      "current_club": "1.FC Schwalmstadt"
+    },
+    "role_name": "Punta centrale",
+    "role": "Punta centrale",
+    "tm_enriched": true
   },
   {
     "id": "9c0ae5143f70da59abbccd8a5d0cb26e",
@@ -32173,7 +32283,44 @@
     "source_name": "www.lacasadic.com",
     "source_url": "https://www.lacasadic.com/news/calciomercato-serie-c-il-tabellone-di-tutti-gli-acquisti-e-le-cessioni-ufficiali-408439",
     "discovered_at": "2026-11-20T23:52:02.770547",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Benevento Calcio",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:20:27.430574+00:00",
+            "url": "https://www.transfermarkt.com/marco-tumminello/profil/spieler/315850"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "28",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:20:27.430577+00:00",
+            "url": "https://www.transfermarkt.com/marco-tumminello/profil/spieler/315850",
+            "nota": "da data di nascita 1998-11-06"
+          }
+        ]
+      }
+    },
+    "foot": "sinistro",
+    "enrichment_source": "Enrichment:regex",
+    "height_cm": 180,
+    "birth_date": "1998-11-06",
+    "tm_url": "https://www.transfermarkt.com/marco-tumminello/profil/spieler/315850",
+    "current_club": "Benevento Calcio",
+    "player_profile": {
+      "foot": "sinistro",
+      "enrichment_source": "Enrichment:regex",
+      "height_cm": 180,
+      "birth_date": "1998-11-06",
+      "tm_url": "https://www.transfermarkt.com/marco-tumminello/profil/spieler/315850",
+      "current_club": "Benevento Calcio"
+    },
+    "age": 28,
+    "tm_enriched": true
   },
   {
     "id": "f2d5916287498550e955f017fcdb8284",
@@ -32740,7 +32887,58 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=449970",
     "discovered_at": "2026-11-28T07:01:12.973416",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Mantova 1911",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:24:50.664804+00:00",
+            "url": "https://www.transfermarkt.it/alessio-castellini/profil/spieler/704283"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "2000000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:24:50.664818+00:00",
+            "url": "https://www.transfermarkt.it/alessio-castellini/profil/spieler/704283"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "23",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:24:50.664826+00:00",
+            "url": "https://www.transfermarkt.it/alessio-castellini/profil/spieler/704283",
+            "nota": "da data di nascita 2003-04-01"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 2000000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "2,00 mln €",
+    "height_cm": 185,
+    "birth_date": "2003-04-01",
+    "tm_url": "https://www.transfermarkt.it/alessio-castellini/profil/spieler/704283",
+    "current_club": "Mantova 1911",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 2000000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "2,00 mln €",
+      "height_cm": 185,
+      "birth_date": "2003-04-01",
+      "tm_url": "https://www.transfermarkt.it/alessio-castellini/profil/spieler/704283",
+      "current_club": "Mantova 1911"
+    },
+    "age": 23,
+    "role_name": "Difensore centrale",
+    "role": "Difensore centrale",
+    "tm_enriched": true
   },
   {
     "id": "6d531130e4dc7fccc47c2aad66c6f90b",
@@ -32764,19 +32962,42 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450022",
     "discovered_at": "2026-11-28T19:44:35.930802",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "9814dafae0789bfe8fff3709f9da28f8",
-    "player_name": "Paolo Sammarco",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Tecnico del Lumezzane commenta il pareggio 2-2",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450058",
-    "discovered_at": "2026-11-29T20:09:58.755315",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "SS Murata",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:20:27.430553+00:00",
+            "url": "https://www.transfermarkt.it/alessandro-raimondi/profil/spieler/1578505"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "21",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:20:27.430558+00:00",
+            "url": "https://www.transfermarkt.it/alessandro-raimondi/profil/spieler/1578505",
+            "nota": "da data di nascita 2005-05-26"
+          }
+        ]
+      }
+    },
+    "enrichment_source": "Enrichment:regex",
+    "birth_date": "2005-05-26",
+    "tm_url": "https://www.transfermarkt.it/alessandro-raimondi/profil/spieler/1578505",
+    "current_club": "SS Murata",
+    "player_profile": {
+      "enrichment_source": "Enrichment:regex",
+      "birth_date": "2005-05-26",
+      "tm_url": "https://www.transfermarkt.it/alessandro-raimondi/profil/spieler/1578505",
+      "current_club": "SS Murata"
+    },
+    "age": 21,
+    "role_name": "Difensore centrale",
+    "role": "Difensore centrale",
+    "tm_enriched": true
   },
   {
     "id": "f1faf16c4d0514c710ed02aaefe1b107",
@@ -32789,25 +33010,46 @@
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450059",
     "discovered_at": "2026-11-29T20:09:58.755752",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:groq",
+    "enrichment_source": "Enrichment:sports-skills",
     "tm_url": "https://www.transfermarkt.it/alberto-colombo/profil/spieler/22236",
     "player_profile": {
-      "enrichment_source": "Enrichment:groq",
-      "tm_url": "https://www.transfermarkt.it/alberto-colombo/profil/spieler/22236"
+      "enrichment_source": "Enrichment:sports-skills",
+      "tm_url": "https://www.transfermarkt.it/alberto-colombo/profil/spieler/22236",
+      "nationality": "Italia",
+      "foot": "destro",
+      "height_cm": 180,
+      "birth_date": "1974-02-24",
+      "current_club": "Ritiro"
     },
-    "tm_enriched": false
-  },
-  {
-    "id": "c1b08fd22a48d894ec42d1a63905c63e",
-    "player_name": "Simone Banchieri",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Tecnico del Renate elogiato per la terza vittoria recente",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450115",
-    "discovered_at": "2026-11-29T20:09:58.755956",
-    "league_id": "italy_serie_c_d"
+    "tm_enriched": true,
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Ritiro",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:20:27.430520+00:00",
+            "url": "https://www.transfermarkt.it/alberto-colombo/profil/spieler/22236"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "52",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:20:27.430526+00:00",
+            "url": "https://www.transfermarkt.it/alberto-colombo/profil/spieler/22236",
+            "nota": "da data di nascita 1974-02-24"
+          }
+        ]
+      }
+    },
+    "nationality": "Italia",
+    "foot": "destro",
+    "height_cm": 180,
+    "birth_date": "1974-02-24",
+    "current_club": "Ritiro",
+    "role_name": "Esterno di destra",
+    "role": "Esterno di destra"
   },
   {
     "id": "2155faa2b58925fc8a9e82cae712fbf1",
@@ -32819,18 +33061,6 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450110",
     "discovered_at": "2026-11-29T20:09:58.756185",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "7fc7b8af38e306bec2fe9d69626ce648",
-    "player_name": "Della Morte",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Citato nella risposta del Bari",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450105",
-    "discovered_at": "2026-11-29T20:09:58.756388",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -32846,39 +33076,189 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "4fb98a1146ed66735636a3a56edf8131",
-    "player_name": "Roberto Musso",
+    "id": "ea942790f846ed0d5c11282a00b2e476",
+    "player_name": "Di Gregorio",
     "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Roberto Musso citato in intervista a Cittadella",
-    "ob1_score": 58,
-    "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460629",
-    "discovered_at": "2026-11-29T20:09:58.756772",
+    "opportunity_type": "svincolato",
+    "description": "D'altronde, che il numero uno fosse un ruolo che i dirigenti bianconeri avevano deciso di rinforzare nell'estate del 2026 si era capito già nei mesi scorsi, quando si è provato a sondare la disponibilità di Mike Maignan di trasferirsi alla Continassa a parametro zero. Il recente rinnovo del francese col Milan, però, impone ora di percorrere altre strade. E, nell'attesa di capire se nelle casse juventine entreranno i 60 milioni garantiti dalla partecipazione alla prossima Champions League, si scandaglia il mercato alla ricerca di occasioni. Se il budget di Comolli in estate fosse risicato, ecco che la pista principale porterebbe a Liverpool, da quel 33enne brasiliano con un passato nella Roma... di Spalletti. Alisson, infatti, era il portiere di coppa dell'ultima avventura in giallorosso",
+    "ob1_score": 66,
+    "source_name": "www.gazzetta.it",
+    "source_url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/24-02-2026/juve-vicario-e-alisson-per-il-dopo-di-gregorio.shtml",
+    "discovered_at": "2026-11-30T07:14:41.752099",
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "cab8a2b8ea39353aa9ef1ffe384a9c14",
-    "player_name": "Daniele Bonera",
+    "id": "a5749d298fced875235b5a0bbba50542",
+    "player_name": "Tae-won Kim",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Daniele Bonera menzionato nella sfida Cittadella vs Pro Vercelli",
-    "ob1_score": 58,
-    "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460629",
-    "discovered_at": "2026-11-29T20:09:58.756963",
+    "description": "Giovane bomber in crescita, monitorato per il mercato",
+    "ob1_score": 60,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/mondiale-u20-2025-da-liberali-al-nigeriano-visionato-dal-milan-i-talenti-da-seguire/view/news/460851",
+    "discovered_at": "2026-11-30T07:14:41.752577",
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "94354023f4e80fcae40212a0fde02688",
-    "player_name": "Emilio Longo",
+    "id": "5a85307500674963ae0143190e1bb579",
+    "player_name": "Kyrylo Digtyar",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Emilio Longo analizza il pareggio di Catania",
-    "ob1_score": 58,
-    "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460637",
-    "discovered_at": "2026-11-29T20:09:58.757192",
+    "description": "Promettente attaccante, seguito per possibili cessioni",
+    "ob1_score": 60,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/mondiale-u20-2025-da-liberali-al-nigeriano-visionato-dal-milan-i-talenti-da-seguire/view/news/460851",
+    "discovered_at": "2026-11-30T07:14:41.752711",
     "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "62797215753c060abb29280cde52962b",
+    "player_name": "Edoardo Soleri",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Attaccante in rosa Ravenna, disponibile sul mercato",
+    "ob1_score": 60,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/ravenna-fc-1913/startseite/verein/1105",
+    "discovered_at": "2026-11-30T07:14:41.752816",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "0e40f561ae8913e2b2ebfa55a0fb03f9",
+    "player_name": "Manuel Fischnaller",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Esterno offensivo di Ravenna, in cerca di opportunità",
+    "ob1_score": 60,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/ravenna-fc-1913/startseite/verein/1105",
+    "discovered_at": "2026-11-30T07:14:41.752919",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "67c6c03ba5ce8916fbfda536cc684a35",
+    "player_name": "Abdel Zagrè",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Centrocampista di Ravenna, valutato per trasferimenti",
+    "ob1_score": 60,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/ravenna-fc-1913/startseite/verein/1105",
+    "discovered_at": "2026-11-30T07:14:41.753023",
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Ravenna FC 1913",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:20:27.430447+00:00",
+            "url": "https://www.transfermarkt.it/abdel-zagre/profil/spieler/864101"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "100000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:20:27.430461+00:00",
+            "url": "https://www.transfermarkt.it/abdel-zagre/profil/spieler/864101"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "22",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:20:27.430471+00:00",
+            "url": "https://www.transfermarkt.it/abdel-zagre/profil/spieler/864101",
+            "nota": "da data di nascita 2004-03-09"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 100000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "100 mila €",
+    "height_cm": 187,
+    "birth_date": "2004-03-09",
+    "tm_url": "https://www.transfermarkt.it/abdel-zagre/profil/spieler/864101",
+    "current_club": "Ravenna FC 1913",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 100000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "100 mila €",
+      "height_cm": 187,
+      "birth_date": "2004-03-09",
+      "tm_url": "https://www.transfermarkt.it/abdel-zagre/profil/spieler/864101",
+      "current_club": "Ravenna FC 1913"
+    },
+    "age": 22,
+    "role_name": "Punta centrale",
+    "role": "Punta centrale",
+    "tm_enriched": true
+  },
+  {
+    "id": "7db49a41f9b4af6c5cd533208ad2d707",
+    "player_name": "Alvaro Carreras",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Laterale sinistro spagnolo, oggetto di trattativa di mercato",
+    "ob1_score": 60,
+    "source_name": "www.gazzetta.it",
+    "source_url": "https://www.gazzetta.it/Calciomercato/20-05-2025/nico-paz-al-real-madrd-che-paga-la-recompra-al-como-la-trattativa.shtml",
+    "discovered_at": "2026-11-30T07:14:41.753182",
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Real Madrid",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:24:50.664861+00:00",
+            "url": "https://www.transfermarkt.it/alvaro-carreras/profil/spieler/811778"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "50000000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:24:50.664864+00:00",
+            "url": "https://www.transfermarkt.it/alvaro-carreras/profil/spieler/811778"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "23",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-11-30T07:24:50.664868+00:00",
+            "url": "https://www.transfermarkt.it/alvaro-carreras/profil/spieler/811778",
+            "nota": "da data di nascita 2003-03-23"
+          }
+        ]
+      }
+    },
+    "foot": "sinistro",
+    "market_value": 50000000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "50,00 mln €",
+    "height_cm": 186,
+    "birth_date": "2003-03-23",
+    "tm_url": "https://www.transfermarkt.it/alvaro-carreras/profil/spieler/811778",
+    "current_club": "Real Madrid",
+    "player_profile": {
+      "foot": "sinistro",
+      "market_value": 50000000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "50,00 mln €",
+      "height_cm": 186,
+      "birth_date": "2003-03-23",
+      "tm_url": "https://www.transfermarkt.it/alvaro-carreras/profil/spieler/811778",
+      "current_club": "Real Madrid"
+    },
+    "age": 23,
+    "role_name": "Terzino sinistro",
+    "role": "Terzino sinistro",
+    "tm_enriched": true
   }
 ]
