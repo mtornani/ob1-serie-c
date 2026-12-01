@@ -21248,7 +21248,14 @@
     "source_name": "www.calciomercato.com",
     "source_url": "https://www.calciomercato.com/notizie/mercato-live-trattative-mercato-gennaio/1525186",
     "discovered_at": "2026-09-06T10:38:09.835199",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/chaka-traore/profil/spieler/700998",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/chaka-traore/profil/spieler/700998"
+    },
+    "tm_enriched": false
   },
   {
     "id": "e6e70a205a833ea98c5596444df38781",
@@ -26996,7 +27003,14 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/ufficialita/atalanta-u23-dalla-carrarese-scheffer-prestito-con-opzione-di-riscatto-387531",
     "discovered_at": "2026-10-03T16:00:10.933114",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/mateo-scheffer-bracco/profil/spieler/1152997",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/mateo-scheffer-bracco/profil/spieler/1152997"
+    },
+    "tm_enriched": false
   },
   {
     "id": "85d1fafcf33ed3e60ef15a8711ce14f3",
@@ -33076,18 +33090,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "ea942790f846ed0d5c11282a00b2e476",
-    "player_name": "Di Gregorio",
-    "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "D'altronde, che il numero uno fosse un ruolo che i dirigenti bianconeri avevano deciso di rinforzare nell'estate del 2026 si era capito già nei mesi scorsi, quando si è provato a sondare la disponibilità di Mike Maignan di trasferirsi alla Continassa a parametro zero. Il recente rinnovo del francese col Milan, però, impone ora di percorrere altre strade. E, nell'attesa di capire se nelle casse juventine entreranno i 60 milioni garantiti dalla partecipazione alla prossima Champions League, si scandaglia il mercato alla ricerca di occasioni. Se il budget di Comolli in estate fosse risicato, ecco che la pista principale porterebbe a Liverpool, da quel 33enne brasiliano con un passato nella Roma... di Spalletti. Alisson, infatti, era il portiere di coppa dell'ultima avventura in giallorosso",
-    "ob1_score": 66,
-    "source_name": "www.gazzetta.it",
-    "source_url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/24-02-2026/juve-vicario-e-alisson-per-il-dopo-di-gregorio.shtml",
-    "discovered_at": "2026-11-30T07:14:41.752099",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "a5749d298fced875235b5a0bbba50542",
     "player_name": "Tae-won Kim",
     "region": "ITALY",
@@ -33109,18 +33111,6 @@
     "source_name": "www.transfermarkt.it",
     "source_url": "https://www.transfermarkt.it/mondiale-u20-2025-da-liberali-al-nigeriano-visionato-dal-milan-i-talenti-da-seguire/view/news/460851",
     "discovered_at": "2026-11-30T07:14:41.752711",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "62797215753c060abb29280cde52962b",
-    "player_name": "Edoardo Soleri",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Attaccante in rosa Ravenna, disponibile sul mercato",
-    "ob1_score": 60,
-    "source_name": "www.transfermarkt.it",
-    "source_url": "https://www.transfermarkt.it/ravenna-fc-1913/startseite/verein/1105",
-    "discovered_at": "2026-11-30T07:14:41.752816",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -33260,5 +33250,41 @@
     "role_name": "Terzino sinistro",
     "role": "Terzino sinistro",
     "tm_enriched": true
+  },
+  {
+    "id": "ea942790f846ed0d5c11282a00b2e476",
+    "player_name": "Di Gregorio",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "D'altronde, che il numero uno fosse un ruolo che i dirigenti bianconeri avevano deciso di rinforzare nell'estate del 2026 si era capito già nei mesi scorsi, quando si è provato a sondare la disponibilità di Mike Maignan di trasferirsi alla Continassa a parametro zero. Il recente rinnovo del francese col Milan, però, impone ora di percorrere altre strade. E, nell'attesa di capire se nelle casse juventine entreranno i 60 milioni garantiti dalla partecipazione alla prossima Champions League, si scandaglia il mercato alla ricerca di occasioni. Se il budget di Comolli in estate fosse risicato, ecco che la pista principale porterebbe a Liverpool, da quel 33enne brasiliano con un passato nella Roma... di Spalletti. Alisson, infatti, era il portiere di coppa dell'ultima avventura in giallorosso [...] ## Il brasiliano, in scadenza nel 2027 con il Liverpool, garantirebbe affidabilità e, soprattutto, esperienza. E ha già lavorato con Spalletti a Roma\n\nTu chiamale se vuoi, occasioni. Alle prese con quella che potrebbe essere una vera rivoluzione tra i pali nella prossima estate (con Di Gregorio sotto esame dopo i recenti errori, Perin che vorrebbe tornare a giocare titolare e Pinsoglio che pensa al ritiro), la Juve guarda soprattutto alla Premier League. E, oltre a Vicario, mette gli occhi pure su Alisson Becker, portiere del Liverpool con il contratto in scadenza nel 2027.\n\n## juve, si apre la pista alisson\n\n— [...] Se invece il budget fosse più ampio e i dirigenti bianconeri volessero fare una scelta di più ampio raggio, con un portiere in grado di avere più anni di carriera davanti, ecco che la via principale porterebbe a Londra, dove da ormai tre anni Gugliemo Vicario difende i pali del Tottenham. Negli ultimi giorni ci sono sono stati nuovi contatti con l'entourage del giocatore, anche per contrastare la forte concorrenza dell'Inter e guadagnare la pole position. L'ex numero uno dell'Empoli, 30 anni da compiere, vorrebbe far rientro in Serie A (anche perché gli Spurs, esclusa la vittoria della scorsa Europa League. in queste stagioni hanno faticato parecchio) e il suo contratto in scadenza nel 2028 mette la società inglese nelle condizioni di non poter avere pretese eccessive. La valutazione che",
+    "ob1_score": 70,
+    "source_name": "www.gazzetta.it",
+    "source_url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/24-02-2026/juve-vicario-e-alisson-per-il-dopo-di-gregorio.shtml",
+    "discovered_at": "2026-12-01T01:31:16.571335",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "2760b69b63ff9ebc3f34def03e61f626",
+    "player_name": "Bryan Zaragoza",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Possibile ingaggio all'Espanyol dal Bayern",
+    "ob1_score": 60,
+    "source_name": "www.calciomercato.com",
+    "source_url": "https://www.calciomercato.com/liste/calciomercato-live-tutte-le-notizie-della-settimana-17-23-agosto-2026/blt89d362f6f4258f54",
+    "discovered_at": "2026-12-01T01:31:16.572059",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "185e9ab2e4936f2aa180e9938562795c",
+    "player_name": "Dušan Vlahović",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Svincolato dalla Juventus",
+    "ob1_score": 66,
+    "source_name": "www.calciomercato.com",
+    "source_url": "https://www.calciomercato.com/liste/quanto-ha-offerto-il-besiktas-a-vlahovic-le-cifre-dell-ingaggio-e-i-dettagli-del-contratto/bltc75a4f347ce13ff2",
+    "discovered_at": "2026-12-01T01:31:16.572265",
+    "league_id": "italy_serie_c_d"
   }
 ]
