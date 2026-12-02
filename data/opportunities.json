@@ -28952,7 +28952,12 @@
     "source_name": "www.transfermarkt.it",
     "source_url": "https://www.transfermarkt.it/botola-pro-inwi/geruechte/wettbewerb/MAR1",
     "discovered_at": "2026-10-18T03:53:36.499848",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq"
+    },
+    "tm_enriched": false
   },
   {
     "id": "eb8020e7fc171ed06ccea3478b619f6b",
@@ -33252,18 +33257,6 @@
     "tm_enriched": true
   },
   {
-    "id": "ea942790f846ed0d5c11282a00b2e476",
-    "player_name": "Di Gregorio",
-    "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "D'altronde, che il numero uno fosse un ruolo che i dirigenti bianconeri avevano deciso di rinforzare nell'estate del 2026 si era capito già nei mesi scorsi, quando si è provato a sondare la disponibilità di Mike Maignan di trasferirsi alla Continassa a parametro zero. Il recente rinnovo del francese col Milan, però, impone ora di percorrere altre strade. E, nell'attesa di capire se nelle casse juventine entreranno i 60 milioni garantiti dalla partecipazione alla prossima Champions League, si scandaglia il mercato alla ricerca di occasioni. Se il budget di Comolli in estate fosse risicato, ecco che la pista principale porterebbe a Liverpool, da quel 33enne brasiliano con un passato nella Roma... di Spalletti. Alisson, infatti, era il portiere di coppa dell'ultima avventura in giallorosso [...] ## Il brasiliano, in scadenza nel 2027 con il Liverpool, garantirebbe affidabilità e, soprattutto, esperienza. E ha già lavorato con Spalletti a Roma\n\nTu chiamale se vuoi, occasioni. Alle prese con quella che potrebbe essere una vera rivoluzione tra i pali nella prossima estate (con Di Gregorio sotto esame dopo i recenti errori, Perin che vorrebbe tornare a giocare titolare e Pinsoglio che pensa al ritiro), la Juve guarda soprattutto alla Premier League. E, oltre a Vicario, mette gli occhi pure su Alisson Becker, portiere del Liverpool con il contratto in scadenza nel 2027.\n\n## juve, si apre la pista alisson\n\n— [...] Se invece il budget fosse più ampio e i dirigenti bianconeri volessero fare una scelta di più ampio raggio, con un portiere in grado di avere più anni di carriera davanti, ecco che la via principale porterebbe a Londra, dove da ormai tre anni Gugliemo Vicario difende i pali del Tottenham. Negli ultimi giorni ci sono sono stati nuovi contatti con l'entourage del giocatore, anche per contrastare la forte concorrenza dell'Inter e guadagnare la pole position. L'ex numero uno dell'Empoli, 30 anni da compiere, vorrebbe far rientro in Serie A (anche perché gli Spurs, esclusa la vittoria della scorsa Europa League. in queste stagioni hanno faticato parecchio) e il suo contratto in scadenza nel 2028 mette la società inglese nelle condizioni di non poter avere pretese eccessive. La valutazione che",
-    "ob1_score": 70,
-    "source_name": "www.gazzetta.it",
-    "source_url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/24-02-2026/juve-vicario-e-alisson-per-il-dopo-di-gregorio.shtml",
-    "discovered_at": "2026-12-01T01:31:16.571335",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "2760b69b63ff9ebc3f34def03e61f626",
     "player_name": "Bryan Zaragoza",
     "region": "ITALY",
@@ -33276,15 +33269,143 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "185e9ab2e4936f2aa180e9938562795c",
-    "player_name": "Dušan Vlahović",
+    "id": "caac2acf850ec065a16c4434a1740f7e",
+    "player_name": "Antonio D'Alena",
     "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "Svincolato dalla Juventus",
-    "ob1_score": 66,
-    "source_name": "www.calciomercato.com",
-    "source_url": "https://www.calciomercato.com/liste/quanto-ha-offerto-il-besiktas-a-vlahovic-le-cifre-dell-ingaggio-e-i-dettagli-del-contratto/bltc75a4f347ce13ff2",
-    "discovered_at": "2026-12-01T01:31:16.572265",
+    "opportunity_type": "talento",
+    "description": "Intervista sul prossimo scontro con la Salernitana",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450241",
+    "discovered_at": "2026-12-02T01:42:48.512214",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "87200f8edd859f30c15f2853ae66d503",
+    "player_name": "Luigi Scotto",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Attaccante della Torres commenta la sconfitta contro il Ravenna",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450239",
+    "discovered_at": "2026-12-02T01:42:48.512665",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "375d34fd1b83834f276e4b3d6c0e492d",
+    "player_name": "Tomi Petrovic",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Possibile trasferimento dal Cosenza al Lecco",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450236",
+    "discovered_at": "2026-12-02T01:42:48.512815",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "23568490bb7593e66c0af36b7af547d9",
+    "player_name": "Alessandro Altobelli",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Commenta le ambizioni dell'Union Brescia per il campionato",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450235",
+    "discovered_at": "2026-12-02T01:42:48.512926",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "03c6050c11ef59da55560e13e73887f6",
+    "player_name": "Andrea Lisuzzo",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "ex difensore commenta la vittoria dello Spezia",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450203",
+    "discovered_at": "2026-12-02T01:42:48.513035",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "164ee94786f80462d4e71997dac683c2",
+    "player_name": "Angelo Ndrecka",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "analizza il clima del Cittadella dopo lo 0-0 contro Pro Vercelli",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450224",
+    "discovered_at": "2026-12-02T01:42:48.513140",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "066921031f7d12f5eb8e61a545566d95",
+    "player_name": "Jacopo Manconi",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Parla della vittoria sul Foggia e dei prossimi impegni.",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450229",
+    "discovered_at": "2026-12-02T01:42:48.513245",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "6d6d321d2f25d0d0916a70025ee39f8c",
+    "player_name": "Alessandro Miramari",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Riflette sul pareggio contro il Lecco e le prospettive della squadra.",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450220",
+    "discovered_at": "2026-12-02T01:42:48.513349",
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "contract_expires": [
+          {
+            "valore": "2027-06-30",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-02T01:44:32.962292+00:00"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "56",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-02T01:44:32.962308+00:00",
+            "nota": "da data di nascita 1970-06-08"
+          }
+        ]
+      }
+    },
+    "nationality": "Italia",
+    "enrichment_source": "Enrichment:groq",
+    "birth_date": "1970-06-08",
+    "contract_expires": "2027-06-30",
+    "agent": "BC Group",
+    "player_profile": {
+      "nationality": "Italia",
+      "enrichment_source": "Enrichment:groq",
+      "birth_date": "1970-06-08",
+      "contract_expires": "2027-06-30",
+      "agent": "BC Group"
+    },
+    "tm_enriched": true
+  },
+  {
+    "id": "4c32a2a2147e96a569158c8a119eebfb",
+    "player_name": "Donato Distratto",
+    "region": "ITALY",
+    "opportunity_type": "rescissione",
+    "description": "Rescissione contrattuale, si trasferisce al Teramo in Serie D.",
+    "ob1_score": 63,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460697",
+    "discovered_at": "2026-12-02T01:42:48.513458",
     "league_id": "italy_serie_c_d"
   }
 ]
