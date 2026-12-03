@@ -21847,7 +21847,55 @@
     "source_name": "www.transfermarkt.it",
     "source_url": "https://www.transfermarkt.it/be-the-future-management/beraterfirma/berater/8924",
     "discovered_at": "2026-09-08T16:22:02.845367",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Aston Villa",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-03T06:45:58.771489+00:00"
+          }
+        ],
+        "contract_expires": [
+          {
+            "valore": "2031",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-03T06:45:58.771500+00:00"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "40000000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-03T06:45:58.771504+00:00"
+          }
+        ]
+      }
+    },
+    "nationality": [
+      "Belgium",
+      "Senegal"
+    ],
+    "market_value": 40000000,
+    "enrichment_source": "Enrichment:groq",
+    "market_value_formatted": "40,00 mln €",
+    "contract_expires": "2031",
+    "current_club": "Aston Villa",
+    "player_profile": {
+      "nationality": [
+        "Belgium",
+        "Senegal"
+      ],
+      "market_value": 40000000,
+      "enrichment_source": "Enrichment:groq",
+      "market_value_formatted": "40,00 mln €",
+      "contract_expires": "2031",
+      "current_club": "Aston Villa"
+    },
+    "role_name": "Midfielder",
+    "role": "Midfielder",
+    "tm_enriched": true
   },
   {
     "id": "4547f81ad76c4dcb04f205618d8cc13d",
@@ -27066,7 +27114,27 @@
     "source_name": "www.transfermarkt.it",
     "source_url": "https://www.transfermarkt.it/carolina-core-fc/rekordabgaenge/verein/103657/saison_id/2025",
     "discovered_at": "2026-10-05T14:06:31.648697",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "eta": [
+          {
+            "valore": "20",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-03T06:48:35.263942+00:00",
+            "nota": "da data di nascita 2006-01-01"
+          }
+        ]
+      }
+    },
+    "enrichment_source": "Enrichment:groq",
+    "birth_date": "2006-01-01",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "birth_date": "2006-01-01"
+    },
+    "age": 20,
+    "tm_enriched": true
   },
   {
     "id": "548a1db26f1e0054df014b8667106fa1",
@@ -33281,18 +33349,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "87200f8edd859f30c15f2853ae66d503",
-    "player_name": "Luigi Scotto",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Attaccante della Torres commenta la sconfitta contro il Ravenna",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450239",
-    "discovered_at": "2026-12-02T01:42:48.512665",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "375d34fd1b83834f276e4b3d6c0e492d",
     "player_name": "Tomi Petrovic",
     "region": "ITALY",
@@ -33326,30 +33382,6 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450203",
     "discovered_at": "2026-12-02T01:42:48.513035",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "164ee94786f80462d4e71997dac683c2",
-    "player_name": "Angelo Ndrecka",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "analizza il clima del Cittadella dopo lo 0-0 contro Pro Vercelli",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450224",
-    "discovered_at": "2026-12-02T01:42:48.513140",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "066921031f7d12f5eb8e61a545566d95",
-    "player_name": "Jacopo Manconi",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Parla della vittoria sul Foggia e dei prossimi impegni.",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450229",
-    "discovered_at": "2026-12-02T01:42:48.513245",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -33397,15 +33429,168 @@
     "tm_enriched": true
   },
   {
-    "id": "4c32a2a2147e96a569158c8a119eebfb",
-    "player_name": "Donato Distratto",
+    "id": "56fc8a84f8e562563cf95fde089f5cd3",
+    "player_name": "Simone Guerra",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Capitano della Juventus Next Gen citato nell'intervista",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450284",
+    "discovered_at": "2026-12-03T06:39:19.416201",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "2aff47da7b6f740eecca351ab8835e0b",
+    "player_name": "Filippo Doldi",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Portiere della Pergolettese commenta il derby contro Giana Erminio",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450283",
+    "discovered_at": "2026-12-03T06:39:19.416644",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "05b9d677a6c4ce6bc9eca0a74624e248",
+    "player_name": "Gianfranco Zola",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Vicepresidente Lega Pro parla della riforma giovani",
+    "ob1_score": 62,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450285",
+    "discovered_at": "2026-12-03T06:39:19.416764",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "88bf7ffbb90b536869f6e0a6d980050b",
+    "player_name": "Edoardo Bernardi",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Celebra 100 presenze con maglia speciale",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450280",
+    "discovered_at": "2026-12-03T06:39:19.416869",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "f9422a92014ff775968f264bf3a9d0ce",
+    "player_name": "Alfonso Montero",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Sottolinea l'importanza di un over come Guerra",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450282",
+    "discovered_at": "2026-12-03T06:39:19.416971",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "204d323c50ab1075c43914cb762965e0",
+    "player_name": "Marcello Possenti",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Parla della crescita e consapevolezza della squadra",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450271",
+    "discovered_at": "2026-12-03T06:39:19.417077",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "763424f0aa2045682ece88528b43d857",
+    "player_name": "Giuseppe Ferazzoli",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Analizza la potenza del Bari nella Serie C",
+    "ob1_score": 62,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450263",
+    "discovered_at": "2026-12-03T06:39:19.417175",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "5def8a247a04b205950e4678fd0b0a8e",
+    "player_name": "Giancarlo Malcore",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Incertezza sul futuro dopo l'uscita da Altamura",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450272",
+    "discovered_at": "2026-12-03T06:39:19.417273",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "854e8c826b51ce586b7226aa721e8571",
+    "player_name": "Samuel Pugliese",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Voci di interesse da tre squadre di Serie B",
+    "ob1_score": 67,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450276",
+    "discovered_at": "2026-12-03T06:39:19.417375",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/samuel-pugliese/profil/spieler/1054827",
+    "tm_verified_at": "2026-12-03T06:49:39+00:00",
+    "birth_date": "28/05/2004",
+    "age": 22,
+    "current_club": "AZ Picerno",
+    "role_name": "Centrocampista",
+    "foot": "destro",
+    "contract_expires": "30/06/2027",
+    "agent": "Sport project"
+  },
+  {
+    "id": "2d99ec8c450cb340ce2a68ddf8173cea",
+    "player_name": "Luca Roversi",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Monitorato da club di Serie A e B",
+    "ob1_score": 64,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450268",
+    "discovered_at": "2026-12-03T06:39:19.417471",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "d74bda550aa1889bc3395193587c954e",
+    "player_name": "Ettore Broggian",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Convocato al Como di Cesc Fabregas",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460723",
+    "discovered_at": "2026-12-03T06:39:19.417586",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "88578c20bb779d7cce4bf787910e831f",
+    "player_name": "Emanuele Di Santo",
     "region": "ITALY",
     "opportunity_type": "rescissione",
-    "description": "Rescissione contrattuale, si trasferisce al Teramo in Serie D.",
+    "description": "Rescissione contrattuale, lascia il Monopoli",
     "ob1_score": 63,
     "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460697",
-    "discovered_at": "2026-12-02T01:42:48.513458",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460721",
+    "discovered_at": "2026-12-03T06:39:19.417689",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "64d7a936315bfaa1aabd7d4c3ec7be7e",
+    "player_name": "Giacomo Beretta",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Segna due gol, guida Gubbio alla vittoria",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460718",
+    "discovered_at": "2026-12-03T06:39:19.417788",
     "league_id": "italy_serie_c_d"
   }
 ]
