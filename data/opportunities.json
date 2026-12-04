@@ -21921,7 +21921,12 @@
     "source_name": "www.footballtransfers.com",
     "source_url": "https://www.footballtransfers.com/us/statistics/players/best-soccer-players/defenders/u23",
     "discovered_at": "2026-09-08T16:22:02.845719",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq"
+    },
+    "tm_enriched": false
   },
   {
     "id": "b81f4523ea31540f5e1c0e8bf79f2ac9",
@@ -28359,7 +28364,14 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=447301",
     "discovered_at": "2026-10-14T16:52:03.700497",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:unknown",
+    "tm_url": "https://www.transfermarkt.it/edoardo-bovolon/profil/spieler/386829",
+    "player_profile": {
+      "enrichment_source": "Enrichment:unknown",
+      "tm_url": "https://www.transfermarkt.it/edoardo-bovolon/profil/spieler/386829"
+    },
+    "tm_enriched": false
   },
   {
     "id": "912e879bfbf84835717a1c5a23a31fa0",
@@ -33575,7 +33587,15 @@
     "source_name": "www.transfermarkt.it",
     "source_url": "https://www.transfermarkt.it/statistik/vertragslosespieler",
     "discovered_at": "2026-12-04T07:41:22.411631",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/mauro-icardi/profil/spieler/68863",
+    "tm_verified_at": "2026-12-04T20:41:53+00:00",
+    "birth_date": "19/02/1993",
+    "age": 33,
+    "current_club": "svincolato",
+    "role_name": "Punta centrale",
+    "foot": "destro",
+    "agent": "Elevenelite"
   },
   {
     "id": "b4aa57248f8302021e5d22937b772a35",
@@ -33587,6 +33607,14 @@
     "source_name": "www.transfermarkt.it",
     "source_url": "https://www.transfermarkt.it/statistik/vertragslosespieler",
     "discovered_at": "2026-12-04T07:41:22.411835",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/felipe-carballo/profil/spieler/394930",
+    "tm_verified_at": "2026-12-04T20:41:26+00:00",
+    "birth_date": "04/10/1996",
+    "age": 30,
+    "current_club": "svincolato",
+    "role_name": "Centrocampista",
+    "foot": "destro",
+    "agent": "E2A"
   }
 ]
