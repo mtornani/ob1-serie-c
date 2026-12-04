@@ -2860,11 +2860,13 @@
     "source_url": "https://www.gazzetta.it/en/football/teams/inter/news/25-07-2026/inter-appiano-gentile-and-interello-training-grounds-to-receive-major-investment.shtml",
     "discovered_at": "2026-08-03T09:53:52.916706",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:mistral",
+    "enrichment_source": "Enrichment:groq",
     "player_profile": {
-      "enrichment_source": "Enrichment:mistral"
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/claudio-gentile/profil/spieler/128893"
     },
-    "tm_enriched": false
+    "tm_enriched": false,
+    "tm_url": "https://www.transfermarkt.it/claudio-gentile/profil/spieler/128893"
   },
   {
     "id": "ed6765915a832e1b9c864356b946c10e",
@@ -29186,9 +29188,11 @@
     "league_id": "italy_serie_c_d",
     "enrichment_source": "Enrichment:groq",
     "player_profile": {
-      "enrichment_source": "Enrichment:groq"
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/tarik-muharemovic/profil/spieler/679423"
     },
-    "tm_enriched": false
+    "tm_enriched": false,
+    "tm_url": "https://www.transfermarkt.it/tarik-muharemovic/profil/spieler/679423"
   },
   {
     "id": "693defd3588302ee406043ffe7fc0a26",
@@ -30019,15 +30023,15 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "a8521d4a759119e51b22bff57acd72ba",
+    "id": "88578c20bb779d7cce4bf787910e831f",
     "player_name": "Emanuele Di Santo",
     "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Verso la cessione al Gravina (Serie D)",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=448102",
-    "discovered_at": "2026-10-27T21:58:10.198099",
+    "opportunity_type": "rescissione",
+    "description": "Rescissione contrattuale, lascia il Monopoli",
+    "ob1_score": 63,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460721",
+    "discovered_at": "2026-12-03T06:39:19.417689",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -32715,16 +32719,25 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "2448b90dbcb682b061f0c6ebf48de3ad",
+    "id": "854e8c826b51ce586b7226aa721e8571",
     "player_name": "Samuel Pugliese",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Capocannoniere del girone C, ora al Picerno",
-    "ob1_score": 60,
+    "description": "Voci di interesse da tre squadre di Serie B",
+    "ob1_score": 67,
     "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=449799",
-    "discovered_at": "2026-11-24T22:07:33.704828",
-    "league_id": "italy_serie_c_d"
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450276",
+    "discovered_at": "2026-12-03T06:39:19.417375",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/samuel-pugliese/profil/spieler/1054827",
+    "tm_verified_at": "2026-12-03T06:49:39+00:00",
+    "birth_date": "28/05/2004",
+    "age": 22,
+    "current_club": "AZ Picerno",
+    "role_name": "Centrocampista",
+    "foot": "destro",
+    "contract_expires": "30/06/2027",
+    "agent": "Sport project"
   },
   {
     "id": "cbd4a6b3c60f5cf08971ba47fb049a58",
@@ -33465,30 +33478,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "88bf7ffbb90b536869f6e0a6d980050b",
-    "player_name": "Edoardo Bernardi",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Celebra 100 presenze con maglia speciale",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450280",
-    "discovered_at": "2026-12-03T06:39:19.416869",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "f9422a92014ff775968f264bf3a9d0ce",
-    "player_name": "Alfonso Montero",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Sottolinea l'importanza di un over come Guerra",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450282",
-    "discovered_at": "2026-12-03T06:39:19.416971",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "204d323c50ab1075c43914cb762965e0",
     "player_name": "Marcello Possenti",
     "region": "ITALY",
@@ -33511,39 +33500,6 @@
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450263",
     "discovered_at": "2026-12-03T06:39:19.417175",
     "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "5def8a247a04b205950e4678fd0b0a8e",
-    "player_name": "Giancarlo Malcore",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Incertezza sul futuro dopo l'uscita da Altamura",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450272",
-    "discovered_at": "2026-12-03T06:39:19.417273",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "854e8c826b51ce586b7226aa721e8571",
-    "player_name": "Samuel Pugliese",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Voci di interesse da tre squadre di Serie B",
-    "ob1_score": 67,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450276",
-    "discovered_at": "2026-12-03T06:39:19.417375",
-    "league_id": "italy_serie_c_d",
-    "tm_url": "https://www.transfermarkt.it/samuel-pugliese/profil/spieler/1054827",
-    "tm_verified_at": "2026-12-03T06:49:39+00:00",
-    "birth_date": "28/05/2004",
-    "age": 22,
-    "current_club": "AZ Picerno",
-    "role_name": "Centrocampista",
-    "foot": "destro",
-    "contract_expires": "30/06/2027",
-    "agent": "Sport project"
   },
   {
     "id": "2d99ec8c450cb340ce2a68ddf8173cea",
@@ -33570,27 +33526,67 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "88578c20bb779d7cce4bf787910e831f",
-    "player_name": "Emanuele Di Santo",
+    "id": "51564acc2e6db44c1043a49c004ab512",
+    "player_name": "Oleksiy Gutsulyak",
     "region": "ITALY",
-    "opportunity_type": "rescissione",
-    "description": "Rescissione contrattuale, lascia il Monopoli",
-    "ob1_score": 63,
-    "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460721",
-    "discovered_at": "2026-12-03T06:39:19.417689",
+    "opportunity_type": "svincolato",
+    "description": "Centrocampista ucraino svincolato, disponibile",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/statistik/vertragslosespieler",
+    "discovered_at": "2026-12-04T07:41:22.411172",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/oleksiy-gutsulyak/profil/spieler/296366",
+    "tm_verified_at": "2026-12-04T07:52:13+00:00",
+    "birth_date": "25/12/1997",
+    "age": 28,
+    "current_club": "svincolato",
+    "role_name": "Ala destra",
+    "foot": "sinistro",
+    "agent": "Personalities"
+  },
+  {
+    "id": "58d57edeb2a252d7d2114a7db80d59c3",
+    "player_name": "Anthony Martial",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Attaccante inglese svincolato, libero dal contratto",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/statistik/vertragslosespieler",
+    "discovered_at": "2026-12-04T07:41:22.411425",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/anthony-martial/profil/spieler/182877",
+    "tm_verified_at": "2026-12-04T07:43:33+00:00",
+    "birth_date": "05/12/1995",
+    "age": 30,
+    "current_club": "svincolato",
+    "role_name": "Punta centrale",
+    "foot": "destro",
+    "agent": "USFA Management"
+  },
+  {
+    "id": "313a93f063268321695218d140c6862b",
+    "player_name": "Mauro Icardi",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Attaccante argentino svincolato, pronto a firmare",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/statistik/vertragslosespieler",
+    "discovered_at": "2026-12-04T07:41:22.411631",
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "64d7a936315bfaa1aabd7d4c3ec7be7e",
-    "player_name": "Giacomo Beretta",
+    "id": "b4aa57248f8302021e5d22937b772a35",
+    "player_name": "Felipe Carballo",
     "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Segna due gol, guida Gubbio alla vittoria",
-    "ob1_score": 58,
-    "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460718",
-    "discovered_at": "2026-12-03T06:39:19.417788",
+    "opportunity_type": "svincolato",
+    "description": "Centrocampista cileno svincolato, in cerca di squadra",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/statistik/vertragslosespieler",
+    "discovered_at": "2026-12-04T07:41:22.411835",
     "league_id": "italy_serie_c_d"
   }
 ]
