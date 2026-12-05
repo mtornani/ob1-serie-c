@@ -3870,11 +3870,26 @@
     "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHgbrL-zVcmmRJ5qRZchXVSPp71esDOYVWqoDn-m_EpM8yj6sd4jeEyJ96SwamD1P3BCoM5F0yC2QjDK3p_ABR55K_CmrWanX9r4B6WMS_Ilzkxgr9BUucukwJovk72m-O_m-9WxdimCMpF2DOAKaAdM90vFEcDXnIR-UsQNk=",
     "discovered_at": "2026-07-18T08:03:45.325246",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:mistral",
+    "enrichment_source": "Enrichment:groq",
     "player_profile": {
-      "enrichment_source": "Enrichment:mistral"
+      "enrichment_source": "Enrichment:groq",
+      "birth_date": "2000-01-01"
     },
-    "tm_enriched": false
+    "tm_enriched": true,
+    "grafo_fonti": {
+      "p": {
+        "eta": [
+          {
+            "valore": "26",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T20:11:52.335426+00:00",
+            "nota": "da data di nascita 2000-01-01"
+          }
+        ]
+      }
+    },
+    "birth_date": "2000-01-01",
+    "age": 26
   },
   {
     "id": "7a7f8e09fd3a5afddefd13675cefe427",
@@ -3951,69 +3966,6 @@
     "age": 19,
     "role_name": "Right-Back",
     "role": "Right-Back",
-    "tm_enriched": true
-  },
-  {
-    "id": "9986204aea54e4a6553115abb734a832",
-    "player_name": "Carmelo Limonelli",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Si avvicina allo Spezia, 35 presenze e 2 reti con il Siracusa.",
-    "ob1_score": 58,
-    "source_name": "Gemini Search",
-    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjoeQET2MWoz-qikpQJcpGPwh5Cflm8bkOg7weIwJ0vvdVXT1P1skTJVMzGfhxlNWJuWH58Y1DX5_8suzM3UHdXbG6nXZSqFO1YCxAfaU-30W_BuJzN-E6xiueC2rLOF7ou9iOZT14O-AjrMFJGTyUbUXqk6pSU9g20dHVT9kU0x34RuuQwJEh0CytKj8av63P1gn4UWr3lCMrc0zxzJZYYz8",
-    "discovered_at": "2026-08-03T03:23:33.430207",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "Spezia Calcio",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-05T07:12:03.341777+00:00",
-            "url": "https://www.transfermarkt.it/carmelo-limonelli/profil/spieler/978815"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "175000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-05T07:12:03.341800+00:00",
-            "url": "https://www.transfermarkt.it/carmelo-limonelli/profil/spieler/978815"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "23",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-05T07:12:03.341804+00:00",
-            "url": "https://www.transfermarkt.it/carmelo-limonelli/profil/spieler/978815",
-            "nota": "da data di nascita 2003-02-24"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 175000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "175 mila €",
-    "height_cm": 171,
-    "birth_date": "2003-02-24",
-    "tm_url": "https://www.transfermarkt.it/carmelo-limonelli/profil/spieler/978815",
-    "current_club": "Spezia Calcio",
-    "player_profile": {
-      "foot": "destro",
-      "market_value": 175000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "175 mila €",
-      "height_cm": 171,
-      "birth_date": "2003-02-24",
-      "tm_url": "https://www.transfermarkt.it/carmelo-limonelli/profil/spieler/978815",
-      "current_club": "Spezia Calcio"
-    },
-    "age": 23,
-    "role_name": "Trequartista",
-    "role": "Trequartista",
     "tm_enriched": true
   },
   {
@@ -19787,18 +19739,18 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "3b00afc7a16b97451d74d1aa21a09c03",
+    "id": "326a774354a6a8fb0041919e71494a09",
     "player_name": "Orazio Pannitteri",
     "region": "ITALY",
-    "opportunity_type": "rescissione",
-    "description": "Risoluzione consensuale del contratto",
-    "ob1_score": 65,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=444761",
-    "discovered_at": "2026-09-01T20:49:03.904495",
+    "opportunity_type": "svincolato",
+    "description": "Attaccante svincolato in Serie C Girone C",
+    "ob1_score": 68,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/serie-c-girone-c/vertragslosespieler/wettbewerb/IT3C",
+    "discovered_at": "2026-12-05T06:54:02.138606",
     "league_id": "italy_serie_c_d",
     "tm_url": "https://www.transfermarkt.it/orazio-pannitteri/profil/spieler/526021",
-    "tm_verified_at": "2026-09-01T21:00:34+00:00",
+    "tm_verified_at": "2026-12-05T07:12:45+00:00",
     "birth_date": "17/08/1999",
     "age": 27,
     "current_club": "svincolato",
@@ -22359,7 +22311,14 @@
     "source_name": "www.lacasadic.com",
     "source_url": "https://www.lacasadic.com/?action=read&idnotizia=458209",
     "discovered_at": "2026-09-10T10:57:53.226050",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/francesco-caputo/profil/spieler/84765",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/francesco-caputo/profil/spieler/84765"
+    },
+    "tm_enriched": false
   },
   {
     "id": "66a9d49be8bcba3082c1c5ec4a01cceb",
@@ -23231,7 +23190,14 @@
     "source_name": "www.sportitalia.it",
     "source_url": "https://www.sportitalia.it/2026/09/12/serie-a-pari-tra-lazio-e-milan-il-cagliari-batte-latalanta/",
     "discovered_at": "2026-09-13T20:35:22.258191",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/christian-pulisic/profil/spieler/315779",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/christian-pulisic/profil/spieler/315779"
+    },
+    "tm_enriched": false
   },
   {
     "id": "ece2f5ecd4573f03551a4b85be1c17d0",
@@ -23401,7 +23367,14 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=445590",
     "discovered_at": "2026-09-14T21:39:51.242658",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/christian-langella/profil/spieler/463790",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/christian-langella/profil/spieler/463790"
+    },
+    "tm_enriched": false
   },
   {
     "id": "89def9d588b7538a81001eb81f421ba5",
@@ -33730,69 +33703,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "caac2acf850ec065a16c4434a1740f7e",
-    "player_name": "Antonio D'Alena",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Intervista sul prossimo scontro con la Salernitana",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450241",
-    "discovered_at": "2026-12-02T01:42:48.512214",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "Cosenza Calcio",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-05T07:03:07.549210+00:00",
-            "url": "https://www.transfermarkt.it/antonio-dalena/profil/spieler/391408"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "75000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-05T07:03:07.549221+00:00",
-            "url": "https://www.transfermarkt.it/antonio-dalena/profil/spieler/391408"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "28",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-05T07:03:07.549229+00:00",
-            "url": "https://www.transfermarkt.it/antonio-dalena/profil/spieler/391408",
-            "nota": "da data di nascita 1998-02-24"
-          }
-        ]
-      }
-    },
-    "foot": "sinistro",
-    "market_value": 75000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "75 mila €",
-    "height_cm": 175,
-    "birth_date": "1998-02-24",
-    "tm_url": "https://www.transfermarkt.it/antonio-dalena/profil/spieler/391408",
-    "current_club": "Cosenza Calcio",
-    "player_profile": {
-      "foot": "sinistro",
-      "market_value": 75000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "75 mila €",
-      "height_cm": 175,
-      "birth_date": "1998-02-24",
-      "tm_url": "https://www.transfermarkt.it/antonio-dalena/profil/spieler/391408",
-      "current_club": "Cosenza Calcio"
-    },
-    "age": 28,
-    "role_name": "Mediano",
-    "role": "Mediano",
-    "tm_enriched": true
-  },
-  {
     "id": "375d34fd1b83834f276e4b3d6c0e492d",
     "player_name": "Tomi Petrovic",
     "region": "ITALY",
@@ -34110,18 +34020,6 @@
     "agent": "E2A"
   },
   {
-    "id": "ea942790f846ed0d5c11282a00b2e476",
-    "player_name": "Di Gregorio",
-    "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "D'altronde, che il numero uno fosse un ruolo che i dirigenti bianconeri avevano deciso di rinforzare nell'estate del 2026 si era capito già nei mesi scorsi, quando si è provato a sondare la disponibilità di Mike Maignan di trasferirsi alla Continassa a parametro zero. Il recente rinnovo del francese col Milan, però, impone ora di percorrere altre strade. E, nell'attesa di capire se nelle casse juventine entreranno i 60 milioni garantiti dalla partecipazione alla prossima Champions League, si scandaglia il mercato alla ricerca di occasioni. Se il budget di Comolli in estate fosse risicato, ecco che la pista principale porterebbe a Liverpool, da quel 33enne brasiliano con un passato nella Roma... di Spalletti. Alisson, infatti, era il portiere di coppa dell'ultima avventura in giallorosso [...] ## Il brasiliano, in scadenza nel 2027 con il Liverpool, garantirebbe affidabilità e, soprattutto, esperienza. E ha già lavorato con Spalletti a Roma\n\nTu chiamale se vuoi, occasioni. Alle prese con quella che potrebbe essere una vera rivoluzione tra i pali nella prossima estate (con Di Gregorio sotto esame dopo i recenti errori, Perin che vorrebbe tornare a giocare titolare e Pinsoglio che pensa al ritiro), la Juve guarda soprattutto alla Premier League. E, oltre a Vicario, mette gli occhi pure su Alisson Becker, portiere del Liverpool con il contratto in scadenza nel 2027.\n\n## juve, si apre la pista alisson\n\n— [...] Se invece il budget fosse più ampio e i dirigenti bianconeri volessero fare una scelta di più ampio raggio, con un portiere in grado di avere più anni di carriera davanti, ecco che la via principale porterebbe a Londra, dove da ormai tre anni Gugliemo Vicario difende i pali del Tottenham. Negli ultimi giorni ci sono sono stati nuovi contatti con l'entourage del giocatore, anche per contrastare la forte concorrenza dell'Inter e guadagnare la pole position. L'ex numero uno dell'Empoli, 30 anni da compiere, vorrebbe far rientro in Serie A (anche perché gli Spurs, esclusa la vittoria della scorsa Europa League. in queste stagioni hanno faticato parecchio) e il suo contratto in scadenza nel 2028 mette la società inglese nelle condizioni di non poter avere pretese eccessive. La valutazione che",
-    "ob1_score": 70,
-    "source_name": "www.gazzetta.it",
-    "source_url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/24-02-2026/juve-vicario-e-alisson-per-il-dopo-di-gregorio.shtml",
-    "discovered_at": "2026-12-05T06:54:02.137711",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "7b1ebdde0984efef0a21bddda5c3c8fd",
     "player_name": "Arón Sánchez",
     "region": "ITALY",
@@ -34185,26 +34083,6 @@
     "tm_enriched": true
   },
   {
-    "id": "326a774354a6a8fb0041919e71494a09",
-    "player_name": "Orazio Pannitteri",
-    "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "Attaccante svincolato in Serie C Girone C",
-    "ob1_score": 68,
-    "source_name": "www.transfermarkt.it",
-    "source_url": "https://www.transfermarkt.it/serie-c-girone-c/vertragslosespieler/wettbewerb/IT3C",
-    "discovered_at": "2026-12-05T06:54:02.138606",
-    "league_id": "italy_serie_c_d",
-    "tm_url": "https://www.transfermarkt.it/orazio-pannitteri/profil/spieler/526021",
-    "tm_verified_at": "2026-12-05T07:12:45+00:00",
-    "birth_date": "17/08/1999",
-    "age": 27,
-    "current_club": "svincolato",
-    "role_name": "Ala destra",
-    "foot": "sinistro",
-    "agent": "20 Sport"
-  },
-  {
     "id": "ac5e42e6aa54d71980a6fc9fa4cda2d4",
     "player_name": "Giorgi Kvernadze",
     "region": "ITALY",
@@ -34214,30 +34092,6 @@
     "source_name": "www.calciomercato.com",
     "source_url": "https://www.calciomercato.com/notizie/kvernadze-dall-interesse-di-roma-e-napoli-alla-clausola-nel-contratto-il-piano-del-frosinone-per-gennaio/blt81215a2128a4dab5",
     "discovered_at": "2026-12-05T06:54:02.139015",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "885ca1d2cde1d8f360931681616a1a7b",
-    "player_name": "Luigi Caccavo",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Talento emergente in Serie C, potenziale mercato",
-    "ob1_score": 62,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/il-punto/settimana-trampolino-lancio-caccavo-l-ultimo-tanti-440278",
-    "discovered_at": "2026-12-05T06:54:02.139116",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "4fc207a93d95d55476ba35fcdb2360c3",
-    "player_name": "Jadon Sancho",
-    "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "Giocatore svincolato disponibile sul mercato",
-    "ob1_score": 66,
-    "source_name": "www.calciomercato.com",
-    "source_url": "https://www.calciomercato.com/liste/i-migliori-svincolati-sul-mercato-brozovic-belotti-sancho-guerreiro-sterling-e-quanti-top-player-disponibili/blt9edf913630f4caea",
-    "discovered_at": "2026-12-05T06:54:02.139449",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -34253,15 +34107,51 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "00113dfc43c116ebb24980119d5bd0aa",
-    "player_name": "Raheem Sterling",
+    "id": "ea942790f846ed0d5c11282a00b2e476",
+    "player_name": "Di Gregorio",
     "region": "ITALY",
     "opportunity_type": "svincolato",
-    "description": "Giocatore svincolato disponibile sul mercato",
+    "description": "D'altronde, che il numero uno fosse un ruolo che i dirigenti bianconeri avevano deciso di rinforzare nell'estate del 2026 si era capito già nei mesi scorsi, quando si è provato a sondare la disponibilità di Mike Maignan di trasferirsi alla Continassa a parametro zero. Il recente rinnovo del francese col Milan, però, impone ora di percorrere altre strade. E, nell'attesa di capire se nelle casse juventine entreranno i 60 milioni garantiti dalla partecipazione alla prossima Champions League, si scandaglia il mercato alla ricerca di occasioni. Se il budget di Comolli in estate fosse risicato, ecco che la pista principale porterebbe a Liverpool, da quel 33enne brasiliano con un passato nella Roma... di Spalletti. Alisson, infatti, era il portiere di coppa dell'ultima avventura in giallorosso [...] ## Il brasiliano, in scadenza nel 2027 con il Liverpool, garantirebbe affidabilità e, soprattutto, esperienza. E ha già lavorato con Spalletti a Roma\n\nTu chiamale se vuoi, occasioni. Alle prese con quella che potrebbe essere una vera rivoluzione tra i pali nella prossima estate (con Di Gregorio sotto esame dopo i recenti errori, Perin che vorrebbe tornare a giocare titolare e Pinsoglio che pensa al ritiro), la Juve guarda soprattutto alla Premier League. E, oltre a Vicario, mette gli occhi pure su Alisson Becker, portiere del Liverpool con il contratto in scadenza nel 2027.\n\n## juve, si apre la pista alisson\n\n—",
     "ob1_score": 66,
-    "source_name": "www.calciomercato.com",
-    "source_url": "https://www.calciomercato.com/liste/i-migliori-svincolati-sul-mercato-brozovic-belotti-sancho-guerreiro-sterling-e-quanti-top-player-disponibili/blt9edf913630f4caea",
-    "discovered_at": "2026-12-05T06:54:02.139643",
+    "source_name": "www.gazzetta.it",
+    "source_url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/24-02-2026/juve-vicario-e-alisson-per-il-dopo-di-gregorio.shtml",
+    "discovered_at": "2026-12-05T20:07:51.221310",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "bf3d9657e334442be0e709e100d7b9ae",
+    "player_name": "Potenza Calcio",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Giocatori svincolati Tutto. Potenza Calcio Campione Serie C (C) 1. Giocatori Rosa: 25 Età media: 25,6 Stranieri: 3 12,0. Stagione 26/27 25/26 24/25 23/24",
+    "ob1_score": 62,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/potenza-calcio/kader/verein/7197",
+    "discovered_at": "2026-12-05T20:07:51.221656",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "1437f32b0f7b47dd4d7e62e488c9cde6",
+    "player_name": "Atalanta Under",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Su tutti spicca l’attaccante Dominic Vavassori (2005) autore di 8 gol che conferma la sua crescita dopo l’ottima precedente stagione e già chiamato diverse volte quest’anno in prima squadra da Palladino. Passando per altri reparti: il centrocampista Alberto Manzoni (2005) autore di 8 gol in questo campionato, il difensore Relja Obric (2006), più volte chiamato da Palladino, e il portiere Paolo Vismara (2003) si sono messi in luce e in ottica prima squadra sono tra i prospetti che potrebbero fare benissimo in prima squadra Nel corso della regular season si sono messi in luce pure due nuovi arrivati: il centrocampista Levak (2006) e l’attaccante Misitano (2005) entrambi arrivati la scorsa estate dalla primavera della Roma ed entrambi autori di 7 gol in campionato. Il tecnico Bocchetti, alla [...] #### SPORT\n\n#### Mondo Gazzetta\n\n### \n\natalanta\n\n# Progetto, giovani e fuoriquota dell'academy: i segreti dell'Atalanta U23 abbonata ai playoff\n\nFrancesco Sarubbi\n\n## La squadra affidata a Bocchetti per il terzo anno consecutivo centra la fase promozione. Se la vedrà con la Casertana, puntando su un vivaio organizzato e su tanti talenti. Vavassori segna, Obric (già convocato da Palladino) difende [...] La classifica rende felice l’Atalanta U23, che per il terzo anno consecutivo è riuscita a qualificarsi ai playoff grazie al pareggio all’ultima giornata con il Catania. Al primo turno affronterà la Casertana con l’obbligo di vincere nei 90’ per poter passare il turno. Questo risultato premia il lavoro della società che dalla sua nascita ha sempre centrato la post-season, un traguardo unico. Merito anche del grandissimo lavoro della dirigenza che è sempre presente per trasmettere la sua vicinanza a questo progetto, in cui crede fortemente. Quest’anno la squadra ha trovato maggiori difficoltà, ma si è dovuta scontrare per la prima volta con le difficoltà del girone C, dopo l’esperienza dei primi due anni nel girone del nord, ha affrontato squadre e ambienti molto più complicati.",
+    "ob1_score": 58,
+    "source_name": "www.gazzetta.it",
+    "source_url": "https://www.gazzetta.it/Calcio/altri-campionati/27-04-2026/serie-c-il-bilancio-dell-atalanta-under-23-ancora-ai-playoff_amp.shtml",
+    "discovered_at": "2026-12-05T20:07:51.221877",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "c174dc5733b6e7b7e6d98c1a7665eb2a",
+    "player_name": "Aurora Pro Patria",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Ora è ufficiale: Inter Under 23, Aurora Pro Patria e Ravenna sono state ammesse al campionato di serie C della prossima stagione. Il Consiglio Federale ha infatti reintegrato l'organico della Lega Pro decidendo di riammettere la società Aurora Pro Patria, in luogo dell'intervenuta dichiarazione giudiziale della Lucchese 1905 e della conseguente non ammissione al campionato, e le società Inter Under 23 e Ravenna Football Club, secondo l'ordine stabilito con il criterio dell'alternanza per i ripescaggi.\n\nLa Gazzetta dello Sport\n\n© RIPRODUZIONE RISERVATA [...] ## Il Consiglio Federale ha reintegrato l'organico della Lega Pro dopo l'esclusione della Lucchese. Ammesse anche Aurora Pro Patria e Ravenna\n\nMILAN, ITALY - APRIL 29:  FC Internazionale Milano coach Stefano Vecchi looks on during the Primavera Tim juvenile match between FC Internazionale and Bologna FC at Centro di Formazione Suning - Giacinto facchetti on April 29, 2017 in Milan, Italy.  (Photo by Marco Luzzani - Inter/Inter via Getty Images)",
+    "ob1_score": 62,
+    "source_name": "www.gazzetta.it",
+    "source_url": "https://www.gazzetta.it/Calcio/altri-campionati/24-07-2025/inter-under-23-aurora-pro-patria-e-ravenna-ammesse-in-serie-c.shtml",
+    "discovered_at": "2026-12-05T20:07:51.222107",
     "league_id": "italy_serie_c_d"
   }
 ]
