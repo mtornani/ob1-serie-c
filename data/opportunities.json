@@ -2863,10 +2863,34 @@
     "enrichment_source": "Enrichment:groq",
     "player_profile": {
       "enrichment_source": "Enrichment:groq",
-      "tm_url": "https://www.transfermarkt.it/claudio-gentile/profil/spieler/128893"
+      "tm_url": "https://www.transfermarkt.it/claudio-gentile/profil/spieler/128893",
+      "nationality": "Italia",
+      "birth_date": "1953-09-27",
+      "appearances": 71,
+      "goals": 1,
+      "current_club": "Ritiro"
     },
-    "tm_enriched": false,
-    "tm_url": "https://www.transfermarkt.it/claudio-gentile/profil/spieler/128893"
+    "tm_enriched": true,
+    "tm_url": "https://www.transfermarkt.it/claudio-gentile/profil/spieler/128893",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Ritiro",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:03:07.549263+00:00",
+            "url": "https://www.transfermarkt.it/claudio-gentile/profil/spieler/128893"
+          }
+        ]
+      }
+    },
+    "nationality": "Italia",
+    "birth_date": "1953-09-27",
+    "appearances": 71,
+    "goals": 1,
+    "current_club": "Ritiro",
+    "role_name": "Terzino destro",
+    "role": "Terzino destro"
   },
   {
     "id": "ed6765915a832e1b9c864356b946c10e",
@@ -3939,7 +3963,58 @@
     "source_name": "Gemini Search",
     "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjoeQET2MWoz-qikpQJcpGPwh5Cflm8bkOg7weIwJ0vvdVXT1P1skTJVMzGfhxlNWJuWH58Y1DX5_8suzM3UHdXbG6nXZSqFO1YCxAfaU-30W_BuJzN-E6xiueC2rLOF7ou9iOZT14O-AjrMFJGTyUbUXqk6pSU9g20dHVT9kU0x34RuuQwJEh0CytKj8av63P1gn4UWr3lCMrc0zxzJZYYz8",
     "discovered_at": "2026-08-03T03:23:33.430207",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Spezia Calcio",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341777+00:00",
+            "url": "https://www.transfermarkt.it/carmelo-limonelli/profil/spieler/978815"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "175000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341800+00:00",
+            "url": "https://www.transfermarkt.it/carmelo-limonelli/profil/spieler/978815"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "23",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341804+00:00",
+            "url": "https://www.transfermarkt.it/carmelo-limonelli/profil/spieler/978815",
+            "nota": "da data di nascita 2003-02-24"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 175000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "175 mila €",
+    "height_cm": 171,
+    "birth_date": "2003-02-24",
+    "tm_url": "https://www.transfermarkt.it/carmelo-limonelli/profil/spieler/978815",
+    "current_club": "Spezia Calcio",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 175000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "175 mila €",
+      "height_cm": 171,
+      "birth_date": "2003-02-24",
+      "tm_url": "https://www.transfermarkt.it/carmelo-limonelli/profil/spieler/978815",
+      "current_club": "Spezia Calcio"
+    },
+    "age": 23,
+    "role_name": "Trequartista",
+    "role": "Trequartista",
+    "tm_enriched": true
   },
   {
     "id": "ac076124f9b10ce49e29c5b32a19733c",
@@ -23980,7 +24055,58 @@
     "source_name": "www.sportitalia.it",
     "source_url": "https://www.sportitalia.it/2026/09/15/esclusiva-si-parma-riflessioni-su-cuesta-valutazioni-in-corso-sul-futuro/",
     "discovered_at": "2026-09-18T10:53:59.058429",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Clube Vasco da Gama",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341708+00:00",
+            "url": "https://www.transfermarkt.it/carlos-cuesta/profil/spieler/474589"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "8000000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341712+00:00",
+            "url": "https://www.transfermarkt.it/carlos-cuesta/profil/spieler/474589"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "27",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341715+00:00",
+            "url": "https://www.transfermarkt.it/carlos-cuesta/profil/spieler/474589",
+            "nota": "da data di nascita 1999-03-09"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 8000000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "8,00 mln €",
+    "height_cm": 179,
+    "birth_date": "1999-03-09",
+    "tm_url": "https://www.transfermarkt.it/carlos-cuesta/profil/spieler/474589",
+    "current_club": "Clube Vasco da Gama",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 8000000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "8,00 mln €",
+      "height_cm": 179,
+      "birth_date": "1999-03-09",
+      "tm_url": "https://www.transfermarkt.it/carlos-cuesta/profil/spieler/474589",
+      "current_club": "Clube Vasco da Gama"
+    },
+    "age": 27,
+    "role_name": "Difensore centrale",
+    "role": "Difensore centrale",
+    "tm_enriched": true
   },
   {
     "id": "bd546bf9a8c2d2fc7e2208bd425c5ae0",
@@ -27059,13 +27185,57 @@
     "source_url": "https://www.tuttoc.com/ufficialita/atalanta-u23-dalla-carrarese-scheffer-prestito-con-opzione-di-riscatto-387531",
     "discovered_at": "2026-10-03T16:00:10.933114",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:groq",
+    "enrichment_source": "Enrichment:regex",
     "tm_url": "https://www.transfermarkt.it/mateo-scheffer-bracco/profil/spieler/1152997",
     "player_profile": {
-      "enrichment_source": "Enrichment:groq",
-      "tm_url": "https://www.transfermarkt.it/mateo-scheffer-bracco/profil/spieler/1152997"
+      "enrichment_source": "Enrichment:regex",
+      "tm_url": "https://www.transfermarkt.it/mateo-scheffer-bracco/profil/spieler/1152997",
+      "foot": "destro",
+      "market_value": 150000,
+      "market_value_formatted": "150 mila €",
+      "height_cm": 177,
+      "birth_date": "2004-10-07",
+      "current_club": "Pineto Calcio"
     },
-    "tm_enriched": false
+    "tm_enriched": true,
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Pineto Calcio",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341825+00:00",
+            "url": "https://www.transfermarkt.it/mateo-scheffer-bracco/profil/spieler/1152997"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "150000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341828+00:00",
+            "url": "https://www.transfermarkt.it/mateo-scheffer-bracco/profil/spieler/1152997"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "22",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341832+00:00",
+            "url": "https://www.transfermarkt.it/mateo-scheffer-bracco/profil/spieler/1152997",
+            "nota": "da data di nascita 2004-10-07"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 150000,
+    "market_value_formatted": "150 mila €",
+    "height_cm": 177,
+    "birth_date": "2004-10-07",
+    "current_club": "Pineto Calcio",
+    "age": 22,
+    "role_name": "Terzino destro",
+    "role": "Terzino destro"
   },
   {
     "id": "85d1fafcf33ed3e60ef15a8711ce14f3",
@@ -27671,7 +27841,46 @@
     "source_name": "www.sportitalia.it",
     "source_url": "https://www.sportitalia.it/2026/10/14/feyenoord-como-3-2-beffa-per-fabregas-i-lariani-cadono-a-rotterdam/",
     "discovered_at": "2026-10-15T03:59:45.172248",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Ritiro",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341849+00:00",
+            "url": "https://www.transfermarkt.it/cesc-fabregas/profil/spieler/8806"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "39",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341852+00:00",
+            "url": "https://www.transfermarkt.it/cesc-fabregas/profil/spieler/8806",
+            "nota": "da data di nascita 1987-05-04"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "enrichment_source": "Enrichment:regex",
+    "height_cm": 179,
+    "birth_date": "1987-05-04",
+    "tm_url": "https://www.transfermarkt.it/cesc-fabregas/profil/spieler/8806",
+    "current_club": "Ritiro",
+    "player_profile": {
+      "foot": "destro",
+      "enrichment_source": "Enrichment:regex",
+      "height_cm": 179,
+      "birth_date": "1987-05-04",
+      "tm_url": "https://www.transfermarkt.it/cesc-fabregas/profil/spieler/8806",
+      "current_club": "Ritiro"
+    },
+    "age": 39,
+    "role_name": "Centrocampista",
+    "role": "Centrocampista",
+    "tm_enriched": true
   },
   {
     "id": "1a89998ca0297f8109efc0f4703cf5b2",
@@ -28365,13 +28574,57 @@
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=447301",
     "discovered_at": "2026-10-14T16:52:03.700497",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:unknown",
+    "enrichment_source": "Enrichment:regex",
     "tm_url": "https://www.transfermarkt.it/edoardo-bovolon/profil/spieler/386829",
     "player_profile": {
-      "enrichment_source": "Enrichment:unknown",
-      "tm_url": "https://www.transfermarkt.it/edoardo-bovolon/profil/spieler/386829"
+      "enrichment_source": "Enrichment:regex",
+      "tm_url": "https://www.transfermarkt.it/edoardo-bovolon/profil/spieler/386829",
+      "foot": "destro",
+      "market_value": 125000,
+      "market_value_formatted": "125 mila €",
+      "height_cm": 183,
+      "birth_date": "1998-06-05",
+      "current_club": "Desenzano FC"
     },
-    "tm_enriched": false
+    "tm_enriched": true,
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Desenzano FC",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T06:58:33.088343+00:00",
+            "url": "https://www.transfermarkt.it/edoardo-bovolon/profil/spieler/386829"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "125000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T06:58:33.088349+00:00",
+            "url": "https://www.transfermarkt.it/edoardo-bovolon/profil/spieler/386829"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "28",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T06:58:33.088355+00:00",
+            "url": "https://www.transfermarkt.it/edoardo-bovolon/profil/spieler/386829",
+            "nota": "da data di nascita 1998-06-05"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 125000,
+    "market_value_formatted": "125 mila €",
+    "height_cm": 183,
+    "birth_date": "1998-06-05",
+    "current_club": "Desenzano FC",
+    "age": 28,
+    "role_name": "Mediano",
+    "role": "Mediano"
   },
   {
     "id": "912e879bfbf84835717a1c5a23a31fa0",
@@ -28875,7 +29128,34 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=447432",
     "discovered_at": "2026-10-17T03:43:32.026869",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Ritiro",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:06:34.503105+00:00",
+            "url": "https://www.transfermarkt.it/carlo-perrone/profil/spieler/388590"
+          }
+        ]
+      }
+    },
+    "nationality": "Italia",
+    "enrichment_source": "Enrichment:groq",
+    "birth_date": "1960-10-12",
+    "tm_url": "https://www.transfermarkt.it/carlo-perrone/profil/spieler/388590",
+    "current_club": "Ritiro",
+    "player_profile": {
+      "nationality": "Italia",
+      "enrichment_source": "Enrichment:groq",
+      "birth_date": "1960-10-12",
+      "tm_url": "https://www.transfermarkt.it/carlo-perrone/profil/spieler/388590",
+      "current_club": "Ritiro"
+    },
+    "role_name": "Libero",
+    "role": "Libero",
+    "tm_enriched": true
   },
   {
     "id": "cc5344998b6330b821cd8d1b13e8cf91",
@@ -29198,13 +29478,57 @@
     "source_url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/18-03-2026/mercato-inter-kone-palestra-e-muharemovic-nel-mirino-le-trattative.shtml",
     "discovered_at": "2026-10-19T12:41:27.446745",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:groq",
+    "enrichment_source": "Enrichment:regex",
     "player_profile": {
-      "enrichment_source": "Enrichment:groq",
-      "tm_url": "https://www.transfermarkt.it/tarik-muharemovic/profil/spieler/679423"
+      "enrichment_source": "Enrichment:regex",
+      "tm_url": "https://www.transfermarkt.it/tarik-muharemovic/profil/spieler/679423",
+      "foot": "sinistro",
+      "market_value": 40000000,
+      "market_value_formatted": "40,00 mln €",
+      "height_cm": 192,
+      "birth_date": "2003-02-28",
+      "current_club": "Leeds United"
     },
-    "tm_enriched": false,
-    "tm_url": "https://www.transfermarkt.it/tarik-muharemovic/profil/spieler/679423"
+    "tm_enriched": true,
+    "tm_url": "https://www.transfermarkt.it/tarik-muharemovic/profil/spieler/679423",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Leeds United",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T06:58:33.088383+00:00",
+            "url": "https://www.transfermarkt.it/tarik-muharemovic/profil/spieler/679423"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "40000000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T06:58:33.088387+00:00",
+            "url": "https://www.transfermarkt.it/tarik-muharemovic/profil/spieler/679423"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "23",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T06:58:33.088390+00:00",
+            "url": "https://www.transfermarkt.it/tarik-muharemovic/profil/spieler/679423",
+            "nota": "da data di nascita 2003-02-28"
+          }
+        ]
+      }
+    },
+    "foot": "sinistro",
+    "market_value": 40000000,
+    "market_value_formatted": "40,00 mln €",
+    "height_cm": 192,
+    "birth_date": "2003-02-28",
+    "current_club": "Leeds United",
+    "age": 23,
+    "role_name": "Difensore centrale",
+    "role": "Difensore centrale"
   },
   {
     "id": "693defd3588302ee406043ffe7fc0a26",
@@ -31299,13 +31623,57 @@
     "source_url": "https://www.gazzetta.it/Calcio/Calciomercato/Juventus/12-11-2025/juve-yildiz-rinnovo-bloccato-trattativa-mercato.shtml",
     "discovered_at": "2026-11-10T14:36:46.418777",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:groq",
+    "enrichment_source": "Enrichment:sports-skills",
     "tm_url": "https://www.transfermarkt.it/carlo-pinsoglio/profil/spieler/75411",
     "player_profile": {
-      "enrichment_source": "Enrichment:groq",
-      "tm_url": "https://www.transfermarkt.it/carlo-pinsoglio/profil/spieler/75411"
+      "enrichment_source": "Enrichment:sports-skills",
+      "tm_url": "https://www.transfermarkt.it/carlo-pinsoglio/profil/spieler/75411",
+      "foot": "sinistro",
+      "market_value": 200000,
+      "market_value_formatted": "200 mila €",
+      "height_cm": 194,
+      "birth_date": "1990-03-16",
+      "current_club": "Juventus FC"
     },
-    "tm_enriched": false
+    "tm_enriched": true,
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Juventus FC",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341652+00:00",
+            "url": "https://www.transfermarkt.it/carlo-pinsoglio/profil/spieler/75411"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "200000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341667+00:00",
+            "url": "https://www.transfermarkt.it/carlo-pinsoglio/profil/spieler/75411"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "36",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:12:03.341674+00:00",
+            "url": "https://www.transfermarkt.it/carlo-pinsoglio/profil/spieler/75411",
+            "nota": "da data di nascita 1990-03-16"
+          }
+        ]
+      }
+    },
+    "foot": "sinistro",
+    "market_value": 200000,
+    "market_value_formatted": "200 mila €",
+    "height_cm": 194,
+    "birth_date": "1990-03-16",
+    "current_club": "Juventus FC",
+    "age": 36,
+    "role_name": "Portiere",
+    "role": "Portiere"
   },
   {
     "id": "ba716e36769c57f7651d0eacf5da39a7",
@@ -33371,7 +33739,58 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450241",
     "discovered_at": "2026-12-02T01:42:48.512214",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Cosenza Calcio",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:03:07.549210+00:00",
+            "url": "https://www.transfermarkt.it/antonio-dalena/profil/spieler/391408"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "75000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:03:07.549221+00:00",
+            "url": "https://www.transfermarkt.it/antonio-dalena/profil/spieler/391408"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "28",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:03:07.549229+00:00",
+            "url": "https://www.transfermarkt.it/antonio-dalena/profil/spieler/391408",
+            "nota": "da data di nascita 1998-02-24"
+          }
+        ]
+      }
+    },
+    "foot": "sinistro",
+    "market_value": 75000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "75 mila €",
+    "height_cm": 175,
+    "birth_date": "1998-02-24",
+    "tm_url": "https://www.transfermarkt.it/antonio-dalena/profil/spieler/391408",
+    "current_club": "Cosenza Calcio",
+    "player_profile": {
+      "foot": "sinistro",
+      "market_value": 75000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "75 mila €",
+      "height_cm": 175,
+      "birth_date": "1998-02-24",
+      "tm_url": "https://www.transfermarkt.it/antonio-dalena/profil/spieler/391408",
+      "current_club": "Cosenza Calcio"
+    },
+    "age": 28,
+    "role_name": "Mediano",
+    "role": "Mediano",
+    "tm_enriched": true
   },
   {
     "id": "375d34fd1b83834f276e4b3d6c0e492d",
@@ -33395,7 +33814,42 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450235",
     "discovered_at": "2026-12-02T01:42:48.512926",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Ritiro",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T06:58:33.088264+00:00",
+            "url": "https://www.transfermarkt.it/alessandro-altobelli/profil/spieler/116678"
+          }
+        ]
+      }
+    },
+    "nationality": "Italia",
+    "foot": "sinistro",
+    "enrichment_source": "Enrichment:groq",
+    "height_cm": 181,
+    "birth_date": "1955-11-28",
+    "tm_url": "https://www.transfermarkt.it/alessandro-altobelli/profil/spieler/116678",
+    "appearances": 61,
+    "goals": 25,
+    "current_club": "Ritiro",
+    "player_profile": {
+      "nationality": "Italia",
+      "foot": "sinistro",
+      "enrichment_source": "Enrichment:groq",
+      "height_cm": 181,
+      "birth_date": "1955-11-28",
+      "tm_url": "https://www.transfermarkt.it/alessandro-altobelli/profil/spieler/116678",
+      "appearances": 61,
+      "goals": 25,
+      "current_club": "Ritiro"
+    },
+    "role_name": "Punta centrale",
+    "role": "Punta centrale",
+    "tm_enriched": true
   },
   {
     "id": "03c6050c11ef59da55560e13e73887f6",
@@ -33407,7 +33861,45 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450203",
     "discovered_at": "2026-12-02T01:42:48.513035",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Ritiro",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T06:58:33.088409+00:00",
+            "url": "https://www.transfermarkt.it/andrea-lisuzzo/profil/spieler/102777"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "45",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T06:58:33.088412+00:00",
+            "url": "https://www.transfermarkt.it/andrea-lisuzzo/profil/spieler/102777",
+            "nota": "da data di nascita 1981-01-26"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "enrichment_source": "Enrichment:sports-skills",
+    "height_cm": 183,
+    "birth_date": "1981-01-26",
+    "tm_url": "https://www.transfermarkt.it/andrea-lisuzzo/profil/spieler/102777",
+    "current_club": "Ritiro",
+    "player_profile": {
+      "foot": "destro",
+      "enrichment_source": "Enrichment:sports-skills",
+      "height_cm": 183,
+      "birth_date": "1981-01-26",
+      "tm_url": "https://www.transfermarkt.it/andrea-lisuzzo/profil/spieler/102777",
+      "current_club": "Ritiro"
+    },
+    "role_name": "Difensore centrale",
+    "role": "Difensore centrale",
+    "tm_enriched": true
   },
   {
     "id": "6d6d321d2f25d0d0916a70025ee39f8c",
@@ -33616,5 +34108,160 @@
     "role_name": "Centrocampista",
     "foot": "destro",
     "agent": "E2A"
+  },
+  {
+    "id": "ea942790f846ed0d5c11282a00b2e476",
+    "player_name": "Di Gregorio",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "D'altronde, che il numero uno fosse un ruolo che i dirigenti bianconeri avevano deciso di rinforzare nell'estate del 2026 si era capito già nei mesi scorsi, quando si è provato a sondare la disponibilità di Mike Maignan di trasferirsi alla Continassa a parametro zero. Il recente rinnovo del francese col Milan, però, impone ora di percorrere altre strade. E, nell'attesa di capire se nelle casse juventine entreranno i 60 milioni garantiti dalla partecipazione alla prossima Champions League, si scandaglia il mercato alla ricerca di occasioni. Se il budget di Comolli in estate fosse risicato, ecco che la pista principale porterebbe a Liverpool, da quel 33enne brasiliano con un passato nella Roma... di Spalletti. Alisson, infatti, era il portiere di coppa dell'ultima avventura in giallorosso [...] ## Il brasiliano, in scadenza nel 2027 con il Liverpool, garantirebbe affidabilità e, soprattutto, esperienza. E ha già lavorato con Spalletti a Roma\n\nTu chiamale se vuoi, occasioni. Alle prese con quella che potrebbe essere una vera rivoluzione tra i pali nella prossima estate (con Di Gregorio sotto esame dopo i recenti errori, Perin che vorrebbe tornare a giocare titolare e Pinsoglio che pensa al ritiro), la Juve guarda soprattutto alla Premier League. E, oltre a Vicario, mette gli occhi pure su Alisson Becker, portiere del Liverpool con il contratto in scadenza nel 2027.\n\n## juve, si apre la pista alisson\n\n— [...] Se invece il budget fosse più ampio e i dirigenti bianconeri volessero fare una scelta di più ampio raggio, con un portiere in grado di avere più anni di carriera davanti, ecco che la via principale porterebbe a Londra, dove da ormai tre anni Gugliemo Vicario difende i pali del Tottenham. Negli ultimi giorni ci sono sono stati nuovi contatti con l'entourage del giocatore, anche per contrastare la forte concorrenza dell'Inter e guadagnare la pole position. L'ex numero uno dell'Empoli, 30 anni da compiere, vorrebbe far rientro in Serie A (anche perché gli Spurs, esclusa la vittoria della scorsa Europa League. in queste stagioni hanno faticato parecchio) e il suo contratto in scadenza nel 2028 mette la società inglese nelle condizioni di non poter avere pretese eccessive. La valutazione che",
+    "ob1_score": 70,
+    "source_name": "www.gazzetta.it",
+    "source_url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/24-02-2026/juve-vicario-e-alisson-per-il-dopo-di-gregorio.shtml",
+    "discovered_at": "2026-12-05T06:54:02.137711",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "7b1ebdde0984efef0a21bddda5c3c8fd",
+    "player_name": "Arón Sánchez",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "In primo pianoCalciomercatoValori di mercatoDatabaseStatisticheCommunityGaming I più cliccati * : Serie A * : Serie B * : Coppa Italia * : Inter * : AC Milan * : Juventus FC Procuratori * Agent Support * Agenzie di giocatori * Servizio Premium * Analisi Valori di Mercato * Calciomercato * Diretta mercato * What's my value? * Giocatori più preziosi (Serie A)\") * Giocatori più preziosi (Mondo)\") * Giocatori in scadenza * Giocatori svincolati * Tutto il forum * Scommesse Agents Mobil * Agent Support * Agenzie di giocatori * Servizio Premium # #3 Arón **Sánchez** Juan Pablo II ACD Juan Pablo II College * Nato il: 04/05/2003 (23) * Luogo di nascita: : Perù Lima * Nazionalità: : Perù Perù * Altezza: 1,85 m * Posizione: Difensore centrale * Era nazionale: : PerùPerù * Gare/gol: 0/ 0 325 mila € Aggiornato al: 05/06/2026 Liga 1 Clausura 2026- Statistiche * : PresenzePartite 2 * : minuti per golGol 0 * : AssistAssist 0 * Ammonizioni 0 * Doppie ammonizioni 0 * Espulsioni 0 Titolare Minuti giocati Partecipazione gol Rendimento dettagliato ## Informazioni Ruolo Ruolo naturale:Difensore centrale Valore di mercato Valore attuale: 325 mila €\"): Forum\") Valore più alto: 625 mila € Aggiornato al: 05/06/2026 Evoluzione VdM & piazzamenti Dati & fatti Nome completo:José Arón Sánchez Flores Nato il:04/05/2003 (23)Luogo di nascita:Lima: PerùAltezza:1,85 m Nazionalità:: PerùPerù Posizione: Difesa - Difensore centrale Piede:destro Procuratore:JGS Squadra attuale: : Club Juan Pablo II CollegeClub Juan Pablo II CollegeIn rosa da: 20/01/2025 Scadenza:31/12/2026 Ultimo prolungamento:29/12/2025 Social Media: Transfermarkt Video Rendimento Totale: Rendimento dettagliato Incontri Liga 1 Clausura1. giornata venerdì 17/07/2026 - 18:00 Liga 1 Clausura2. giornata sabato 25/07/2026 - 20:15 ## Carriera in Nazionale Nazionale ## Confronta Arón Sánchez con Confronta giocatori ## Chi preferisci? Tra questi giocatori preferisco... Giocatori più preziosi del mondoUltimi trasferimentiUltime dal mercatoGli ultimi valori aggiornatiClassifica mondiale FIFAMigliori Bookmakers **Entra nel team di TM** **Chi siamo** Il nostro teamFAQ **Social Media** Transfermarkt Company Projects © Transfermarkt 2026 Informazioni legaliTrattamento dei datiPrivacy)Annulla tracciamento)Condizioni d'uso Annulla tracciamento Ha revocato con successo il suo consenso all'uso di Transfermarkt con tracciamento e cookie. Ora può scegliere tra l'abbonamento Contentpass e l'utilizzo con pubblicità personalizzata, cookie e tracciamento.",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/aron-sanchez/profil/spieler/662695",
+    "discovered_at": "2026-12-05T06:54:02.138179",
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Sporting Club Escaldes",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:03:07.549287+00:00",
+            "url": "https://www.transfermarkt.it/aaron-sanchez/profil/spieler/246028"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "100000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:03:07.549292+00:00",
+            "url": "https://www.transfermarkt.it/aaron-sanchez/profil/spieler/246028"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "30",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-05T07:03:07.549298+00:00",
+            "url": "https://www.transfermarkt.it/aaron-sanchez/profil/spieler/246028",
+            "nota": "da data di nascita 1996-06-05"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 100000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "100 mila €",
+    "height_cm": 183,
+    "birth_date": "1996-06-05",
+    "tm_url": "https://www.transfermarkt.it/aaron-sanchez/profil/spieler/246028",
+    "current_club": "Sporting Club Escaldes",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 100000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "100 mila €",
+      "height_cm": 183,
+      "birth_date": "1996-06-05",
+      "tm_url": "https://www.transfermarkt.it/aaron-sanchez/profil/spieler/246028",
+      "current_club": "Sporting Club Escaldes"
+    },
+    "age": 30,
+    "role_name": "Punta centrale",
+    "role": "Punta centrale",
+    "tm_enriched": true
+  },
+  {
+    "id": "326a774354a6a8fb0041919e71494a09",
+    "player_name": "Orazio Pannitteri",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Attaccante svincolato in Serie C Girone C",
+    "ob1_score": 68,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/serie-c-girone-c/vertragslosespieler/wettbewerb/IT3C",
+    "discovered_at": "2026-12-05T06:54:02.138606",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/orazio-pannitteri/profil/spieler/526021",
+    "tm_verified_at": "2026-12-05T07:12:45+00:00",
+    "birth_date": "17/08/1999",
+    "age": 27,
+    "current_club": "svincolato",
+    "role_name": "Ala destra",
+    "foot": "sinistro",
+    "agent": "20 Sport"
+  },
+  {
+    "id": "ac5e42e6aa54d71980a6fc9fa4cda2d4",
+    "player_name": "Giorgi Kvernadze",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Clausola fino al 30/06/2028, possibile mercato",
+    "ob1_score": 60,
+    "source_name": "www.calciomercato.com",
+    "source_url": "https://www.calciomercato.com/notizie/kvernadze-dall-interesse-di-roma-e-napoli-alla-clausola-nel-contratto-il-piano-del-frosinone-per-gennaio/blt81215a2128a4dab5",
+    "discovered_at": "2026-12-05T06:54:02.139015",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "885ca1d2cde1d8f360931681616a1a7b",
+    "player_name": "Luigi Caccavo",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Talento emergente in Serie C, potenziale mercato",
+    "ob1_score": 62,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/il-punto/settimana-trampolino-lancio-caccavo-l-ultimo-tanti-440278",
+    "discovered_at": "2026-12-05T06:54:02.139116",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "4fc207a93d95d55476ba35fcdb2360c3",
+    "player_name": "Jadon Sancho",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Giocatore svincolato disponibile sul mercato",
+    "ob1_score": 66,
+    "source_name": "www.calciomercato.com",
+    "source_url": "https://www.calciomercato.com/liste/i-migliori-svincolati-sul-mercato-brozovic-belotti-sancho-guerreiro-sterling-e-quanti-top-player-disponibili/blt9edf913630f4caea",
+    "discovered_at": "2026-12-05T06:54:02.139449",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "2cdd7ea68e473a4ae50a3676f86b68ad",
+    "player_name": "Ruben Guerreiro",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Giocatore svincolato disponibile sul mercato",
+    "ob1_score": 66,
+    "source_name": "www.calciomercato.com",
+    "source_url": "https://www.calciomercato.com/liste/i-migliori-svincolati-sul-mercato-brozovic-belotti-sancho-guerreiro-sterling-e-quanti-top-player-disponibili/blt9edf913630f4caea",
+    "discovered_at": "2026-12-05T06:54:02.139547",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "00113dfc43c116ebb24980119d5bd0aa",
+    "player_name": "Raheem Sterling",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Giocatore svincolato disponibile sul mercato",
+    "ob1_score": 66,
+    "source_name": "www.calciomercato.com",
+    "source_url": "https://www.calciomercato.com/liste/i-migliori-svincolati-sul-mercato-brozovic-belotti-sancho-guerreiro-sterling-e-quanti-top-player-disponibili/blt9edf913630f4caea",
+    "discovered_at": "2026-12-05T06:54:02.139643",
+    "league_id": "italy_serie_c_d"
   }
 ]
