@@ -23545,7 +23545,27 @@
     "source_name": "transfermarkt.it",
     "source_url": "https://transfermarkt.it/charlotte-independence/kader/verein/46717",
     "discovered_at": "2026-09-15T11:28:29.427016",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "eta": [
+          {
+            "valore": "30",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-08T18:01:20.194660+00:00",
+            "nota": "da data di nascita 1996-01-01"
+          }
+        ]
+      }
+    },
+    "enrichment_source": "Enrichment:groq",
+    "birth_date": "1996-01-01",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "birth_date": "1996-01-01"
+    },
+    "age": 30,
+    "tm_enriched": true
   },
   {
     "id": "27d2e622876ea31356bff5577be29834",
@@ -26777,27 +26797,6 @@
     "source_url": "https://www.lacasadic.com/?action=read&idnotizia=458961",
     "discovered_at": "2026-10-08T13:07:26.500455",
     "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "150c31e72f058ea63a52cd2acfbaa762",
-    "player_name": "Paulo Dybala",
-    "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "Scadenza 2026, libero a parametro zero",
-    "ob1_score": 66,
-    "source_name": "www.gazzetta.it",
-    "source_url": "https://www.gazzetta.it/Calcio/Calciomercato/storie/01-01-2026/calciomercato-migliori-giocatori-scadenza-2026-dybala-vlahovic-lewandowski/i-grandi-tra-i-parametri-zero.shtml",
-    "discovered_at": "2026-12-06T06:43:12.154227",
-    "league_id": "italy_serie_c_d",
-    "tm_url": "https://www.transfermarkt.it/paulo-dybala/profil/spieler/206050",
-    "tm_verified_at": "2026-12-06T06:56:05+00:00",
-    "birth_date": "15/11/1993",
-    "age": 33,
-    "current_club": "AS Roma",
-    "role_name": "Seconda punta",
-    "foot": "sinistro",
-    "contract_expires": "30/06/2027",
-    "agent": "B.T.A."
   },
   {
     "id": "11ff310cbc7c2247259a78a64ce523f4",
@@ -34299,42 +34298,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "8161f59eaa9b8aad62de216aeca2d2a4",
-    "player_name": "Alessandro Scacchetti",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Portiere del Carpi menzionato nel pareggio",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450669",
-    "discovered_at": "2026-12-08T01:36:54.977642",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "9291bf44ba48f77521f59cc60b0a48a8",
-    "player_name": "Massimo Coda",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Massimo Coda scende di categoria per puntare a vincere",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450657",
-    "discovered_at": "2026-12-08T01:36:54.977766",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "1ec708be4ae46c63d3c48373ddf82b20",
-    "player_name": "Manuel Iori",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Manuel Iori guida Novara verso la salvezza",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450653",
-    "discovered_at": "2026-12-08T01:36:54.977877",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "ed2b2cacd200f506b3c6239602ea813b",
     "player_name": "Jacopo Romio",
     "region": "ITALY",
@@ -34369,5 +34332,96 @@
     "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460887",
     "discovered_at": "2026-12-08T01:36:54.978208",
     "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "ea942790f846ed0d5c11282a00b2e476",
+    "player_name": "Di Gregorio",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "## Il brasiliano, in scadenza nel 2027 con il Liverpool, garantirebbe affidabilità e, soprattutto, esperienza. E ha già lavorato con Spalletti a Roma\n\nTu chiamale se vuoi, occasioni. Alle prese con quella che potrebbe essere una vera rivoluzione tra i pali nella prossima estate (con Di Gregorio sotto esame dopo i recenti errori, Perin che vorrebbe tornare a giocare titolare e Pinsoglio che pensa al ritiro), la Juve guarda soprattutto alla Premier League. E, oltre a Vicario, mette gli occhi pure su Alisson Becker, portiere del Liverpool con il contratto in scadenza nel 2027.\n\n.\n\n## juve, si apre la pista alisson\n\n— [...] \n\nD'altronde, che il numero uno fosse un ruolo che i dirigenti bianconeri avevano deciso di rinforzare nell'estate del 2026 si era capito già nei mesi scorsi, quando si è provato a sondare la disponibilità di Mike Maignan di trasferirsi alla Continassa a parametro zero. Il recente rinnovo del francese col Milan, però, impone ora di percorrere altre strade. E, nell'attesa di capire se nelle casse juventine entreranno i 60 milioni garantiti dalla partecipazione alla prossima Champions League, si scandaglia il mercato alla ricerca di occasioni. Se il budget di Comolli in estate fosse risicato, ecco che la pista principale porterebbe a Liverpool, da quel 33enne brasiliano con un passato nella Roma... di Spalletti. [...] \n# nuovi contatti per vicario alla juve\nin queste stagioni hanno faticato parecchio) e il suo contratto in scadenza nel 2028 mette la società inglese nelle condizioni di non poter avere pretese eccessive. La valutazione che fanno a White Hart Lane è di 25-30 milioni e lo stipendio di Vicario (4,5 milioni all'anno) rientrerebbe nei parametri juventini. Piace anche Marco Carnesecchi dell'Atalanta, tra l'altro grande tifoso juventino in gioventù, ma la richiesta di 40/50 milioni che fanno i Percassi spaventa.\n\n© RIPRODUZIONE RISERVATA",
+    "ob1_score": 66,
+    "source_name": "www.gazzetta.it",
+    "source_url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/24-02-2026/juve-vicario-e-alisson-per-il-dopo-di-gregorio.shtml",
+    "discovered_at": "2026-12-08T17:57:10.614498",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "fa35b3152dde038e4a483ba06f2778b2",
+    "player_name": "Andreas Sommer",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Portiere svincolato, disponibile per Serie C/D estate 2026",
+    "ob1_score": 68,
+    "source_name": "www.calciomercato.com",
+    "source_url": "https://www.calciomercato.com/liste/ufficiale-l-inter-saluta-sommer-grazie-di-tutto-yann-il-portiere-lascia-ed-e-sul-mercato-a-parametro-zero/blt79bf07ccf0a55a89",
+    "discovered_at": "2026-12-08T17:57:10.615037",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "ea90c2dfe28e55e64f10809b68ea6f26",
+    "player_name": "Luka Topalović",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Tra i più preziosi della Serie C nella U23",
+    "ob1_score": 62,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/i-piu-preziosi-della-serie-c-dominano-le-u23-con-una-sola-grande-eccezione/view/news/464441",
+    "discovered_at": "2026-12-08T17:57:10.615162",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "59585251f2e459ed27fdc0de1b9f10ec",
+    "player_name": "Ismaël Konaté",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Under‑21 da seguire nella Serie C 2026/27",
+    "ob1_score": 62,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/talenti-per-la-serie-c-2026-27-i-15-under-21-da-seguire-nei-tre-gironi/view/news/485114",
+    "discovered_at": "2026-12-08T17:57:10.615271",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "7eee00306028143d7e41d8dfe547945a",
+    "player_name": "Henry Camara",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Talento Under‑21 dell'Atalanta U23",
+    "ob1_score": 60,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/talenti-per-la-serie-c-2026-27-i-15-under-21-da-seguire-nei-tre-gironi/view/news/485114",
+    "discovered_at": "2026-12-08T17:57:10.615371",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "45d2e49fb9de5965f461697c2cf3a234",
+    "player_name": "Andrea D'Aniello",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Calciatore senza contratto, Girone C",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/serie-c-girone-c/vertragslosespieler/wettbewerb/IT3C",
+    "discovered_at": "2026-12-08T17:57:10.615473",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "7a1bb66cc84c9d1295f5651a95317d5c",
+    "player_name": "Riccardo Spaltro",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Calciatore senza contratto, Girone C",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/serie-c-girone-c/vertragslosespieler/wettbewerb/IT3C",
+    "discovered_at": "2026-12-08T17:57:10.615863",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/riccardo-spaltro/profil/spieler/459180",
+    "tm_verified_at": "2026-12-08T18:08:02+00:00",
+    "birth_date": "19/02/2000",
+    "age": 26,
+    "current_club": "svincolato",
+    "role_name": "Terzino sinistro",
+    "foot": "destro"
   }
 ]
