@@ -34287,59 +34287,87 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "cfa4977c1fefee262f735ab7805a0929",
-    "player_name": "Aurora Pro Patria",
+    "id": "89b0b1be27f44660e1f6369b98eccf85",
+    "player_name": "Alessandro Micai",
     "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "Title: Aurora Pro Patria 1919 - Dettagli rosa 25/26 | Transfermarkt\n# Aurora Pro Patria 1919. * Aurora Pro Patria 1919Aurora Pro Patria 1919. * Pro Patria GiovaniliPro Patria Giovanili. ## Rosa Aurora Pro Patria 1919. Mostra tutte le informazioni personali dei giocatori, come ad esempio l'età, la nazionalità, i dettagli contrattuali e valore di mercato. | # | Giocatori | Età | Naz | Contratto | Valore di mercato |. | 24 | Pro Patria Giovanili  |  |  | | --- | --- | | Andrea Marra | Andrea Marra | | Centrocampista | | 19 | - | - |. | 18 | Pro Patria Giovanili  |  |  | | --- | --- | | Christian Galantucci | Christian Galantucci | | Difensore centrale | | 19 | - | - |. | 8 | svincolato  |  |  | | --- | --- | | Andrea Schiavone | Andrea Schiavone | | Mediano | | 33 | 30/06/2026 | 50 mila € |. | 6 | svincolato  |  |  | | --- | --- | | Alessandro Sassaro | Alessandro Sassaro | | Difensore centrale | | 21 | 30/06/2026 | 50 mila € |. | 15 | Pro Patria Giovanili  |  |  | | --- | --- | | Andrea Auci | Andrea Auci | | Ala destra | | 18 | - | 50 mila € |. | 28 | FC Crotone  |  |  | | --- | --- | | Andrea Sala | Andrea Sala | | Portiere | | 32 | 30/06/2026 | 100 mila € |. | 13 | Pro Patria Giovanili  |  |  | | --- | --- | | Tommaso Aliata | Tommaso Aliata | | Difensore centrale | | 19 | - | 100 mila € |. | 19 | |  |  | | --- | --- | | Christian Travaglini | Christian Travaglini | | Difensore centrale | | 26 | 30/06/2027 | 125 mila € |. | 5 | Novara FC  |  |  | | --- | --- | | Alessandro Di Munno | Alessandro Di Munno | | Mediano | | 25 | 30/06/2026 | 225 mila € |.",
-    "ob1_score": 66,
-    "source_name": "www.transfermarkt.it",
-    "source_url": "https://www.transfermarkt.it/aurora-pro-patria-1919/kader/verein/4146/saison_id/2025/sort/marketValueRaw",
-    "discovered_at": "2026-12-07T07:11:51.110515",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "Aurora Pro Patria",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-07T07:13:29.340778+00:00"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "125000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-07T07:13:29.340790+00:00"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "18",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-07T07:13:29.340800+00:00",
-            "nota": "da data di nascita 2008-01-01"
-          }
-        ]
-      }
-    },
-    "nationality": "Italy",
-    "market_value": 125000,
-    "enrichment_source": "Enrichment:groq",
-    "market_value_formatted": "125 mila €",
-    "birth_date": "2008-01-01",
-    "current_club": "Aurora Pro Patria",
-    "player_profile": {
-      "nationality": "Italy",
-      "market_value": 125000,
-      "enrichment_source": "Enrichment:groq",
-      "market_value_formatted": "125 mila €",
-      "birth_date": "2008-01-01",
-      "current_club": "Aurora Pro Patria"
-    },
-    "age": 18,
-    "role_name": "Goalkeeper",
-    "role": "Goalkeeper",
-    "tm_enriched": true
+    "opportunity_type": "talento",
+    "description": "Portiere dello Spezia citato nel post-partita",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450670",
+    "discovered_at": "2026-12-08T01:36:54.977159",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "8161f59eaa9b8aad62de216aeca2d2a4",
+    "player_name": "Alessandro Scacchetti",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Portiere del Carpi menzionato nel pareggio",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450669",
+    "discovered_at": "2026-12-08T01:36:54.977642",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "9291bf44ba48f77521f59cc60b0a48a8",
+    "player_name": "Massimo Coda",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Massimo Coda scende di categoria per puntare a vincere",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450657",
+    "discovered_at": "2026-12-08T01:36:54.977766",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "1ec708be4ae46c63d3c48373ddf82b20",
+    "player_name": "Manuel Iori",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Manuel Iori guida Novara verso la salvezza",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450653",
+    "discovered_at": "2026-12-08T01:36:54.977877",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "ed2b2cacd200f506b3c6239602ea813b",
+    "player_name": "Jacopo Romio",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Jacopo Romio segna doppietta contro il Treviso",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450659",
+    "discovered_at": "2026-12-08T01:36:54.977986",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "71013a2e5e4d3767c97cd0f65f93746a",
+    "player_name": "Luca Vido",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Sblocca il match al 21' con gol decisivo",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460912",
+    "discovered_at": "2026-12-08T01:36:54.978097",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "108fe9c5faf039739844001e8fd88f69",
+    "player_name": "Simone Veneziani",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Scelta ufficiale per il match Monopoli-Giugliano",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460887",
+    "discovered_at": "2026-12-08T01:36:54.978208",
+    "league_id": "italy_serie_c_d"
   }
 ]
