@@ -19727,15 +19727,15 @@
     "market_value_eur": 25000
   },
   {
-    "id": "eb54d8350821df96723e3c8bfe15e38c",
+    "id": "9bd5c7c74c63d16a75ee31a3bbc0d1c6",
     "player_name": "Christian Garofalo",
     "region": "ITALY",
-    "opportunity_type": "prestito",
-    "description": "Arriva in prestito dal Napoli",
-    "ob1_score": 62,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=444762",
-    "discovered_at": "2026-09-01T20:49:03.904365",
+    "opportunity_type": "talento",
+    "description": "Debutto tra i professionisti con la Dolomiti Bellunesi",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460969",
+    "discovered_at": "2026-12-09T20:16:41.047978",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -32043,15 +32043,15 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "6148d3c8fb2712226e1a4a5867e6f345",
+    "id": "ab5d9470ecbca65a3210efdfa7073bad",
     "player_name": "Matteo Rizzo",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Matteo Rizzo commenta la sfida contro Casertana",
+    "description": "Portiere giovane, buona prestazione nella trasmissione",
     "ob1_score": 60,
     "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=449006",
-    "discovered_at": "2026-11-13T14:16:01.461190",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450768",
+    "discovered_at": "2026-12-09T20:16:41.046751",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -34386,7 +34386,14 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450717",
     "discovered_at": "2026-12-09T03:28:50.732619",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/giacomo-bonaventura/profil/spieler/57280",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/giacomo-bonaventura/profil/spieler/57280"
+    },
+    "tm_enriched": false
   },
   {
     "id": "c5668f59333f96d3f6b5a676e8d4b7b0",
@@ -34413,18 +34420,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "ab5d9470ecbca65a3210efdfa7073bad",
-    "player_name": "Matteo Rizzo",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Portiere giovane, buona prestazione nella trasmissione",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450768",
-    "discovered_at": "2026-12-09T20:16:41.046751",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "3adccaa101e737d4ff1cb8e0fb2b5f74",
     "player_name": "Gabriele Bernardotto",
     "region": "ITALY",
@@ -34434,18 +34429,6 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450722",
     "discovered_at": "2026-12-09T20:16:41.047249",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "582eb933c0e8a216cd8ae8905ff35640",
-    "player_name": "Niccolò Bagatti",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Bagatti segna il primo gol con il Carpi in Coppa Italia Serie C",
-    "ob1_score": 62,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450749",
-    "discovered_at": "2026-12-09T20:16:41.047391",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -34497,27 +34480,135 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "9bd5c7c74c63d16a75ee31a3bbc0d1c6",
-    "player_name": "Christian Garofalo",
+    "id": "464922825973c5dd235e711decdf9ed3",
+    "player_name": "Liam Kerrigan",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Debutto tra i professionisti con la Dolomiti Bellunesi",
-    "ob1_score": 58,
-    "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460969",
-    "discovered_at": "2026-12-09T20:16:41.047978",
+    "description": "Infortunio alla zona adduttoria destra, in fase di diagnosi",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450789",
+    "discovered_at": "2026-12-10T13:48:36.739692",
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "6c01d874f228068e68626d2fed58ac6a",
-    "player_name": "Giacomo Beretta",
+    "id": "cc12c4ea90d1e956a90c37036a2b95b3",
+    "player_name": "Riccardo Palmieri",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Tre gol consecutivi, punto di riferimento per il Gubbio",
+    "description": "Intervista sul risultato recente del Cosenza",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450784",
+    "discovered_at": "2026-12-10T13:48:36.740024",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "c31ce49b03d20bf1c89600dfd8b111af",
+    "player_name": "Leon Sipos",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Possibile ritorno di Leon Sipos alla Reggiana",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450780",
+    "discovered_at": "2026-12-10T13:48:36.740214",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "9cee6179da9dd9f8e6ee3ac86039e8c1",
+    "player_name": "Giancarlo Malcore",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Giancarlo Malcore al centro del mercato di Serie D",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450779",
+    "discovered_at": "2026-12-10T13:48:36.740316",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "f95208b5e2942d2fe6e6c5d1ca928022",
+    "player_name": "Danilo Iervolino",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Danilo Iervolino quasi ceduto dalla Salernitana",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450775",
+    "discovered_at": "2026-12-10T13:48:36.740413",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "3d1753556f3d5c54fc0200a8578cd151",
+    "player_name": "Andrea Barberis",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Infortunio dal 10 ottobre, fuori per due mesi",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450772",
+    "discovered_at": "2026-12-10T13:48:36.740507",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "27ed319ac47947b104309ce2c987ea2a",
+    "player_name": "Luca Petrungaro",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Interessato da Spezia e Cremonese per il mercato di gennaio",
     "ob1_score": 58,
     "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460964",
-    "discovered_at": "2026-12-09T20:16:41.048089",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460998",
+    "discovered_at": "2026-12-10T13:48:36.740604",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "9797ffdc94c2510157ea37d5ddf80028",
+    "player_name": "Roberto Pierno",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Ricoverato in rianimazione dopo infortunio in Coppa Italia Serie C",
+    "ob1_score": 60,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460997",
+    "discovered_at": "2026-12-10T13:48:36.740701",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "1ed8038096de5d7fe7de2bdf85b08548",
+    "player_name": "Giorgio Zamuner",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Addio al Vicenza, termina il suo percorso con il club",
+    "ob1_score": 64,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460993",
+    "discovered_at": "2026-12-10T13:48:36.740795",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "f6eded125703c90e18cf4ebd149a3e1c",
+    "player_name": "Daouda Peeters",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "La SPAL gli offre una nuova chance dopo un anno di inattività",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460992",
+    "discovered_at": "2026-12-10T13:48:36.740891",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "c25b64b1dd39a04d141e71f25600c8a5",
+    "player_name": "Karl-Heinz Rummenigge",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Rummenigge citato per la sua storica rete contro la Cavese",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460987",
+    "discovered_at": "2026-12-10T13:48:36.740986",
     "league_id": "italy_serie_c_d"
   }
 ]
