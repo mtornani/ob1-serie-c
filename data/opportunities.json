@@ -22023,11 +22023,13 @@
     "league_id": "italy_serie_c_d",
     "enrichment_source": "Enrichment:groq",
     "player_profile": {
-      "enrichment_source": "Enrichment:groq"
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/kian-best/profil/spieler/969559"
     },
     "tm_enriched": false,
     "role_name": "Centre-Back",
-    "role": "Centre-Back"
+    "role": "Centre-Back",
+    "tm_url": "https://www.transfermarkt.it/kian-best/profil/spieler/969559"
   },
   {
     "id": "b81f4523ea31540f5e1c0e8bf79f2ac9",
@@ -22195,7 +22197,38 @@
     "source_name": "www.transfermarkt.it",
     "source_url": "https://www.transfermarkt.it/guerreiro-sara-addio-al-bayern-monaco-a-parametro-zero-idea-per-la-serie-a-/view/news/477391",
     "discovered_at": "2026-09-09T16:19:49.460202",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "market_value": [
+          {
+            "valore": "22000000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-12T21:55:43.667084+00:00"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "23",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-12T21:55:43.667091+00:00",
+            "nota": "da data di nascita 2003-01-01"
+          }
+        ]
+      }
+    },
+    "market_value": 22000000,
+    "enrichment_source": "Enrichment:groq",
+    "market_value_formatted": "22,00 mln €",
+    "birth_date": "2003-01-01",
+    "player_profile": {
+      "market_value": 22000000,
+      "enrichment_source": "Enrichment:groq",
+      "market_value_formatted": "22,00 mln €",
+      "birth_date": "2003-01-01"
+    },
+    "age": 23,
+    "tm_enriched": true
   },
   {
     "id": "b5fc7e0d05b0000e130747da52294b9b",
@@ -34606,30 +34639,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "ea942790f846ed0d5c11282a00b2e476",
-    "player_name": "Di Gregorio",
-    "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "## Il brasiliano, in scadenza nel 2027 con il Liverpool, garantirebbe affidabilità e, soprattutto, esperienza. E ha già lavorato con Spalletti a Roma\n\nTu chiamale se vuoi, occasioni. Alle prese con quella che potrebbe essere una vera rivoluzione tra i pali nella prossima estate (con Di Gregorio sotto esame dopo i recenti errori, Perin che vorrebbe tornare a giocare titolare e Pinsoglio che pensa al ritiro), la Juve guarda soprattutto alla Premier League. E, oltre a Vicario, mette gli occhi pure su Alisson Becker, portiere del Liverpool con il contratto in scadenza nel 2027.\n\n.\n\n## juve, si apre la pista alisson\n\n— [...] \n\nD'altronde, che il numero uno fosse un ruolo che i dirigenti bianconeri avevano deciso di rinforzare nell'estate del 2026 si era capito già nei mesi scorsi, quando si è provato a sondare la disponibilità di Mike Maignan di trasferirsi alla Continassa a parametro zero. Il recente rinnovo del francese col Milan, però, impone ora di percorrere altre strade. E, nell'attesa di capire se nelle casse juventine entreranno i 60 milioni garantiti dalla partecipazione alla prossima Champions League, si scandaglia il mercato alla ricerca di occasioni. Se il budget di Comolli in estate fosse risicato, ecco che la pista principale porterebbe a Liverpool, da quel 33enne brasiliano con un passato nella Roma... di Spalletti. [...] \n# nuovi contatti per vicario alla juve\nin queste stagioni hanno faticato parecchio) e il suo contratto in scadenza nel 2028 mette la società inglese nelle condizioni di non poter avere pretese eccessive. La valutazione che fanno a White Hart Lane è di 25-30 milioni e lo stipendio di Vicario (4,5 milioni all'anno) rientrerebbe nei parametri juventini. Piace anche Marco Carnesecchi dell'Atalanta, tra l'altro grande tifoso juventino in gioventù, ma la richiesta di 40/50 milioni che fanno i Percassi spaventa.\n\n© RIPRODUZIONE RISERVATA",
-    "ob1_score": 66,
-    "source_name": "www.gazzetta.it",
-    "source_url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/24-02-2026/juve-vicario-e-alisson-per-il-dopo-di-gregorio.shtml",
-    "discovered_at": "2026-12-12T05:32:52.760973",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "6d17f3e99cffb499a17a8603a773ea12",
-    "player_name": "Vladimir Golemic",
-    "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "Difensore senza contratto, ex Salernitana, Serie C",
-    "ob1_score": 68,
-    "source_name": "www.transfermarkt.it",
-    "source_url": "https://www.transfermarkt.it/serie-c-girone-c/vertragslosespieler/wettbewerb/IT3C",
-    "discovered_at": "2026-12-12T05:32:52.761469",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "befdfa76c34d3b1fc08bd5bf7a56fdd7",
     "player_name": "Antonio Pio Iervolino",
     "region": "ITALY",
@@ -34780,7 +34789,15 @@
     "source_name": "www.transfermarkt.it",
     "source_url": "https://www.transfermarkt.it/prima-divisione-b/vertragslosespieler/wettbewerb/IT3B",
     "discovered_at": "2026-12-12T05:32:52.762416",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/samuele-dimatteo/profil/spieler/1318491",
+    "tm_verified_at": "2026-12-12T22:03:26+00:00",
+    "birth_date": "28/02/2007",
+    "age": 19,
+    "current_club": "Sconosciuto",
+    "role_name": "Trequartista",
+    "foot": "destro",
+    "agent": "BC Group"
   },
   {
     "id": "0f8428e23805a232f29044bc4611ec98",
@@ -34792,26 +34809,15 @@
     "source_name": "www.transfermarkt.it",
     "source_url": "https://www.transfermarkt.it/serie-c-girone-a/vertragslosespieler/wettbewerb/IT3A",
     "discovered_at": "2026-12-12T05:32:52.762527",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "709517ca436b45ae3a687e0958705811",
-    "player_name": "Mattia Ievoli",
-    "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "Centrocampista senza contratto, ex Fiorentina Primavera, Girone A",
-    "ob1_score": 66,
-    "source_name": "www.transfermarkt.it",
-    "source_url": "https://www.transfermarkt.it/serie-c-girone-a/vertragslosespieler/wettbewerb/IT3A",
-    "discovered_at": "2026-12-12T05:32:52.762639",
     "league_id": "italy_serie_c_d",
-    "tm_url": "https://www.transfermarkt.it/mattia-ievoli/profil/spieler/932741",
-    "tm_verified_at": "2026-12-12T05:43:57+00:00",
-    "birth_date": "22/01/2005",
-    "age": 21,
+    "tm_url": "https://www.transfermarkt.it/riccardo-chiarello/profil/spieler/167810",
+    "tm_verified_at": "2026-12-12T22:03:12+00:00",
+    "birth_date": "09/10/1993",
+    "age": 33,
     "current_club": "svincolato",
-    "role_name": "Centrocampo - Centrocampista Piede:destro Squ",
-    "foot": "destro"
+    "role_name": "Centrocampista",
+    "foot": "destro",
+    "agent": "BestFoot FM"
   },
   {
     "id": "7e85aa20dc19766e82aacb894461654b",
@@ -34842,6 +34848,26 @@
     "source_name": "www.transfermarkt.it",
     "source_url": "https://www.transfermarkt.it/serie-c-girone-a/vertragslosespieler/wettbewerb/IT3A",
     "discovered_at": "2026-12-12T05:32:52.762867",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/christopher-attys/profil/spieler/624869",
+    "tm_verified_at": "2026-12-12T22:01:44+00:00",
+    "birth_date": "13/03/2001",
+    "age": 25,
+    "current_club": "svincolato",
+    "role_name": "Centrocampista",
+    "foot": "destro",
+    "agent": "BC Group"
+  },
+  {
+    "id": "109f8d160bbf55713f7035d0fc774ed5",
+    "player_name": "Ds Renate",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "# Ds Renate: \"Giovani in campo per merito. U23? Giocano nel deserto e con troppi stranieri\"\n\"Bella domanda. Sulla prima: in Lega Pro ci sono 60 città diverse, con situazioni e pretese diverse. Ognuno fa il campionato con le possibilità che ha. Sabato andremo a giocare contro l’Union Brescia, che ha un potenziale tecnico, economico e una storia molto diversa dalla nostra. L’importante è farlo con sicurezza economica: troppe squadre sono andate per aria troppo presto, con penalizzazioni assurde prima di cominciare – stile Triestina – e questo non dà credibilità al campionato, anzi lo falsifica.  \n Detto questo, molte società come noi devono far giocare i giovani: è una filosofia, un po’ per scelta e un po’ perché la Lega dà contributi. Il mio consiglio è rivedere il sistema di contributi in modo che i giovani giochino per merito e non per “quota”. [...] Quando giocavo io, i giovani giocavano perché erano bravi e la società ci credeva: bisognava fare plusvalenze valorizzando il prodotto. Oggi molti giocano in Lega Pro solo per fare quota e poi si perdono: ci sono ruoli intasati, un grande mercato fino ai 20-21 anni e poi a 23 sono quasi in esubero. Bisognerebbe incentivare in base a quanti under 21, 22 o 23 si fanno giocare davvero, non con minutaggi calcolati al bilancino (cambi all’88’ per far scattare i minuti…). Altrimenti crei solo illusioni e poi grandi delusioni: finito il periodo da “quota”, cosa resta al ragazzo?  \n Sul mercato tra B e A è tutto fermo per gli italiani: le rose sono piene, liste full, tanti in esubero che cercano squadra anche adesso\". [...] Una per girone ci può stare, ma speriamo non ci sia un allargamento, altrimenti diventa limitativo. Il concetto delle seconde squadre è nato per aiutare la crescita dei talenti italiani, in un momento di crisi della Nazionale… poi la percentuale di stranieri è altissima. Se vogliamo lavorare sugli italiani, mettiamo un limite agli stranieri. Sono diventate una cassa per le prime squadre: formi, vendi plusvalenze all’estero e reinvesti. Va bene il gettone di presenza, ma una per girone penso sia sufficiente. La Lega Pro deve valorizzare i giovani italiani: ce ne sono tanti bravi, con voglia di emergere, anche in Serie D, ma è difficile trovare spazio perché il mercato è intasato\".",
+    "ob1_score": 62,
+    "source_name": "m.tuttoc.com",
+    "source_url": "https://m.tuttoc.com/amp/primo-piano/ds-renate-giovani-in-campo-per-merito-u23-giocano-nel-deserto-e-con-troppi-stranieri-428946",
+    "discovered_at": "2026-12-12T05:32:52.763139",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -34853,7 +34879,7 @@
     "ob1_score": 60,
     "source_name": "www.gazzetta.it",
     "source_url": "https://www.gazzetta.it/Calcio/altri-campionati/27-04-2026/serie-c-il-bilancio-dell-atalanta-under-23-ancora-ai-playoff_amp.shtml",
-    "discovered_at": "2026-12-12T05:32:52.762995",
+    "discovered_at": "2026-12-12T21:51:42.778922",
     "league_id": "italy_serie_c_d",
     "grafo_fonti": {
       "p": {
@@ -34861,14 +34887,14 @@
           {
             "valore": "1800000",
             "fonte": "transfermarkt",
-            "osservato_il": "2026-12-12T05:37:04.775488+00:00"
+            "osservato_il": "2026-12-12T21:55:43.667019+00:00"
           }
         ],
         "eta": [
           {
             "valore": "18",
             "fonte": "transfermarkt",
-            "osservato_il": "2026-12-12T05:37:04.775501+00:00",
+            "osservato_il": "2026-12-12T21:55:43.667043+00:00",
             "nota": "da data di nascita 2008-01-01"
           }
         ]
@@ -34888,15 +34914,15 @@
     "tm_enriched": true
   },
   {
-    "id": "109f8d160bbf55713f7035d0fc774ed5",
-    "player_name": "Ds Renate",
+    "id": "46cdd3bbe6e92c93b39a5556b0367c29",
+    "player_name": "Rappresentative Nazionali Lnd",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "# Ds Renate: \"Giovani in campo per merito. U23? Giocano nel deserto e con troppi stranieri\"\n\"Bella domanda. Sulla prima: in Lega Pro ci sono 60 città diverse, con situazioni e pretese diverse. Ognuno fa il campionato con le possibilità che ha. Sabato andremo a giocare contro l’Union Brescia, che ha un potenziale tecnico, economico e una storia molto diversa dalla nostra. L’importante è farlo con sicurezza economica: troppe squadre sono andate per aria troppo presto, con penalizzazioni assurde prima di cominciare – stile Triestina – e questo non dà credibilità al campionato, anzi lo falsifica.  \n Detto questo, molte società come noi devono far giocare i giovani: è una filosofia, un po’ per scelta e un po’ perché la Lega dà contributi. Il mio consiglio è rivedere il sistema di contributi in modo che i giovani giochino per merito e non per “quota”. [...] Quando giocavo io, i giovani giocavano perché erano bravi e la società ci credeva: bisognava fare plusvalenze valorizzando il prodotto. Oggi molti giocano in Lega Pro solo per fare quota e poi si perdono: ci sono ruoli intasati, un grande mercato fino ai 20-21 anni e poi a 23 sono quasi in esubero. Bisognerebbe incentivare in base a quanti under 21, 22 o 23 si fanno giocare davvero, non con minutaggi calcolati al bilancino (cambi all’88’ per far scattare i minuti…). Altrimenti crei solo illusioni e poi grandi delusioni: finito il periodo da “quota”, cosa resta al ragazzo?  \n Sul mercato tra B e A è tutto fermo per gli italiani: le rose sono piene, liste full, tanti in esubero che cercano squadra anche adesso\". [...] Una per girone ci può stare, ma speriamo non ci sia un allargamento, altrimenti diventa limitativo. Il concetto delle seconde squadre è nato per aiutare la crescita dei talenti italiani, in un momento di crisi della Nazionale… poi la percentuale di stranieri è altissima. Se vogliamo lavorare sugli italiani, mettiamo un limite agli stranieri. Sono diventate una cassa per le prime squadre: formi, vendi plusvalenze all’estero e reinvesti. Va bene il gettone di presenza, ma una per girone penso sia sufficiente. La Lega Pro deve valorizzare i giovani italiani: ce ne sono tanti bravi, con voglia di emergere, anche in Serie D, ma è difficile trovare spazio perché il mercato è intasato\".",
-    "ob1_score": 62,
-    "source_name": "m.tuttoc.com",
-    "source_url": "https://m.tuttoc.com/amp/primo-piano/ds-renate-giovani-in-campo-per-merito-u23-giocano-nel-deserto-e-con-troppi-stranieri-428946",
-    "discovered_at": "2026-12-12T05:32:52.763139",
+    "description": "TORINO- Un giovane su tre tra quelli selezionati firma un contratto da professionista e quasi la metà sono Under 15. Sono questi i due aspetti fondamentali che emergono dall’ultimo\n\nreport\n\nRappresentative Nazionalisviluppato dalla LND, documento che analizza in profondità l’attività di scouting svolta nella\n\nstagione 2025/2026con focus particolare sui trasferimenti tra i pro.\n\nPotenziate a partire dal 2017 all’interno del più ampio Progetto Giovani – piano d’azione che allarga le aree d’intervento a formazione, ricerca scientifica e responsabilità sociale - le selezioni giovanili della Lega Dilettanti si confermano un importante strumento di valorizzazione del lavoro svolto dai settori giovanili delle società che costituiscono la base del calcio italiano. [...] I NUMERI - Prendendo in esame il percorso di selezione di tutte le formazioni oggetto di studio - cinque maschili dall’Under 15 all’Under 19 e due femminili Under 20 e Under 17-, nel 2025/2026 i ragazzi e le ragazze convocati sono stati complessivamente 905 (compresa la selezione sperimentale Under 15 secondo semestre che svolge prevalentemente attività di ricerca). Tale numero deriva da 1339 gare visionate dalla Serie D fino in Prima Categoria, passando per la Serie C e l’Eccellenza femminile oltre ai campionati regionali giovanili, da una rete composta da ben 55 osservatori in tutta Italia. [...] Tra le rivalutazioni più consistenti spicca quella di Lorenzo Bernasconi. L’esterno dell’Atalanta, selezionato per la Rappresentativa Under 15 nella stagione 2017/2018, ha visto la propria quotazione salire da 800mila a 20 milioni di euro. Percorso di crescita significativo anche per Daniel Tonoli del Modena, difensore dell’Under 18 nella stagione 2019/2020, passato da uno a quattro milioni, e per Tommaso Marras del Pisa, già protagonista con la Rappresentativa Serie D nel 2021/2022, la cui valutazione è cresciuta da 220mila a 2,8 milioni. A incidere sul nuovo valore attribuito a Giacomo Quagliata, parte dell’Under 16 nel 2015/2016, è stato anche il ritorno del Deportivo La Coruña in Liga dopo otto anni: la sua quotazione è così passata da 1,2 a 4 milioni.",
+    "ob1_score": 60,
+    "source_name": "m.tuttosport.com",
+    "source_url": "https://m.tuttosport.com/amp/news/calcio-dilettanti/2026/12/11-153220285/rappresentative_nazionali_lnd_online_il_report_scouting_2025_2026",
+    "discovered_at": "2026-12-12T21:51:42.779302",
     "league_id": "italy_serie_c_d"
   }
 ]
