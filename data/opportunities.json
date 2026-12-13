@@ -24824,9 +24824,9 @@
     "source_url": "https://www.si.com/soccer/best-players-available-free-transfers-summer-2026-ranked",
     "discovered_at": "2026-09-21T12:28:38.789633",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:groq",
+    "enrichment_source": "Enrichment:unknown",
     "player_profile": {
-      "enrichment_source": "Enrichment:groq"
+      "enrichment_source": "Enrichment:unknown"
     },
     "tm_enriched": false
   },
@@ -34737,7 +34737,15 @@
     "source_name": "www.transfermarkt.it",
     "source_url": "https://www.transfermarkt.it/prima-divisione-b/vertragslosespieler/wettbewerb/IT3B",
     "discovered_at": "2026-12-12T05:32:52.762061",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/raffaele-marchioro/profil/spieler/885886",
+    "tm_verified_at": "2026-12-13T12:45:59+00:00",
+    "birth_date": "10/05/2005",
+    "age": 21,
+    "current_club": "svincolato",
+    "role_name": "Esterno di destra",
+    "foot": "destro",
+    "agent": "FOOTBALL STARS ..."
   },
   {
     "id": "aef28690860926e7b149997f35ecbad5",
@@ -34871,49 +34879,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "1437f32b0f7b47dd4d7e62e488c9cde6",
-    "player_name": "Atalanta Under",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "atalanta [...] \n# Progetto, giovani e fuoriquota dell'academy: i segreti dell'Atalanta U23 abbonata ai playoff\n## vavassori e gli altri\n—\n\nSu tutti spicca l’attaccante Dominic Vavassori (2005) autore di 8 gol che conferma la sua crescita dopo l’ottima precedente stagione e già chiamato diverse volte quest’anno in prima squadra da Palladino. [...] Passando per altri reparti: il centrocampista Alberto Manzoni (2005) autore di 8 gol in questo campionato, il difensore Relja Obric (2006), più volte chiamato da Palladino, e il portiere Paolo Vismara (2003) si sono messi in luce e in ottica prima squadra sono tra i prospetti che potrebbero fare benissimo in prima squadra Nel corso della regular season si sono messi in luce pure due nuovi arrivati: il centrocampista Levak (2006) e l’attaccante Misitano (2005) entrambi arrivati la scorsa estate dalla primavera della Roma ed entrambi autori di 7 gol in campionato.",
-    "ob1_score": 60,
-    "source_name": "www.gazzetta.it",
-    "source_url": "https://www.gazzetta.it/Calcio/altri-campionati/27-04-2026/serie-c-il-bilancio-dell-atalanta-under-23-ancora-ai-playoff_amp.shtml",
-    "discovered_at": "2026-12-12T21:51:42.778922",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "market_value": [
-          {
-            "valore": "1800000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-12T21:55:43.667019+00:00"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "18",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-12T21:55:43.667043+00:00",
-            "nota": "da data di nascita 2008-01-01"
-          }
-        ]
-      }
-    },
-    "market_value": 1800000,
-    "enrichment_source": "Enrichment:groq",
-    "market_value_formatted": "1,80 mln €",
-    "birth_date": "2008-01-01",
-    "player_profile": {
-      "market_value": 1800000,
-      "enrichment_source": "Enrichment:groq",
-      "market_value_formatted": "1,80 mln €",
-      "birth_date": "2008-01-01"
-    },
-    "age": 18,
-    "tm_enriched": true
-  },
-  {
     "id": "46cdd3bbe6e92c93b39a5556b0367c29",
     "player_name": "Rappresentative Nazionali Lnd",
     "region": "ITALY",
@@ -34924,5 +34889,169 @@
     "source_url": "https://m.tuttosport.com/amp/news/calcio-dilettanti/2026/12/11-153220285/rappresentative_nazionali_lnd_online_il_report_scouting_2025_2026",
     "discovered_at": "2026-12-12T21:51:42.779302",
     "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "362cc1cafb57d19ef523255a28c21813",
+    "player_name": "Matteo Anzolin",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Svincolato, ha firmato al Bari",
+    "ob1_score": 66,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/il-punto/settimana-svincolati-seconda-scelta-torregrossa-anzolin-gomis-raccontano-altra-serie-446209",
+    "discovered_at": "2026-12-13T12:34:17.417419",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/matteo-anzolin/profil/spieler/395127",
+    "tm_verified_at": "2026-12-13T12:45:31+00:00",
+    "birth_date": "11/11/2000",
+    "age": 26,
+    "current_club": "SSC Bari",
+    "role_name": "Terzino sinistro",
+    "foot": "sinistro",
+    "contract_expires": "30/06/2027",
+    "agent": "P&P Sport ..."
+  },
+  {
+    "id": "1184b49ade22a894a31b07126450df74",
+    "player_name": "Andrea D'Aniello",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Portiere senza contratto nella Serie C",
+    "ob1_score": 68,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/prima-divisione-girone-c/vertragslosespieler/wettbewerb/IT3C",
+    "discovered_at": "2026-12-13T12:34:17.417921",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/andrea-daniello/profil/spieler/640544",
+    "tm_verified_at": "2026-11-17T15:55:43+00:00",
+    "birth_date": "08/05/2003",
+    "age": 23,
+    "current_club": "svincolato",
+    "role_name": "Porta Piede:destro Squadra attuale",
+    "foot": "destro"
+  },
+  {
+    "id": "073247dd3ceeecee9963212c4f775d88",
+    "player_name": "Lorenzo Colombini",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Difensore libero, ex Sorrento",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/prima-divisione-girone-c/vertragslosespieler/wettbewerb/IT3C",
+    "discovered_at": "2026-12-13T12:34:17.418058",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/lorenzo-colombini/profil/spieler/426244",
+    "tm_verified_at": "2026-11-17T15:56:22+00:00",
+    "birth_date": "17/01/2001",
+    "age": 25,
+    "current_club": "svincolato",
+    "role_name": "Terzino sinistro",
+    "foot": "sinistro",
+    "agent": "FSA"
+  },
+  {
+    "id": "2bdb027f74d704219dfea9fdbd15d75e",
+    "player_name": "Antonio Matera",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Centrocampista svincolato, ex Sorrento",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/prima-divisione-girone-c/vertragslosespieler/wettbewerb/IT3C",
+    "discovered_at": "2026-12-13T12:34:17.418195",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/antonio-matera/profil/spieler/320669",
+    "tm_verified_at": "2026-11-17T15:55:53+00:00",
+    "birth_date": "11/10/1996",
+    "age": 30,
+    "current_club": "svincolato",
+    "role_name": "Centrocampo - Centrocampista Piede:destro Pro",
+    "foot": "destro",
+    "agent": "Avv Claudio Parlato"
+  },
+  {
+    "id": "bfd780d9abc39328875f0246aa24bac1",
+    "player_name": "Orazio Pannitteri",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Attaccante libero, ex Latina",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/prima-divisione-girone-c/vertragslosespieler/wettbewerb/IT3C",
+    "discovered_at": "2026-12-13T12:34:17.418320",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/orazio-pannitteri/profil/spieler/526021",
+    "tm_verified_at": "2026-12-05T07:12:45+00:00",
+    "birth_date": "17/08/1999",
+    "age": 27,
+    "current_club": "svincolato",
+    "role_name": "Ala destra",
+    "foot": "sinistro",
+    "agent": "20 Sport"
+  },
+  {
+    "id": "a8413745ece4056ae2a3034ae1142e4a",
+    "player_name": "Riccardo Spaltro",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Attaccante senza contratto, ex Latina",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/prima-divisione-girone-c/vertragslosespieler/wettbewerb/IT3C",
+    "discovered_at": "2026-12-13T12:34:17.418441",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "f5f8dd25a140b82dd84f50f2d43d1d73",
+    "player_name": "Youssef Mahrani",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Attaccante svincolato, ex Carpi",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/serie-c-girone-b/vertragslosespieler/wettbewerb/IT3B",
+    "discovered_at": "2026-12-13T12:34:17.418560",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "18eb23d55151938b7c9d44f8e02729fd",
+    "player_name": "Raffaele Marchioro",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Centrocampista libero, ex Guidonia",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/serie-c-girone-b/vertragslosespieler/wettbewerb/IT3B",
+    "discovered_at": "2026-12-13T12:34:17.418690",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/raffaele-marchioro/profil/spieler/885886",
+    "tm_verified_at": "2026-12-13T12:45:59+00:00",
+    "birth_date": "10/05/2005",
+    "age": 21,
+    "current_club": "svincolato",
+    "role_name": "Esterno di destra",
+    "foot": "destro",
+    "agent": "FOOTBALL STARS ..."
+  },
+  {
+    "id": "70d06804e627ee831a2974a014fc2162",
+    "player_name": "Nicola Murru",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Difensore senza contratto, ex Gubbio",
+    "ob1_score": 66,
+    "source_name": "www.transfermarkt.it",
+    "source_url": "https://www.transfermarkt.it/serie-c-girone-b/vertragslosespieler/wettbewerb/IT3B",
+    "discovered_at": "2026-12-13T12:34:17.418811",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/nicola-murru/profil/spieler/171399",
+    "tm_verified_at": "2026-12-12T05:44:11+00:00",
+    "birth_date": "16/12/1994",
+    "age": 31,
+    "current_club": "svincolato",
+    "role_name": "Difesa - Terzino sinistro Piede:sinistro Proc",
+    "foot": "sinistro",
+    "agent": "P&P Sport ..."
   }
 ]
