@@ -20749,69 +20749,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "0ca886482ced3ce8f4073dcc1b3c4fd2",
-    "player_name": "Chiara Biondini",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "",
-    "ob1_score": 58,
-    "source_name": "www.tuttomercatoweb.com",
-    "source_url": "https://www.tuttomercatoweb.com/redazione/chiara-biondini-377",
-    "discovered_at": "2026-09-02T20:47:55.518739",
-    "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:regex",
-    "tm_url": "https://www.transfermarkt.it/edoardo-biondini/profil/spieler/1225933",
-    "player_profile": {
-      "enrichment_source": "Enrichment:regex",
-      "tm_url": "https://www.transfermarkt.it/edoardo-biondini/profil/spieler/1225933",
-      "foot": "destro",
-      "market_value": 8000000,
-      "market_value_formatted": "8,00 mln €",
-      "height_cm": 183,
-      "birth_date": "2009-01-01",
-      "current_club": "Empoli FC"
-    },
-    "tm_enriched": true,
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "Empoli FC",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-15T10:03:16.620205+00:00",
-            "url": "https://www.transfermarkt.it/edoardo-biondini/profil/spieler/1225933"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "8000000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-15T10:03:16.620221+00:00",
-            "url": "https://www.transfermarkt.it/edoardo-biondini/profil/spieler/1225933"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "17",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-15T10:03:16.620228+00:00",
-            "url": "https://www.transfermarkt.it/edoardo-biondini/profil/spieler/1225933",
-            "nota": "da data di nascita 2009-01-01"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 8000000,
-    "market_value_formatted": "8,00 mln €",
-    "height_cm": 183,
-    "birth_date": "2009-01-01",
-    "current_club": "Empoli FC",
-    "age": 17,
-    "role_name": "Centrocampista",
-    "role": "Centrocampista"
-  },
-  {
     "id": "a5498287ed639d0a27f278307d74b61b",
     "player_name": "Tommaso Bonan",
     "region": "ITALY",
@@ -25184,9 +25121,9 @@
     "source_url": "https://www.si.com/soccer/best-players-available-free-transfers-summer-2026-ranked",
     "discovered_at": "2026-09-21T12:28:38.789633",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:groq",
+    "enrichment_source": "Enrichment:unknown",
     "player_profile": {
-      "enrichment_source": "Enrichment:groq"
+      "enrichment_source": "Enrichment:unknown"
     },
     "tm_enriched": false
   },
@@ -29825,11 +29762,26 @@
     "source_url": "https://www.transfermarkt.it/botola-pro-inwi/geruechte/wettbewerb/MAR1",
     "discovered_at": "2026-10-18T03:53:36.499848",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:groq",
+    "enrichment_source": "Enrichment:unknown",
     "player_profile": {
-      "enrichment_source": "Enrichment:groq"
+      "enrichment_source": "Enrichment:unknown",
+      "market_value": 271000,
+      "market_value_formatted": "271 mila €"
     },
-    "tm_enriched": false
+    "tm_enriched": true,
+    "grafo_fonti": {
+      "p": {
+        "market_value": [
+          {
+            "valore": "271000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-16T05:47:58.329767+00:00"
+          }
+        ]
+      }
+    },
+    "market_value": 271000,
+    "market_value_formatted": "271 mila €"
   },
   {
     "id": "eb8020e7fc171ed06ccea3478b619f6b",
@@ -30866,7 +30818,15 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=448081",
     "discovered_at": "2026-10-27T17:44:25.668394",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/giuseppe-salvo/profil/spieler/930264",
+    "tm_verified_at": "2026-12-16T05:55:50+00:00",
+    "birth_date": "15/03/2003",
+    "age": 23,
+    "current_club": "svincolato",
+    "role_name": "Terzino destro",
+    "foot": "destro",
+    "agent": "Gio’sport"
   },
   {
     "id": "88578c20bb779d7cce4bf787910e831f",
@@ -34834,69 +34794,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "89b0b1be27f44660e1f6369b98eccf85",
-    "player_name": "Alessandro Micai",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Portiere dello Spezia citato nel post-partita",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450670",
-    "discovered_at": "2026-12-08T01:36:54.977159",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "Spezia Calcio",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-15T09:53:18.323713+00:00",
-            "url": "https://www.transfermarkt.it/alessandro-micai/profil/spieler/167685"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "225000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-15T09:53:18.323729+00:00",
-            "url": "https://www.transfermarkt.it/alessandro-micai/profil/spieler/167685"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "33",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-15T09:53:18.323738+00:00",
-            "url": "https://www.transfermarkt.it/alessandro-micai/profil/spieler/167685",
-            "nota": "da data di nascita 1993-07-24"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 225000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "225 mila €",
-    "height_cm": 186,
-    "birth_date": "1993-07-24",
-    "tm_url": "https://www.transfermarkt.it/alessandro-micai/profil/spieler/167685",
-    "current_club": "Spezia Calcio",
-    "player_profile": {
-      "foot": "destro",
-      "market_value": 225000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "225 mila €",
-      "height_cm": 186,
-      "birth_date": "1993-07-24",
-      "tm_url": "https://www.transfermarkt.it/alessandro-micai/profil/spieler/167685",
-      "current_club": "Spezia Calcio"
-    },
-    "age": 33,
-    "role_name": "Portiere",
-    "role": "Portiere",
-    "tm_enriched": true
-  },
-  {
     "id": "ed2b2cacd200f506b3c6239602ea813b",
     "player_name": "Jacopo Romio",
     "region": "ITALY",
@@ -35237,69 +35134,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "3d1753556f3d5c54fc0200a8578cd151",
-    "player_name": "Andrea Barberis",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Infortunio dal 10 ottobre, fuori per due mesi",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450772",
-    "discovered_at": "2026-12-10T13:48:36.740507",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "AS Cittadella",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-15T09:53:18.323825+00:00",
-            "url": "https://www.transfermarkt.it/andrea-barberis/profil/spieler/146680"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "100000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-15T09:53:18.323828+00:00",
-            "url": "https://www.transfermarkt.it/andrea-barberis/profil/spieler/146680"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "33",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-15T09:53:18.323831+00:00",
-            "url": "https://www.transfermarkt.it/andrea-barberis/profil/spieler/146680",
-            "nota": "da data di nascita 1993-12-11"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 100000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "100 mila €",
-    "height_cm": 185,
-    "birth_date": "1993-12-11",
-    "tm_url": "https://www.transfermarkt.it/andrea-barberis/profil/spieler/146680",
-    "current_club": "AS Cittadella",
-    "player_profile": {
-      "foot": "destro",
-      "market_value": 100000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "100 mila €",
-      "height_cm": 185,
-      "birth_date": "1993-12-11",
-      "tm_url": "https://www.transfermarkt.it/andrea-barberis/profil/spieler/146680",
-      "current_club": "AS Cittadella"
-    },
-    "age": 33,
-    "role_name": "Centrocampista",
-    "role": "Centrocampista",
-    "tm_enriched": true
-  },
-  {
     "id": "9797ffdc94c2510157ea37d5ddf80028",
     "player_name": "Roberto Pierno",
     "region": "ITALY",
@@ -35357,7 +35191,14 @@
     "source_name": "www.tuttosport.com",
     "source_url": "https://www.tuttosport.com/calcio/lega-pro-serie-d/serie-d",
     "discovered_at": "2026-12-11T09:03:16.496497",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/sergio-pellissier/profil/spieler/5928",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/sergio-pellissier/profil/spieler/5928"
+    },
+    "tm_enriched": false
   },
   {
     "id": "13301ed4eca57969901c0b27b204a5a2",
@@ -35628,6 +35469,138 @@
     "source_name": "m.tuttosport.com",
     "source_url": "https://m.tuttosport.com/amp/news/calcio-dilettanti/2026/12/11-153220285/rappresentative_nazionali_lnd_online_il_report_scouting_2025_2026",
     "discovered_at": "2026-12-12T21:51:42.779302",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "f5770022b8ad3be689adca365ddfd921",
+    "player_name": "Alex Cordaz",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "ex portiere Inter, nuovo Senior Football Advisor della Dolomiti",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451163",
+    "discovered_at": "2026-12-16T05:43:57.569006",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "dc0b9c2fda26c5a2cfad40b724db74c9",
+    "player_name": "Omar Khailoti",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "difensore Novara, commenta il pareggio contro Union Brescia",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451161",
+    "discovered_at": "2026-12-16T05:43:57.569508",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "8f56a4b708165b54810fb10dce7881f3",
+    "player_name": "Loris Armati",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Difensore dell'Union Brescia commenta la partita",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451143",
+    "discovered_at": "2026-12-16T05:43:57.569632",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "6ca9be3891a872f5ef83088133b9b203",
+    "player_name": "Mateus Da Silva",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Osservato da club di Serie A, possibile plusvalenza per Barletta",
+    "ob1_score": 64,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451145",
+    "discovered_at": "2026-12-16T05:43:57.569748",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "b8dffef6161f98d52f2968d20fd24f5b",
+    "player_name": "Andrea Dini",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Pescara punta su Andrea Dini per gennaio",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451155",
+    "discovered_at": "2026-12-16T05:43:57.569862",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "f5670527484e7cecf783d32669c65213",
+    "player_name": "Davide Zagnoni",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Rinnovo triennale con il Carpi",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451154",
+    "discovered_at": "2026-12-16T05:43:57.569972",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "c58bdaadfe781c6e6187519d308ae25a",
+    "player_name": "Enrico Oviszach",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Attaccante commenta la sua prima rete stagionale con il Foggia",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451149",
+    "discovered_at": "2026-12-16T05:43:57.570080",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "81a2ec1dbe51146061b6fa6c0ce2933f",
+    "player_name": "Filippo Bellini",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Centrocampista del Grosseto si scusa dopo la sconfitta contro il Ravenna",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451148",
+    "discovered_at": "2026-12-16T05:43:57.570187",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "71e920513e6a603ee84fdb09bc52b7d9",
+    "player_name": "Antony Iannarilli",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Il Foggia punta su Iannarilli per rinforzare il ruolo di portiere",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451151",
+    "discovered_at": "2026-12-16T05:43:57.570295",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "e7f9224d6ed08f4679df78e53dc579e6",
+    "player_name": "Antonino De Marco",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Centrocampista del Potenza racconta il momento positivo della squadra",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461206",
+    "discovered_at": "2026-12-16T05:43:57.570469",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "970e88b2ce2c6721df3110d94d356505",
+    "player_name": "Antonio Donnarumma",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Foggia valuta il portiere per l'inverno",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461204",
+    "discovered_at": "2026-12-16T05:43:57.570599",
     "league_id": "italy_serie_c_d"
   }
 ]
