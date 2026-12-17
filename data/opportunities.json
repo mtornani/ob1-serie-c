@@ -33678,7 +33678,16 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=449748",
     "discovered_at": "2026-11-23T23:37:24.984279",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/marco-amelia/profil/spieler/16810",
+    "tm_verified_at": "2026-12-17T22:05:58+00:00",
+    "birth_date": "02/04/1982",
+    "age": 44,
+    "current_club": "Ritiro",
+    "role_name": "Portiere",
+    "foot": "destro",
+    "out_of_scope": true,
+    "out_of_scope_reason": "ha smesso di giocare (Transfermarkt: Ritiro)"
   },
   {
     "id": "25e30b86fea4394687941d708913e35d",
@@ -35753,18 +35762,6 @@
     "tm_enriched": false
   },
   {
-    "id": "622f2443ef26f98fbc140c9a8cb66048",
-    "player_name": "Danilo Iervolino",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Trattativa in corso per possibile cessione",
-    "ob1_score": 58,
-    "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461254",
-    "discovered_at": "2026-12-17T12:40:06.944886",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "2a7d589392bd9732235e3418ef2c3c8f",
     "player_name": "Federico Valente",
     "region": "ITALY",
@@ -35789,15 +35786,27 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "b9c9be790c41841a39239e212106c42d",
-    "player_name": "Daniele Triacca",
+    "id": "da76e1fe8d9e9e7a2bc3a040bc5f64c2",
+    "player_name": "Christian Zappalà",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Ospitaletto close to signing Lecco defender Daniele Triacca",
+    "description": "Citato nella storia di una partita importante a Catania",
     "ob1_score": 58,
     "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461243",
-    "discovered_at": "2026-12-17T12:40:06.945285",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461265",
+    "discovered_at": "2026-12-17T21:54:04.513226",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "2d548396e8ff1715b9d2033ef746da95",
+    "player_name": "Daniele De Rossi",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Citato per il suo commento sulla Sambenedettese",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461264",
+    "discovered_at": "2026-12-17T21:54:04.513711",
     "league_id": "italy_serie_c_d"
   }
 ]
