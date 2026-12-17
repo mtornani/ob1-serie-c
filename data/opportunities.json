@@ -18017,11 +18017,26 @@
     "source_url": "https://www.soccernews.com/soccer-transfers/italian-serie-a-transfers",
     "discovered_at": "2026-08-11T19:06:35.298968",
     "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:mistral",
+    "enrichment_source": "Enrichment:groq",
     "player_profile": {
-      "enrichment_source": "Enrichment:mistral"
+      "enrichment_source": "Enrichment:groq",
+      "market_value": 25000000,
+      "market_value_formatted": "25 mln €"
     },
-    "tm_enriched": false
+    "tm_enriched": true,
+    "grafo_fonti": {
+      "p": {
+        "market_value": [
+          {
+            "valore": "25000000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-17T12:46:37.819488+00:00"
+          }
+        ]
+      }
+    },
+    "market_value": 25000000,
+    "market_value_formatted": "25 mln €"
   },
   {
     "id": "9b80d0f166e44b49a418d4508329a705",
@@ -30449,7 +30464,14 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=447774",
     "discovered_at": "2026-10-22T21:20:44.873401",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/ludovico-tato/profil/spieler/1358128",
+    "tm_verified_at": "2026-12-17T12:51:44+00:00",
+    "birth_date": "07/08/2009",
+    "age": 17,
+    "current_club": "FC Vigor Senigallia",
+    "role_name": "Portiere",
+    "contract_expires": "30/06/2027"
   },
   {
     "id": "13ef000f17aa84dd23fa5d7248f27855",
@@ -35712,27 +35734,58 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "bbd5a2cd2926e92d4d219bc284c7efd0",
-    "player_name": "Fabrizio Paghera",
+    "id": "811fb2c64a4710445825dd843b5a3549",
+    "player_name": "Cristian La Masa",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Possibile ultima partita al Rigamonti",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451176",
-    "discovered_at": "2026-12-17T05:13:18.362921",
+    "description": "Firma primo contratto da professionista con Pergolettese",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461253",
+    "discovered_at": "2026-12-17T12:40:06.944739",
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/cristian-la-masa/profil/spieler/1614255",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/cristian-la-masa/profil/spieler/1614255"
+    },
+    "tm_enriched": false
+  },
+  {
+    "id": "622f2443ef26f98fbc140c9a8cb66048",
+    "player_name": "Danilo Iervolino",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Trattativa in corso per possibile cessione",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461254",
+    "discovered_at": "2026-12-17T12:40:06.944886",
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "007d0e2b29e9387c083a5c65eee6eb3f",
-    "player_name": "Easton Ongaro",
+    "id": "2a7d589392bd9732235e3418ef2c3c8f",
+    "player_name": "Federico Valente",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Obiettivo Giugliano, possibile uscita dal Barletta in mercato invernale.",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451202",
-    "discovered_at": "2026-12-17T05:13:18.363355",
+    "description": "Aarau interested in Federico Valente as replacement",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461249",
+    "discovered_at": "2026-12-17T12:40:06.945039",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "b65d67dcf30dc5041ab81f6fd7969bb6",
+    "player_name": "Marlon Ubani",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Casarano negotiating for Lecce defender Marlon Ubani",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461248",
+    "discovered_at": "2026-12-17T12:40:06.945167",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -35740,23 +35793,11 @@
     "player_name": "Daniele Triacca",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Vicino al trasferimento all'Ospitaletto, difensore classe 2005.",
+    "description": "Ospitaletto close to signing Lecco defender Daniele Triacca",
     "ob1_score": 58,
     "source_name": "www.lacasadic.com",
     "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461243",
-    "discovered_at": "2026-12-17T05:13:18.363467",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "4438bdba74ddd492741da9a1863fa25c",
-    "player_name": "Marco Festa",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Portiere classe 1992, in arrivo alla Dolomiti Bellunesi.",
-    "ob1_score": 58,
-    "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461242",
-    "discovered_at": "2026-12-17T05:13:18.363572",
+    "discovered_at": "2026-12-17T12:40:06.945285",
     "league_id": "italy_serie_c_d"
   }
 ]
