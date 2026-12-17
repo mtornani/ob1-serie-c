@@ -35630,12 +35630,17 @@
     "discovered_at": "2026-12-16T16:53:26.810597",
     "league_id": "italy_serie_c_d",
     "enrichment_source": "Enrichment:groq",
-    "tm_url": "https://www.transfermarkt.com/cristian-andreoni/profil/spieler/273126",
+    "tm_url": "https://www.transfermarkt.it/cristian-andreoni/profil/spieler/273126",
     "player_profile": {
       "enrichment_source": "Enrichment:groq",
       "tm_url": "https://www.transfermarkt.com/cristian-andreoni/profil/spieler/273126"
     },
-    "tm_enriched": false
+    "tm_enriched": false,
+    "tm_verified_at": "2026-12-16T17:00:12+00:00",
+    "current_club": "Without Club",
+    "role_name": "Right-Back",
+    "foot": "right",
+    "agent": "Piccioli&Lombardi"
   },
   {
     "id": "ceea240de32ac22d6867921c60c2cd7a",
@@ -35647,6 +35652,102 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451175",
     "discovered_at": "2026-12-16T16:53:26.810747",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "169fa868e8a2c93c3e274231fd6ab210",
+    "player_name": "Luca Boncori",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Rottura legamento crociato anteriore, fuori per stagione",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451210",
+    "discovered_at": "2026-12-16T23:52:37.996319",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "bbd5a2cd2926e92d4d219bc284c7efd0",
+    "player_name": "Fabrizio Paghera",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Possibile ultima partita al Rigamonti, emozione",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451176",
+    "discovered_at": "2026-12-16T23:52:37.996534",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "3fe73e66fb62de222497cb2fe56cd40f",
+    "player_name": "Andrea Paolucci",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Intervista su esperienza da dirigente, ex calciatore",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451209",
+    "discovered_at": "2026-12-16T23:52:37.996675",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "5c7a56f14707e1a6bc2ad266d2598383",
+    "player_name": "Stefano Piccinini",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Difensore del Monopoli, intervista su pareggio derby contro il Bari",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451198",
+    "discovered_at": "2026-12-16T23:52:37.996784",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "79a9f115ad4ad65d281317986b131bcb",
+    "player_name": "Marco Manetta",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Possibile movimento di mercato per Marco Manetta al Barletta",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451203",
+    "discovered_at": "2026-12-16T23:52:37.996888",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "007d0e2b29e9387c083a5c65eee6eb3f",
+    "player_name": "Easton Ongaro",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Obiettivo del Giugliano, possibile uscita dal Barletta in inverno.",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451202",
+    "discovered_at": "2026-12-16T23:52:37.996988",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "b9c9be790c41841a39239e212106c42d",
+    "player_name": "Daniele Triacca",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Vicino al trasferimento dall'Lecco all'Ospitaletto per gennaio.",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461243",
+    "discovered_at": "2026-12-16T23:52:37.997091",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "4438bdba74ddd492741da9a1863fa25c",
+    "player_name": "Marco Festa",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Portiere classe 1992, in arrivo alla Dolomiti Bellunesi dalla Cremonese.",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461242",
+    "discovered_at": "2026-12-16T23:52:37.997191",
     "league_id": "italy_serie_c_d"
   }
 ]
