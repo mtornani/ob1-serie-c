@@ -24027,7 +24027,14 @@
     "source_name": "www.lacasadic.com",
     "source_url": "https://www.lacasadic.com/news-serie-c/rimini-giocatori-svincolati-2025",
     "discovered_at": "2026-09-16T21:06:57.618544",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/lucio-falasco/profil/spieler/1072992",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/lucio-falasco/profil/spieler/1072992"
+    },
+    "tm_enriched": false
   },
   {
     "id": "f02429c828f860834d1bb18b8aa96f55",
@@ -36059,18 +36066,6 @@
     "tm_enriched": true
   },
   {
-    "id": "5cabfb1d8ee5ead2de9312ccc50b227a",
-    "player_name": "Marco Verratti",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Citato in vista di possibile ritorno al Pescara",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451261",
-    "discovered_at": "2026-12-18T04:40:40.681221",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "f5c24517a08e3e8716383856e1bf4f09",
     "player_name": "Pietro Maiellaro",
     "region": "ITALY",
@@ -36083,18 +36078,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "516210b4ac342f4d41af56cb12a4c06b",
-    "player_name": "Valentino Coveri",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Cerca più gol, vuole 16-17 stagionali.",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451218",
-    "discovered_at": "2026-12-18T04:40:40.681698",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "bdf889ae0d53e97181b2dbd4db031716",
     "player_name": "Hernan Garcia Borras",
     "region": "ITALY",
@@ -36104,6 +36087,30 @@
     "source_name": "www.lacasadic.com",
     "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461268",
     "discovered_at": "2026-12-18T04:40:40.681839",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "3b99f56f928197b231fa6f91f7fe4e56",
+    "player_name": "Matteo Ferro",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Possibile inserimento di Matteo Ferro per rinforzare l’attacco",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451268",
+    "discovered_at": "2026-12-18T12:15:43.891622",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "433c8ed26774112cd35af4b90369ec63",
+    "player_name": "Marco Turati",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Spezia valuta opzioni per Marco Turati nella corsa al vertice",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451268",
+    "discovered_at": "2026-12-18T12:15:43.892141",
     "league_id": "italy_serie_c_d"
   }
 ]
