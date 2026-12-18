@@ -4936,7 +4936,14 @@
     "source_name": "Gemini Search",
     "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmCH-RZE-b-LioJHYaRQqJt_HPJF-rO2004qtoy_tnQgf0_lBYEg2InHcG5hmDcg8_ZM3b1EUNmFjkS9-9bG_O6urDN8OyOI56FBZKhErrpdx_ahDZ-sxVfP1D48nb6pZdhX9J40o-ASnMEv8FrcuYAhZ69yeFaEpfrh3nP-tTIQFg3nskOniBSafvrHaLD_1i9OSg",
     "discovered_at": "2026-07-24T02:57:33.847555",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.com/vito-dibenedetto/profil/spieler/872096",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.com/vito-dibenedetto/profil/spieler/872096"
+    },
+    "tm_enriched": false
   },
   {
     "id": "1dd42cd70ed622f67616b0d11877157d",
@@ -36111,6 +36118,54 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451268",
     "discovered_at": "2026-12-18T12:15:43.892141",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "888291593063f881d3a4b1c2a1b9d454",
+    "player_name": "Edin Džeko",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Dzeko commenta su Locatelli",
+    "ob1_score": 60,
+    "source_name": "www.calciomercato.com",
+    "source_url": "https://www.calciomercato.com/",
+    "discovered_at": "2026-12-18T21:46:05.738953",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "1b998922f5b5858388a1db7bf3a36701",
+    "player_name": "Manuel Locatelli",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Locatelli citato da Dzeko",
+    "ob1_score": 60,
+    "source_name": "www.calciomercato.com",
+    "source_url": "https://www.calciomercato.com/",
+    "discovered_at": "2026-12-18T21:46:05.739276",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "07f560baed589b482ecaf3d958d0cdf2",
+    "player_name": "Emanuele Molinari",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "martedì 1 dicembre 2026\n\nItalia\n\nDifensore\n\nSinistro\n\nUnion Brescia Srl\n\n2026\n\nBrescia Calcio U17\n\n2024 - 2025",
+    "ob1_score": 58,
+    "source_name": "www.corrieredellosport.it",
+    "source_url": "https://www.corrieredellosport.it/giocatore/calcio/emanuele-molinari/670302",
+    "discovered_at": "2026-12-18T21:46:05.739500",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "1719c883319cec7c398b5d6677bc1eb2",
+    "player_name": "Da Ternana",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "# Da Ternana e Vado a Bra e Foggia, chi rischia di non iscriversi alla prossima Serie C e chi può essere ripescato\nIl sogno della Serie C per il Vado, conquistato sul campo solo due settimane fa dopo un’attesa lunga ottant’anni, rischia di infrangersi contro la dura realtà dei bilanci e delle infrastrutture: il club ligure, che ha dominato il Girone A di Serie D, sta valutando se procedere o meno con l’iscrizione al prossimo campionato della Lega Pro. La scadenza del 20 luglio si avvicina, ma mancano ancora tasselli fondamentali per garantire la sostenibilità del progetto e la partecipazione alla terza serie nazionale. A pesare sulla decisione finale sono soprattutto gli oneri finanziari richiesti dal salto di categoria. [...] Considerando che non è previsto l'inserimento di una nuova squadra Under 23, in cima alla graduatoria per prendere il posto della Ternana ci sarà una squadra retrocessa nella scorsa stagione dalla Serie C. In tal senso a sperare nel ripescaggio c'è il Foggia, che tra tutte le retrocesse è quella con la situazione più favorevole. Al terzo posto nella graduatoria dei ripescaggi ci sarebbe poi una delle vincenti dei playoff di Serie D. Mentre per il Milan Futuro le possibilità di ripescaggio sono praticamente nulle, essendo al quarto posto in graduatoria come seconda squadra di Serie A partecipante al campionato di Serie D.\n* Pubblicità\nPubblicità\n* ## IL FOGGIA SPERA [...] \n## TI È PIACIUTA QUESTA STORIA?\nCosì, come raccolto dai colleghi de La Stampa, il presidente del Bra, Giacomo Germanetti, a poche ore dalla retrocessione in Serie D sancita dalla sconfitta di Sassari contro la Torres: \"Al netto di vari problemi economici e logistici, in particolare per la mancanza di uno stadio non idoneo per la categoria che ci costringerebbe a chiedere un’ulteriore deroga per disputare altrove le partite “in casa”, con lo studio di professionisti che ci supporta, valuteremo la possibilità di richiedere la riammissione in Lega Pro: entro una decina di giorni, prenderemo una decisione definitiva\".",
+    "ob1_score": 63,
+    "source_name": "www.calciomercato.com",
+    "source_url": "https://www.calciomercato.com/liste/da-ternana-e-vado-a-bra-e-foggia-chi-rischia-di-non-iscriversi-alla-prossima-serie-c-e-chi-puo-essere-ripescato/blt9ae62301c87080e1",
+    "discovered_at": "2026-12-18T21:46:05.739753",
     "league_id": "italy_serie_c_d"
   }
 ]
