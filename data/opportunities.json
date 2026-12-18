@@ -18254,7 +18254,58 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=444418",
     "discovered_at": "2026-08-30T11:42:12.423970",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Sorrento 1945",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:51:41.352647+00:00",
+            "url": "https://www.transfermarkt.it/ciro-loreto/profil/spieler/426084"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "175000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:51:41.352650+00:00",
+            "url": "https://www.transfermarkt.it/ciro-loreto/profil/spieler/426084"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "28",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:51:41.352653+00:00",
+            "url": "https://www.transfermarkt.it/ciro-loreto/profil/spieler/426084",
+            "nota": "da data di nascita 1998-09-02"
+          }
+        ]
+      }
+    },
+    "foot": "sinistro",
+    "market_value": 175000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "175 mila €",
+    "height_cm": 180,
+    "birth_date": "1998-09-02",
+    "tm_url": "https://www.transfermarkt.it/ciro-loreto/profil/spieler/426084",
+    "current_club": "Sorrento 1945",
+    "player_profile": {
+      "foot": "sinistro",
+      "market_value": 175000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "175 mila €",
+      "height_cm": 180,
+      "birth_date": "1998-09-02",
+      "tm_url": "https://www.transfermarkt.it/ciro-loreto/profil/spieler/426084",
+      "current_club": "Sorrento 1945"
+    },
+    "age": 28,
+    "role_name": "Terzino sinistro",
+    "role": "Terzino sinistro",
+    "tm_enriched": true
   },
   {
     "id": "106e09f0e820534771275e2ba74235d9",
@@ -35521,7 +35572,45 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451163",
     "discovered_at": "2026-12-16T05:43:57.569006",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Ritiro",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:47:11.694928+00:00",
+            "url": "https://www.transfermarkt.it/alex-cordaz/profil/spieler/16633"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "43",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:47:11.694947+00:00",
+            "url": "https://www.transfermarkt.it/alex-cordaz/profil/spieler/16633",
+            "nota": "da data di nascita 1983-01-01"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "enrichment_source": "Enrichment:sports-skills",
+    "height_cm": 188,
+    "birth_date": "1983-01-01",
+    "tm_url": "https://www.transfermarkt.it/alex-cordaz/profil/spieler/16633",
+    "current_club": "Ritiro",
+    "player_profile": {
+      "foot": "destro",
+      "enrichment_source": "Enrichment:sports-skills",
+      "height_cm": 188,
+      "birth_date": "1983-01-01",
+      "tm_url": "https://www.transfermarkt.it/alex-cordaz/profil/spieler/16633",
+      "current_club": "Ritiro"
+    },
+    "role_name": "Portiere",
+    "role": "Portiere",
+    "tm_enriched": true
   },
   {
     "id": "8f56a4b708165b54810fb10dce7881f3",
@@ -35581,7 +35670,58 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451151",
     "discovered_at": "2026-12-16T05:43:57.570295",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "US Avellino 1912",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:47:11.695051+00:00",
+            "url": "https://www.transfermarkt.it/antony-iannarilli/profil/spieler/73929"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "200000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:47:11.695054+00:00",
+            "url": "https://www.transfermarkt.it/antony-iannarilli/profil/spieler/73929"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "36",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:47:11.695057+00:00",
+            "url": "https://www.transfermarkt.it/antony-iannarilli/profil/spieler/73929",
+            "nota": "da data di nascita 1990-12-18"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 200000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "200 mila €",
+    "height_cm": 186,
+    "birth_date": "1990-12-18",
+    "tm_url": "https://www.transfermarkt.it/antony-iannarilli/profil/spieler/73929",
+    "current_club": "US Avellino 1912",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 200000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "200 mila €",
+      "height_cm": 186,
+      "birth_date": "1990-12-18",
+      "tm_url": "https://www.transfermarkt.it/antony-iannarilli/profil/spieler/73929",
+      "current_club": "US Avellino 1912"
+    },
+    "age": 36,
+    "role_name": "Portiere",
+    "role": "Portiere",
+    "tm_enriched": true
   },
   {
     "id": "e7f9224d6ed08f4679df78e53dc579e6",
@@ -35593,7 +35733,58 @@
     "source_name": "www.lacasadic.com",
     "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461206",
     "discovered_at": "2026-12-16T05:43:57.570469",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Potenza Calcio",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:47:11.695025+00:00",
+            "url": "https://www.transfermarkt.it/antonino-de-marco/profil/spieler/979383"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "250000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:47:11.695028+00:00",
+            "url": "https://www.transfermarkt.it/antonino-de-marco/profil/spieler/979383"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "22",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:47:11.695032+00:00",
+            "url": "https://www.transfermarkt.it/antonino-de-marco/profil/spieler/979383",
+            "nota": "da data di nascita 2004-09-12"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 250000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "250 mila €",
+    "height_cm": 176,
+    "birth_date": "2004-09-12",
+    "tm_url": "https://www.transfermarkt.it/antonino-de-marco/profil/spieler/979383",
+    "current_club": "Potenza Calcio",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 250000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "250 mila €",
+      "height_cm": 176,
+      "birth_date": "2004-09-12",
+      "tm_url": "https://www.transfermarkt.it/antonino-de-marco/profil/spieler/979383",
+      "current_club": "Potenza Calcio"
+    },
+    "age": 22,
+    "role_name": "Centrocampista",
+    "role": "Centrocampista",
+    "tm_enriched": true
   },
   {
     "id": "cb150c6087568d15631921f585aa88e8",
@@ -35716,7 +35907,46 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451209",
     "discovered_at": "2026-12-16T23:52:37.996675",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Ritiro",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:47:11.694994+00:00",
+            "url": "https://www.transfermarkt.it/andrea-paolucci/profil/spieler/44540"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "40",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:47:11.695001+00:00",
+            "url": "https://www.transfermarkt.it/andrea-paolucci/profil/spieler/44540",
+            "nota": "da data di nascita 1986-11-23"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "enrichment_source": "Enrichment:sports-skills",
+    "height_cm": 176,
+    "birth_date": "1986-11-23",
+    "tm_url": "https://www.transfermarkt.it/andrea-paolucci/profil/spieler/44540",
+    "current_club": "Ritiro",
+    "player_profile": {
+      "foot": "destro",
+      "enrichment_source": "Enrichment:sports-skills",
+      "height_cm": 176,
+      "birth_date": "1986-11-23",
+      "tm_url": "https://www.transfermarkt.it/andrea-paolucci/profil/spieler/44540",
+      "current_club": "Ritiro"
+    },
+    "age": 40,
+    "role_name": "Mediano",
+    "role": "Mediano",
+    "tm_enriched": true
   },
   {
     "id": "5c7a56f14707e1a6bc2ad266d2598383",
@@ -35795,18 +36025,85 @@
     "source_name": "www.lacasadic.com",
     "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461265",
     "discovered_at": "2026-12-17T21:54:04.513226",
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "market_value": [
+          {
+            "valore": "100000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:51:41.352594+00:00"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "18",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-18T04:51:41.352614+00:00",
+            "nota": "da data di nascita 2008-01-01"
+          }
+        ]
+      }
+    },
+    "market_value": 100000,
+    "enrichment_source": "Enrichment:unknown",
+    "market_value_formatted": "100 mila €",
+    "birth_date": "2008-01-01",
+    "player_profile": {
+      "market_value": 100000,
+      "enrichment_source": "Enrichment:unknown",
+      "market_value_formatted": "100 mila €",
+      "birth_date": "2008-01-01"
+    },
+    "age": 18,
+    "tm_enriched": true
+  },
+  {
+    "id": "5cabfb1d8ee5ead2de9312ccc50b227a",
+    "player_name": "Marco Verratti",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Citato in vista di possibile ritorno al Pescara",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451261",
+    "discovered_at": "2026-12-18T04:40:40.681221",
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "2d548396e8ff1715b9d2033ef746da95",
-    "player_name": "Daniele De Rossi",
+    "id": "f5c24517a08e3e8716383856e1bf4f09",
+    "player_name": "Pietro Maiellaro",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Citato per il suo commento sulla Sambenedettese",
-    "ob1_score": 58,
+    "description": "Ex calciatore commenta la situazione del Bari",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451260",
+    "discovered_at": "2026-12-18T04:40:40.681535",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "516210b4ac342f4d41af56cb12a4c06b",
+    "player_name": "Valentino Coveri",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Cerca più gol, vuole 16-17 stagionali.",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451218",
+    "discovered_at": "2026-12-18T04:40:40.681698",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "bdf889ae0d53e97181b2dbd4db031716",
+    "player_name": "Hernan Garcia Borras",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Lascia il Perugia per decisione personale.",
+    "ob1_score": 64,
     "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461264",
-    "discovered_at": "2026-12-17T21:54:04.513711",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461268",
+    "discovered_at": "2026-12-18T04:40:40.681839",
     "league_id": "italy_serie_c_d"
   }
 ]
