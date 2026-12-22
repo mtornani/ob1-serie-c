@@ -4563,69 +4563,6 @@
     "tm_enriched": true
   },
   {
-    "id": "b1bbbf89fa475c0bfb1263293391835c",
-    "player_name": "Consiglio Federale",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "28 maggio\n\n-A.C. Trento 1921 S.p.A. comunica che, in data odierna, è stata completata e regolarmente depositata tutta la documentazione necessaria per l’iscrizione al campionato di Lega Pro 2026/2027.\n\nCondividi\nTweet\n\n### Altre notizie - News [...] -Monopoli,la nota dei biancoverdi: \"La SS Monopoli 1966 comunica di aver consegnato, per il tramite del segretario generale Mariagrazia Sigrisi, alla Lega Pro, nella giornata di venerdì 12 giugno 2026, tutta la documentazione richiesta ai fini dell’iscrizione alla Serie C 2026/27. Il club biancoverde parteciperà per il 12esimo anno consecutivo al campionato di serie C, confermando un percorso di consolidamento e crescita\". [...] La società desidera ringraziare tutti coloro che hanno sostenuto il club in questo percorso e rinnova l’appuntamento ai propri tifosi per vivere insieme una stagione ricca di emozioni.\"\n\n17 giugno\n\n- Torres, arriva l'ufficialità: \"La Torres comunica che è stata completata e regolarmente depositata tutta la documentazione necessaria per l'iscrizione al campionato di Lega Pro 2026/27\"\n\n16 giugno\n\n-Savoia,arriva l'ufficialità anche per il club biancoscudato: \"Il Savoia 1908 FC rende noto di aver completato e depositato tutta la documentazione necessaria ai fini dell’iscrizione al Campionato di Serie C per la stagione sportiva 2026/2027, nel rispetto dei termini e delle procedure previste\".",
-    "ob1_score": 60,
-    "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/news/serie-26-27-situazione-iscrizioni-ammissione-grosseto-federale-455114",
-    "discovered_at": "2026-08-05T19:40:56.261563",
-    "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:regex",
-    "player_profile": {
-      "enrichment_source": "Enrichment:regex",
-      "tm_url": "https://www.transfermarkt.it/leonardo-consiglio/profil/spieler/999404",
-      "foot": "destro",
-      "market_value": 300000,
-      "market_value_formatted": "300 mila €",
-      "height_cm": 192,
-      "birth_date": "2006-08-06",
-      "current_club": "Modena FC"
-    },
-    "tm_enriched": true,
-    "tm_url": "https://www.transfermarkt.it/leonardo-consiglio/profil/spieler/999404",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "Modena FC",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-22T00:22:45.153052+00:00",
-            "url": "https://www.transfermarkt.it/leonardo-consiglio/profil/spieler/999404"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "300000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-22T00:22:45.153055+00:00",
-            "url": "https://www.transfermarkt.it/leonardo-consiglio/profil/spieler/999404"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "20",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-22T00:22:45.153058+00:00",
-            "url": "https://www.transfermarkt.it/leonardo-consiglio/profil/spieler/999404",
-            "nota": "da data di nascita 2006-08-06"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 300000,
-    "market_value_formatted": "300 mila €",
-    "height_cm": 192,
-    "birth_date": "2006-08-06",
-    "current_club": "Modena FC",
-    "age": 20,
-    "role_name": "Portiere",
-    "role": "Portiere"
-  },
-  {
     "id": "eb37817122780f9adf2e19dba80ef7fa",
     "player_name": "Cosimo Bargellini",
     "region": "ITALY",
@@ -19402,7 +19339,14 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=444589",
     "discovered_at": "2026-09-01T11:22:51.425162",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/daniele-celiento/profil/spieler/200167",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/daniele-celiento/profil/spieler/200167"
+    },
+    "tm_enriched": false
   },
   {
     "id": "845bdba97c3c460cdb2a8e5ccc68cca4",
@@ -22622,15 +22566,15 @@
     "market_value_eur": 250000
   },
   {
-    "id": "732487c6657ce1b503ee26a8f550d0fe",
+    "id": "539510e3015f4fa6ef12dd6812e93bc0",
     "player_name": "Kaleb Jimenez",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Indossa la maglia 10 allo Spezia, nuova avventura",
+    "description": "Tripletta per Kaleb Jimenez nella sfida di Piancastagnaio",
     "ob1_score": 60,
     "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=445207",
-    "discovered_at": "2026-09-09T11:02:37.449127",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451548",
+    "discovered_at": "2026-12-22T00:13:43.703196",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -24631,7 +24575,14 @@
     "source_name": "www.sportitalia.it",
     "source_url": "https://www.sportitalia.it/2026/09/14/daniel-maldini-incidente-a-milano-positivo-allalcol-test-il-cagliari-test-tossicologici-negativi/",
     "discovered_at": "2026-09-17T21:08:52.522111",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/daniel-maldini/profil/spieler/539134",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/daniel-maldini/profil/spieler/539134"
+    },
+    "tm_enriched": false
   },
   {
     "id": "d974129a5d909ae147dbbb8a0e72a2fb",
@@ -28394,7 +28345,14 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=447312",
     "discovered_at": "2026-10-14T16:52:03.699974",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "enrichment_source": "Enrichment:groq",
+    "tm_url": "https://www.transfermarkt.it/daniele-bonera/profil/spieler/5856",
+    "player_profile": {
+      "enrichment_source": "Enrichment:groq",
+      "tm_url": "https://www.transfermarkt.it/daniele-bonera/profil/spieler/5856"
+    },
+    "tm_enriched": false
   },
   {
     "id": "a0a5c43bef674d1d3e765195b03ab30c",
@@ -34477,65 +34435,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "3f44a6d336c97c77e87db9e6eca89629",
-    "player_name": "Cristiano La Sorsa",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Arrivo ufficiale al Trapani",
-    "ob1_score": 58,
-    "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460505",
-    "discovered_at": "2026-11-27T07:33:30.967197",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "US Salernitana",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-22T00:35:45.072602+00:00",
-            "url": "https://www.transfermarkt.it/cristiano-la-sorsa/profil/spieler/1218725"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "75000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-22T00:35:45.072658+00:00",
-            "url": "https://www.transfermarkt.it/cristiano-la-sorsa/profil/spieler/1218725"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "20",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-22T00:35:45.072684+00:00",
-            "url": "https://www.transfermarkt.it/cristiano-la-sorsa/profil/spieler/1218725",
-            "nota": "da data di nascita 2006-08-13"
-          }
-        ]
-      }
-    },
-    "market_value": 75000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "75 mila €",
-    "birth_date": "2006-08-13",
-    "tm_url": "https://www.transfermarkt.it/cristiano-la-sorsa/profil/spieler/1218725",
-    "current_club": "US Salernitana",
-    "player_profile": {
-      "market_value": 75000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "75 mila €",
-      "birth_date": "2006-08-13",
-      "tm_url": "https://www.transfermarkt.it/cristiano-la-sorsa/profil/spieler/1218725",
-      "current_club": "US Salernitana"
-    },
-    "age": 20,
-    "role_name": "Trequartista",
-    "role": "Trequartista",
-    "tm_enriched": true
-  },
-  {
     "id": "8dc24388b8e6cee93c879f788ee0f268",
     "player_name": "Alessio Castellini",
     "region": "ITALY",
@@ -37175,18 +37074,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "539510e3015f4fa6ef12dd6812e93bc0",
-    "player_name": "Kaleb Jimenez",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Tripletta per Kaleb Jimenez nella sfida di Piancastagnaio",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451548",
-    "discovered_at": "2026-12-22T00:13:43.703196",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "4d2e1b8718a89f570875f12b709f4a2a",
     "player_name": "Samuele Sava",
     "region": "ITALY",
@@ -37199,18 +37086,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "1e07c782447f11f5d4a1640cbfa53704",
-    "player_name": "Lionel Messi",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Firma autografo per il Ravenna",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451562",
-    "discovered_at": "2026-12-22T00:13:43.703691",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "1c4ba6eba6f65f064925ce23e6b14472",
     "player_name": "Giovanni Bubacco",
     "region": "ITALY",
@@ -37220,18 +37095,6 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451544",
     "discovered_at": "2026-12-22T00:13:43.703812",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "f4f369880cd96b948c144487bcd1cb7b",
-    "player_name": "Giancarlo Malcore",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Cosenza interessato al suo attacco",
-    "ob1_score": 58,
-    "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461459",
-    "discovered_at": "2026-12-22T00:13:43.703925",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -37298,15 +37161,87 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "4bc0a522c8161d79d327f29275bcdf1f",
-    "player_name": "Roberto Inglese",
+    "id": "2d290a2e5d4be7b11b71e9636f2d61d7",
+    "player_name": "Alessandro Lucarelli",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Segna per il Pescara nella partita contro il Latina",
+    "description": "Giudice Sportivo inibisce Alessandro Lucarelli",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451605",
+    "discovered_at": "2026-12-22T13:43:11.696921",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "07edb66dbc7684a01d5fa600c928e2c5",
+    "player_name": "Adrian Lickunas",
+    "region": "ITALY",
+    "opportunity_type": "prestito",
+    "description": "Barletta avvia contatti per il prestito di Adrian Lickunas",
+    "ob1_score": 62,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451601",
+    "discovered_at": "2026-12-22T13:43:11.697455",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "33d60812c70326ae8322eebd555031f4",
+    "player_name": "Vanni Sanna",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Vanni Sanna ritrovato nella squadra di Torres",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451564",
+    "discovered_at": "2026-12-22T13:43:11.697632",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "97336b1bfdc484bde142982c15070bea",
+    "player_name": "Giancarlo Malcore",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Possibile trasferimento in Serie C",
+    "ob1_score": 62,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451579",
+    "discovered_at": "2026-12-22T13:43:11.697794",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "eaecce55a9476023847a74c4e5244e21",
+    "player_name": "Simone Colombi",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Trattativa avanzata per il portiere al Foggia",
     "ob1_score": 58,
     "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461456",
-    "discovered_at": "2026-12-22T00:13:43.704240",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461472",
+    "discovered_at": "2026-12-22T13:43:11.697966",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "9ae73c36645542d5de5ec9311547eb53",
+    "player_name": "Adrian Lickūnas",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Trattativa per cessione al Barletta dalla Cremonese",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461471",
+    "discovered_at": "2026-12-22T13:43:11.698139",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "c41b8b426e9deb764f0414eddbb2b921",
+    "player_name": "Skirmantas Paukstys",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Monopoli rinnova fino al 2030 il centrocampista Skirmantas Paukstys",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461464",
+    "discovered_at": "2026-12-22T13:43:11.698296",
     "league_id": "italy_serie_c_d"
   }
 ]
