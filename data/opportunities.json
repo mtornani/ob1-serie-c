@@ -30978,16 +30978,24 @@
     "market_value_eur": 150000
   },
   {
-    "id": "5adf8e36294d1c596558c18b3af2602e",
+    "id": "79d9559df8334051969f0b02b91a8d66",
     "player_name": "Karlo Butic",
     "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Ritorna in Italia dalla FK Sarajevo, ora alla Casertana",
-    "ob1_score": 60,
+    "opportunity_type": "svincolato",
+    "description": "Uscito dalla Casertana, in cerca di nuova squadra",
+    "ob1_score": 66,
     "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=447804",
-    "discovered_at": "2026-10-23T11:16:22.874933",
-    "league_id": "italy_serie_c_d"
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451747",
+    "discovered_at": "2026-12-25T05:14:18.288384",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/karlo-butic/profil/spieler/388121",
+    "tm_verified_at": "2026-12-25T05:23:45+00:00",
+    "birth_date": "21/08/1998",
+    "age": 28,
+    "current_club": "SSC Bari",
+    "role_name": "Punta centrale",
+    "foot": "sinistro",
+    "contract_expires": "30/06/2029"
   },
   {
     "id": "2d7b0e62cf9444a84469ec0167ba86b3",
@@ -37367,26 +37375,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "79d9559df8334051969f0b02b91a8d66",
-    "player_name": "Karlo Butic",
-    "region": "ITALY",
-    "opportunity_type": "svincolato",
-    "description": "Uscito dalla Casertana, in cerca di nuova squadra",
-    "ob1_score": 66,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451747",
-    "discovered_at": "2026-12-25T05:14:18.288384",
-    "league_id": "italy_serie_c_d",
-    "tm_url": "https://www.transfermarkt.it/karlo-butic/profil/spieler/388121",
-    "tm_verified_at": "2026-12-25T05:23:45+00:00",
-    "birth_date": "21/08/1998",
-    "age": 28,
-    "current_club": "SSC Bari",
-    "role_name": "Punta centrale",
-    "foot": "sinistro",
-    "contract_expires": "30/06/2029"
-  },
-  {
     "id": "efab7a38382c3763e4874d66367a5528",
     "player_name": "Gianluca Rabbi",
     "region": "ITALY",
@@ -37420,6 +37408,18 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451545",
     "discovered_at": "2026-12-25T05:14:18.289359",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "45acea434da017a9d0dc97e9a6ffc292",
+    "player_name": "Alessandro Muro",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Cercato da Pineto e Cavese, centrocampista dell'Atletico Ascoli",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461529",
+    "discovered_at": "2026-12-25T13:21:11.650072",
     "league_id": "italy_serie_c_d"
   }
 ]
