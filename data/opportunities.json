@@ -1435,25 +1435,66 @@
     "tm_enriched": true
   },
   {
-    "id": "4eaaf0e8c146e992756df4e24f63e2ed",
+    "id": "85819306125104baa4c5086d17567ab4",
     "player_name": "Alessio Marcu",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Portiere classe 2007 acquisito a titolo definitivo dal Grosseto (Serie C)",
+    "description": "Portiere italo-romeno classe 2007, al secondo anno col Grosseto",
     "ob1_score": 60,
-    "source_name": "Gemini Search",
-    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp-76_llaGDjT5Du654eOgxwIkF7brBYt6a37AOEEuTLcE41cAe34ZXZDIrjscd0D8LRzKnbWsXKkPvKp8GETFXQMMNTAQgIj7R3Ty8t2EGL22jfd-nZ5jAzymyOyDwmprZq_SbJqhQ2hWyiRAjPx4oYVuS8OHRCndV5V8gSggrAzZOpc0lwcw-Je7BMA0TIpTa7h4glUKJoY1J6nVV9PcknZFgiwqs4vsvnXZSNKD2QPSXgtKG2gD_38YWgkaKlMiY3NNhgGXd4iSfeG8NgwwUoL1sChIKw==",
-    "discovered_at": "2026-07-12T08:26:17.406905",
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451725",
+    "discovered_at": "2026-12-26T21:33:09.240119",
     "league_id": "italy_serie_c_d",
-    "nationality": "Romania",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "US Grosseto 1912",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-26T21:38:43.546768+00:00",
+            "url": "https://www.transfermarkt.it/alessio-marcu/profil/spieler/1124103"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "150000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-26T21:38:43.546770+00:00",
+            "url": "https://www.transfermarkt.it/alessio-marcu/profil/spieler/1124103"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "19",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-26T21:38:43.546772+00:00",
+            "url": "https://www.transfermarkt.it/alessio-marcu/profil/spieler/1124103",
+            "nota": "da data di nascita 2007-07-27"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 150000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "150 mila €",
+    "height_cm": 189,
     "birth_date": "2007-07-27",
+    "tm_url": "https://www.transfermarkt.it/alessio-marcu/profil/spieler/1124103",
     "current_club": "US Grosseto 1912",
     "player_profile": {
-      "nationality": "Romania",
+      "foot": "destro",
+      "market_value": 150000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "150 mila €",
+      "height_cm": 189,
       "birth_date": "2007-07-27",
+      "tm_url": "https://www.transfermarkt.it/alessio-marcu/profil/spieler/1124103",
       "current_club": "US Grosseto 1912"
     },
     "age": 19,
+    "role_name": "Portiere",
+    "role": "Portiere",
     "tm_enriched": true
   },
   {
@@ -12912,15 +12953,15 @@
     "age": 31
   },
   {
-    "id": "3338845d3fbfe2502d9fb9c38e202c54",
+    "id": "76bb0424b1131f00575d103f98eb83c9",
     "player_name": "Matteo Gorelli",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Rinnovo di contratto con l'US Pianese",
-    "ob1_score": 58,
-    "source_name": "Gemini Search",
-    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn9Dmhw0E7jsPejxMTb6mZBmvWPynU-W1w0s8ORFtDWaejwF_HRUO3eaylavH1RZCfH83iOcdqw8QLGuhAz6G7tiZzp_mI_g2v3lFLNhb7qvhvfYJ5FnbqPnJ_Z5LNRgJ9vYvZku7Od94BgwRBf4OFGU6gXLiAQi3Z33IcP1rYJNOpqd6ZrQ29lsbqB8g9hhH8GQ",
-    "discovered_at": "2026-07-22T08:36:24.073976",
+    "description": "Difensore della Pianese, racconta la sua carriera in Serie C.",
+    "ob1_score": 62,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451651",
+    "discovered_at": "2026-12-26T21:33:09.241135",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -19582,67 +19623,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "c7628b8333094dd865c3c174c248a779",
-    "player_name": "Dachi Lordkipanidze",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Trasferimento alla Brescia dal Cremonese",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=444681",
-    "discovered_at": "2026-09-01T16:19:34.857167",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "US Cremonese",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:50:40.258445+00:00",
-            "url": "https://www.transfermarkt.it/dachi-lordkipanidze/profil/spieler/894456"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "450000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:50:40.258449+00:00",
-            "url": "https://www.transfermarkt.it/dachi-lordkipanidze/profil/spieler/894456"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "21",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:50:40.258452+00:00",
-            "url": "https://www.transfermarkt.it/dachi-lordkipanidze/profil/spieler/894456",
-            "nota": "da data di nascita 2005-03-08"
-          }
-        ]
-      }
-    },
-    "market_value": 450000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "450 mila €",
-    "height_cm": 187,
-    "birth_date": "2005-03-08",
-    "tm_url": "https://www.transfermarkt.it/dachi-lordkipanidze/profil/spieler/894456",
-    "current_club": "US Cremonese",
-    "player_profile": {
-      "market_value": 450000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "450 mila €",
-      "height_cm": 187,
-      "birth_date": "2005-03-08",
-      "tm_url": "https://www.transfermarkt.it/dachi-lordkipanidze/profil/spieler/894456",
-      "current_club": "US Cremonese"
-    },
-    "age": 21,
-    "role_name": "Centrocampista",
-    "role": "Centrocampista",
-    "tm_enriched": true
-  },
-  {
     "id": "a69a0f0a3ae64608b029352292f5ac05",
     "player_name": "Federico Brancolini",
     "region": "ITALY",
@@ -25049,69 +25029,6 @@
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=445809",
     "discovered_at": "2026-09-18T15:57:17.040837",
     "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "b1fbc2c0ee34e5f38c9c15fff151575c",
-    "player_name": "Damiano Basili",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Prolungato contratto fino alla prossima stagione",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=445808",
-    "discovered_at": "2026-09-18T15:57:17.041197",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "AC Reggiana",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:50:40.258471+00:00",
-            "url": "https://www.transfermarkt.it/damiano-basili/profil/spieler/740617"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "100000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:50:40.258474+00:00",
-            "url": "https://www.transfermarkt.it/damiano-basili/profil/spieler/740617"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "22",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:50:40.258477+00:00",
-            "url": "https://www.transfermarkt.it/damiano-basili/profil/spieler/740617",
-            "nota": "da data di nascita 2004-02-02"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 100000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "100 mila €",
-    "height_cm": 195,
-    "birth_date": "2004-02-02",
-    "tm_url": "https://www.transfermarkt.it/damiano-basili/profil/spieler/740617",
-    "current_club": "AC Reggiana",
-    "player_profile": {
-      "foot": "destro",
-      "market_value": 100000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "100 mila €",
-      "height_cm": 195,
-      "birth_date": "2004-02-02",
-      "tm_url": "https://www.transfermarkt.it/damiano-basili/profil/spieler/740617",
-      "current_club": "AC Reggiana"
-    },
-    "age": 22,
-    "role_name": "Trequartista",
-    "role": "Trequartista",
-    "tm_enriched": true
   },
   {
     "id": "fefebd0ea4274426a9734809b850d6e9",
@@ -37440,69 +37357,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "07edb66dbc7684a01d5fa600c928e2c5",
-    "player_name": "Adrian Lickunas",
-    "region": "ITALY",
-    "opportunity_type": "prestito",
-    "description": "Barletta avvia contatti per il prestito di Adrian Lickunas",
-    "ob1_score": 62,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451601",
-    "discovered_at": "2026-12-22T13:43:11.697455",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "US Cremonese",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:38:43.546634+00:00",
-            "url": "https://www.transfermarkt.it/adrian-lickunas/profil/spieler/819369"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "400000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:38:43.546648+00:00",
-            "url": "https://www.transfermarkt.it/adrian-lickunas/profil/spieler/819369"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "20",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:38:43.546657+00:00",
-            "url": "https://www.transfermarkt.it/adrian-lickunas/profil/spieler/819369",
-            "nota": "da data di nascita 2006-03-28"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 400000,
-    "enrichment_source": "Enrichment:regex",
-    "market_value_formatted": "400 mila €",
-    "height_cm": 184,
-    "birth_date": "2006-03-28",
-    "tm_url": "https://www.transfermarkt.it/adrian-lickunas/profil/spieler/819369",
-    "current_club": "US Cremonese",
-    "player_profile": {
-      "foot": "destro",
-      "market_value": 400000,
-      "enrichment_source": "Enrichment:regex",
-      "market_value_formatted": "400 mila €",
-      "height_cm": 184,
-      "birth_date": "2006-03-28",
-      "tm_url": "https://www.transfermarkt.it/adrian-lickunas/profil/spieler/819369",
-      "current_club": "US Cremonese"
-    },
-    "age": 20,
-    "role_name": "Esterno di destra",
-    "role": "Esterno di destra",
-    "tm_enriched": true
-  },
-  {
     "id": "33d60812c70326ae8322eebd555031f4",
     "player_name": "Vanni Sanna",
     "region": "ITALY",
@@ -37563,69 +37417,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "d7ac99f7f24b63534f579efb9894a765",
-    "player_name": "Baldovino Cimino",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Cosenza vuole mantenerlo",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451642",
-    "discovered_at": "2026-12-23T13:23:35.201790",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "Cosenza Calcio",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:46:10.254247+00:00",
-            "url": "https://www.transfermarkt.it/baldovino-cimino/profil/spieler/816006"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "275000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:46:10.254249+00:00",
-            "url": "https://www.transfermarkt.it/baldovino-cimino/profil/spieler/816006"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "22",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:46:10.254251+00:00",
-            "url": "https://www.transfermarkt.it/baldovino-cimino/profil/spieler/816006",
-            "nota": "da data di nascita 2004-02-20"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 275000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "275 mila €",
-    "height_cm": 184,
-    "birth_date": "2004-02-20",
-    "tm_url": "https://www.transfermarkt.it/baldovino-cimino/profil/spieler/816006",
-    "current_club": "Cosenza Calcio",
-    "player_profile": {
-      "foot": "destro",
-      "market_value": 275000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "275 mila €",
-      "height_cm": 184,
-      "birth_date": "2004-02-20",
-      "tm_url": "https://www.transfermarkt.it/baldovino-cimino/profil/spieler/816006",
-      "current_club": "Cosenza Calcio"
-    },
-    "age": 22,
-    "role_name": "Terzino destro",
-    "role": "Terzino destro",
-    "tm_enriched": true
-  },
-  {
     "id": "5556ce8f340e57acb7a7ea9d999cf2cd",
     "player_name": "Filippo Valentini",
     "region": "ITALY",
@@ -37648,67 +37439,6 @@
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451684",
     "discovered_at": "2026-12-23T22:42:02.218903",
     "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "2a8669a6111784205a4ab049a1a27b28",
-    "player_name": "Armando Anastasio",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Scafatese punta su Armando Anastasio",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451662",
-    "discovered_at": "2026-12-23T22:42:02.219139",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "US Salernitana 1919",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:46:10.254226+00:00",
-            "url": "https://www.transfermarkt.com/armando-anastasio/profil/spieler/286275"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "225000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:46:10.254229+00:00",
-            "url": "https://www.transfermarkt.com/armando-anastasio/profil/spieler/286275"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "30",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:46:10.254231+00:00",
-            "url": "https://www.transfermarkt.com/armando-anastasio/profil/spieler/286275",
-            "nota": "da data di nascita 1996-07-24"
-          }
-        ]
-      }
-    },
-    "foot": "sinistro",
-    "market_value": 225000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "€225.0K",
-    "height_cm": 180,
-    "birth_date": "1996-07-24",
-    "tm_url": "https://www.transfermarkt.com/armando-anastasio/profil/spieler/286275",
-    "current_club": "US Salernitana 1919",
-    "player_profile": {
-      "foot": "sinistro",
-      "market_value": 225000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "€225.0K",
-      "height_cm": 180,
-      "birth_date": "1996-07-24",
-      "tm_url": "https://www.transfermarkt.com/armando-anastasio/profil/spieler/286275",
-      "current_club": "US Salernitana 1919"
-    },
-    "age": 30,
-    "tm_enriched": true
   },
   {
     "id": "5de1e030c702652e59f7f9172e92d23a",
@@ -38236,69 +37966,6 @@
     "tm_enriched": true
   },
   {
-    "id": "85819306125104baa4c5086d17567ab4",
-    "player_name": "Alessio Marcu",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Portiere italo-romeno classe 2007, al secondo anno col Grosseto",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451725",
-    "discovered_at": "2026-12-26T21:33:09.240119",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "US Grosseto 1912",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:38:43.546768+00:00",
-            "url": "https://www.transfermarkt.it/alessio-marcu/profil/spieler/1124103"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "150000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:38:43.546770+00:00",
-            "url": "https://www.transfermarkt.it/alessio-marcu/profil/spieler/1124103"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "19",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:38:43.546772+00:00",
-            "url": "https://www.transfermarkt.it/alessio-marcu/profil/spieler/1124103",
-            "nota": "da data di nascita 2007-07-27"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 150000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "150 mila €",
-    "height_cm": 189,
-    "birth_date": "2007-07-27",
-    "tm_url": "https://www.transfermarkt.it/alessio-marcu/profil/spieler/1124103",
-    "current_club": "US Grosseto 1912",
-    "player_profile": {
-      "foot": "destro",
-      "market_value": 150000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "150 mila €",
-      "height_cm": 189,
-      "birth_date": "2007-07-27",
-      "tm_url": "https://www.transfermarkt.it/alessio-marcu/profil/spieler/1124103",
-      "current_club": "US Grosseto 1912"
-    },
-    "age": 19,
-    "role_name": "Portiere",
-    "role": "Portiere",
-    "tm_enriched": true
-  },
-  {
     "id": "41b36d2c11de61520f63dabc3d46acf3",
     "player_name": "Nicola Bizzotto",
     "region": "ITALY",
@@ -38327,11 +37994,11 @@
     "player_name": "Luca Petrungaro",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Attaccante con 9 gol e 9 assist, leader del girone C",
+    "description": "Miglior attaccante del Girone C, 9 gol e 9 assist",
     "ob1_score": 60,
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451699",
-    "discovered_at": "2026-12-26T21:33:09.240769",
+    "discovered_at": "2026-12-27T04:58:38.979390",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -38339,11 +38006,11 @@
     "player_name": "Simone Rabbi",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Miglior attaccante del Girone B con 14 reti in 18 partite.",
+    "description": "Miglior attaccante del Girone B, 14 reti in 18 partite",
     "ob1_score": 60,
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451698",
-    "discovered_at": "2026-12-26T21:33:09.240887",
+    "discovered_at": "2026-12-27T04:58:38.979514",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -38351,23 +38018,11 @@
     "player_name": "Nicola Anelli",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Miglior attaccante del Girone A con 14 gol in 19 giornate.",
+    "description": "Miglior attaccante del Girone A, 14 gol in 19 giornate",
     "ob1_score": 60,
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451696",
-    "discovered_at": "2026-12-26T21:33:09.241000",
-    "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "76bb0424b1131f00575d103f98eb83c9",
-    "player_name": "Matteo Gorelli",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Difensore della Pianese, racconta la sua carriera in Serie C.",
-    "ob1_score": 62,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451651",
-    "discovered_at": "2026-12-26T21:33:09.241135",
+    "discovered_at": "2026-12-27T04:58:38.979644",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -38375,11 +38030,11 @@
     "player_name": "Samuel Pugliese",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Miglior centrocampista del Girone C, mediano del Picerno.",
+    "description": "Miglior centrocampista del Girone C, mediano del Picerno",
     "ob1_score": 60,
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451755",
-    "discovered_at": "2026-12-26T21:33:09.241242",
+    "discovered_at": "2026-12-27T04:58:38.979822",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -38387,11 +38042,35 @@
     "player_name": "Lapo Nava",
     "region": "ITALY",
     "opportunity_type": "prestito",
-    "description": "Possibile partenza in prestito verso Folgore Caratese",
+    "description": "Lapo Nava potrebbe partire in prestito verso Folgore Caratese",
     "ob1_score": 60,
     "source_name": "www.lacasadic.com",
     "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461539",
-    "discovered_at": "2026-12-26T21:33:09.241689",
+    "discovered_at": "2026-12-27T04:58:38.980273",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "267297906f86dfbbf1ba2c8926ef49c7",
+    "player_name": "Diego Maradona",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "citato come idolo da Antonio Buscè",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461532",
+    "discovered_at": "2026-12-27T04:58:38.980409",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "f015258a2484479fd1c8efd95678090b",
+    "player_name": "Gregorio Mauro",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "ex calciatore, ricordato al suo decesso",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461536",
+    "discovered_at": "2026-12-27T04:58:38.980523",
     "league_id": "italy_serie_c_d"
   }
 ]
