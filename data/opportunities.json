@@ -37730,69 +37730,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "62372747d2d6219256ef857bb046658c",
-    "player_name": "Andrea Rizzo Pinna",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Miglior centrocampista del Girone A",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451770",
-    "discovered_at": "2026-12-26T12:40:43.166535",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "Union Brescia",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:46:10.254205+00:00",
-            "url": "https://www.transfermarkt.it/andrea-rizzo-pinna/profil/spieler/411465"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "600000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:46:10.254207+00:00",
-            "url": "https://www.transfermarkt.it/andrea-rizzo-pinna/profil/spieler/411465"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "26",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:46:10.254210+00:00",
-            "url": "https://www.transfermarkt.it/andrea-rizzo-pinna/profil/spieler/411465",
-            "nota": "da data di nascita 2000-01-13"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 600000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "600 mila €",
-    "height_cm": 172,
-    "birth_date": "2000-01-13",
-    "tm_url": "https://www.transfermarkt.it/andrea-rizzo-pinna/profil/spieler/411465",
-    "current_club": "Union Brescia",
-    "player_profile": {
-      "foot": "destro",
-      "market_value": 600000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "600 mila €",
-      "height_cm": 172,
-      "birth_date": "2000-01-13",
-      "tm_url": "https://www.transfermarkt.it/andrea-rizzo-pinna/profil/spieler/411465",
-      "current_club": "Union Brescia"
-    },
-    "age": 26,
-    "role_name": "Trequartista",
-    "role": "Trequartista",
-    "tm_enriched": true
-  },
-  {
     "id": "8b0641f0d1089e8276781a088c15a89c",
     "player_name": "Michele Colabella",
     "region": "ITALY",
@@ -37827,69 +37764,6 @@
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451631",
     "discovered_at": "2026-12-26T12:40:43.167098",
     "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "8a82e85461b3530806d2211b6c86ddac",
-    "player_name": "Alessandro Zanellati",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Portiere, Cittadella al 2° posto con 40 punti, -2 dalla capolista",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451713",
-    "discovered_at": "2026-12-26T12:40:43.167423",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "AS Cittadella",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:38:43.546745+00:00",
-            "url": "https://www.transfermarkt.it/alessandro-zanellati/profil/spieler/386442"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "400000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:38:43.546747+00:00",
-            "url": "https://www.transfermarkt.it/alessandro-zanellati/profil/spieler/386442"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "27",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-26T21:38:43.546751+00:00",
-            "url": "https://www.transfermarkt.it/alessandro-zanellati/profil/spieler/386442",
-            "nota": "da data di nascita 1999-09-23"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 400000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "400 mila €",
-    "height_cm": 193,
-    "birth_date": "1999-09-23",
-    "tm_url": "https://www.transfermarkt.it/alessandro-zanellati/profil/spieler/386442",
-    "current_club": "AS Cittadella",
-    "player_profile": {
-      "foot": "destro",
-      "market_value": 400000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "400 mila €",
-      "height_cm": 193,
-      "birth_date": "1999-09-23",
-      "tm_url": "https://www.transfermarkt.it/alessandro-zanellati/profil/spieler/386442",
-      "current_club": "AS Cittadella"
-    },
-    "age": 27,
-    "role_name": "Portiere",
-    "role": "Portiere",
-    "tm_enriched": true
   },
   {
     "id": "2614aff69b34a1599d7d53209196034f",
@@ -38051,27 +37925,119 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "2529c613492f8de954b03c2f8696e09a",
-    "player_name": "Nicola Anelli",
+    "id": "1558eb34806d36a5718b298ba331f2cb",
+    "player_name": "Roberto Biancu",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Bari interessata all'attaccante del Renate",
+    "description": "Acquisito a titolo definitivo da Torres",
     "ob1_score": 60,
     "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451832",
-    "discovered_at": "2026-12-28T05:29:50.634655",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451862",
+    "discovered_at": "2026-12-28T15:56:06.887359",
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "03ab82975890ceb1ddfc5177aea93fc4",
-    "player_name": "Marco Moscati",
+    "id": "30ebd33904b87a71eb67f5c756bb3754",
+    "player_name": "Daniele Solcia",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Centrocampista classe '92, possibile passaggio al Piacenza",
+    "description": "Arriva a titolo definitivo da Sorrento",
     "ob1_score": 60,
     "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451822",
-    "discovered_at": "2026-12-28T05:29:50.634898",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451859",
+    "discovered_at": "2026-12-28T15:56:06.887885",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "48c6aae8ddb82b5415294b36c984e9e2",
+    "player_name": "Carmine Giorgione",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Possibile ritorno in Serie C",
+    "ob1_score": 62,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451857",
+    "discovered_at": "2026-12-28T15:56:06.888008",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "645ff73ee9528295c70f7e97b94c334d",
+    "player_name": "Nicola Fasan",
+    "region": "ITALY",
+    "opportunity_type": "svincolato",
+    "description": "Possibile uscita dal Lecco",
+    "ob1_score": 66,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451853",
+    "discovered_at": "2026-12-28T15:56:06.888121",
+    "league_id": "italy_serie_c_d",
+    "tm_url": "https://www.transfermarkt.it/nicola-fasan/profil/spieler/404972",
+    "tm_verified_at": "2026-12-28T16:06:59+00:00",
+    "birth_date": "05/06/1998",
+    "age": 28,
+    "current_club": "Calcio Lecco",
+    "role_name": "Seconda punta",
+    "foot": "destro",
+    "contract_expires": "30/06/2028"
+  },
+  {
+    "id": "844d7bc1972398fe3574cd446c358b92",
+    "player_name": "Yuri Rocchetti",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Arriva a titolo definitivo dal Cremonese fino al 30/06/2029",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451851",
+    "discovered_at": "2026-12-28T15:56:06.888234",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "09d5dddda5de9d372f600446760b5f3c",
+    "player_name": "Vincent De Maria",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Rinnovo contratto con Union Brescia fino al 2028",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451846",
+    "discovered_at": "2026-12-28T15:56:06.888349",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "cb3e16fcf6f6b99f0386b652e3e8deeb",
+    "player_name": "Michele Facciolo",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Scafatese interessata a Michele Facciolo per rinforzo difensivo.",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451840",
+    "discovered_at": "2026-12-28T15:56:06.888457",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "011c545dc597822b49b3bacf09c39409",
+    "player_name": "Angelo Talia",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Bari punta su Angelo Talia, centrocampista in scadenza di contratto.",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451841",
+    "discovered_at": "2026-12-28T15:56:06.888584",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "f5c57f96f185e7d5ed2c9612771c9faf",
+    "player_name": "Federico Coppitelli",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Cosenza valuta Coppitelli per possibili innesti",
+    "ob1_score": 58,
+    "source_name": "www.lacasadic.com",
+    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461575",
+    "discovered_at": "2026-12-28T15:56:06.888697",
     "league_id": "italy_serie_c_d"
   }
 ]
