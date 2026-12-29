@@ -5588,7 +5588,36 @@
     "source_name": "Gemini Search",
     "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh_F6YhfjvlB0UtJlLCRPT7ym1wSHcI_TpT8-bBP1khBT562i8_C7oFd2k584dYrR3yoGOXE8ia9QIPd8A9_hDfGt8txA1SuThIJxwEfYbCSeLEGHFrMApabifRG9p-TRQZxDZuyTXaSNfi-D4kfctaT5GzbyUuF9VxqUPNgSspQEb-3vE0NJcPDpw5prFlg==",
     "discovered_at": "2026-07-29T08:48:40.532815",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Fidelis Andria 2018",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854615+00:00"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "50000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854631+00:00"
+          }
+        ]
+      }
+    },
+    "market_value": 50000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "€50.0K",
+    "current_club": "Fidelis Andria 2018",
+    "player_profile": {
+      "market_value": 50000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "€50.0K",
+      "current_club": "Fidelis Andria 2018"
+    },
+    "tm_enriched": true
   },
   {
     "id": "364a684da45bf516ad080d17e570e2d7",
@@ -18941,7 +18970,58 @@
     "source_name": "www.tuttomercatoweb.com",
     "source_url": "https://www.tuttomercatoweb.com/redazione/daniele-najjar-1112",
     "discovered_at": "2026-09-01T04:22:01.370015",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Al-Nassr FC",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:27:50.054079+00:00",
+            "url": "https://www.transfermarkt.it/raghed-al-najjar/profil/spieler/447495"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "175000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:27:50.054089+00:00",
+            "url": "https://www.transfermarkt.it/raghed-al-najjar/profil/spieler/447495"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "30",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:27:50.054098+00:00",
+            "url": "https://www.transfermarkt.it/raghed-al-najjar/profil/spieler/447495",
+            "nota": "da data di nascita 1996-09-20"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 175000,
+    "enrichment_source": "Enrichment:regex",
+    "market_value_formatted": "175 mila €",
+    "height_cm": 189,
+    "birth_date": "1996-09-20",
+    "tm_url": "https://www.transfermarkt.it/raghed-al-najjar/profil/spieler/447495",
+    "current_club": "Al-Nassr FC",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 175000,
+      "enrichment_source": "Enrichment:regex",
+      "market_value_formatted": "175 mila €",
+      "height_cm": 189,
+      "birth_date": "1996-09-20",
+      "tm_url": "https://www.transfermarkt.it/raghed-al-najjar/profil/spieler/447495",
+      "current_club": "Al-Nassr FC"
+    },
+    "age": 30,
+    "role_name": "Portiere",
+    "role": "Portiere",
+    "tm_enriched": true
   },
   {
     "id": "ec280b415574963b9305784961cd700b",
@@ -19466,69 +19546,6 @@
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=445006",
     "discovered_at": "2026-09-05T20:07:29.669956",
     "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "5508a3d1ad254c17d888503627cdb033",
-    "player_name": "Daniele Celiento",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Scambio in valutazione tra Emmanuele Matino e Daniele Celiento",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=444589",
-    "discovered_at": "2026-09-01T11:22:51.425162",
-    "league_id": "italy_serie_c_d",
-    "enrichment_source": "Enrichment:sports-skills",
-    "tm_url": "https://www.transfermarkt.it/daniele-celiento/profil/spieler/200167",
-    "player_profile": {
-      "enrichment_source": "Enrichment:sports-skills",
-      "tm_url": "https://www.transfermarkt.it/daniele-celiento/profil/spieler/200167",
-      "foot": "destro",
-      "market_value": 225000,
-      "market_value_formatted": "225 mila €",
-      "height_cm": 181,
-      "birth_date": "1994-08-06",
-      "current_club": "US Salernitana"
-    },
-    "tm_enriched": true,
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "US Salernitana",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T15:09:28.662467+00:00",
-            "url": "https://www.transfermarkt.it/daniele-celiento/profil/spieler/200167"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "225000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T15:09:28.662481+00:00",
-            "url": "https://www.transfermarkt.it/daniele-celiento/profil/spieler/200167"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "32",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T15:09:28.662487+00:00",
-            "url": "https://www.transfermarkt.it/daniele-celiento/profil/spieler/200167",
-            "nota": "da data di nascita 1994-08-06"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 225000,
-    "market_value_formatted": "225 mila €",
-    "height_cm": 181,
-    "birth_date": "1994-08-06",
-    "current_club": "US Salernitana",
-    "age": 32,
-    "role_name": "Difensore centrale",
-    "role": "Difensore centrale"
   },
   {
     "id": "845bdba97c3c460cdb2a8e5ccc68cca4",
@@ -21277,7 +21294,40 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=448009",
     "discovered_at": "2026-10-26T12:32:33.166133",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Retired",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:35:19.165390+00:00",
+            "url": "https://www.transfermarkt.com/danilo-quaranta/profil/spieler/681533"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "100000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:35:19.165404+00:00",
+            "url": "https://www.transfermarkt.com/danilo-quaranta/profil/spieler/681533"
+          }
+        ]
+      }
+    },
+    "market_value": 100000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "€100.0K",
+    "tm_url": "https://www.transfermarkt.com/danilo-quaranta/profil/spieler/681533",
+    "current_club": "Retired",
+    "player_profile": {
+      "market_value": 100000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "€100.0K",
+      "tm_url": "https://www.transfermarkt.com/danilo-quaranta/profil/spieler/681533",
+      "current_club": "Retired"
+    },
+    "tm_enriched": true
   },
   {
     "id": "6339a6ee6bee346ac5c8bd95081c090e",
@@ -21289,7 +21339,58 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=444846",
     "discovered_at": "2026-09-03T16:06:38.119847",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Union Brescia",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854692+00:00",
+            "url": "https://www.transfermarkt.it/davide-di-molfetta/profil/spieler/238951"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "250000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854695+00:00",
+            "url": "https://www.transfermarkt.it/davide-di-molfetta/profil/spieler/238951"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "30",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854698+00:00",
+            "url": "https://www.transfermarkt.it/davide-di-molfetta/profil/spieler/238951",
+            "nota": "da data di nascita 1996-06-23"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 250000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "250 mila €",
+    "height_cm": 179,
+    "birth_date": "1996-06-23",
+    "tm_url": "https://www.transfermarkt.it/davide-di-molfetta/profil/spieler/238951",
+    "current_club": "Union Brescia",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 250000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "250 mila €",
+      "height_cm": 179,
+      "birth_date": "1996-06-23",
+      "tm_url": "https://www.transfermarkt.it/davide-di-molfetta/profil/spieler/238951",
+      "current_club": "Union Brescia"
+    },
+    "age": 30,
+    "role_name": "Seconda punta",
+    "role": "Seconda punta",
+    "tm_enriched": true
   },
   {
     "id": "48ac4b5bc9b22ae458f7c48254c474e6",
@@ -24362,7 +24463,58 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=445584",
     "discovered_at": "2026-09-14T21:39:51.243357",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Calcio Foggia 1920",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854716+00:00",
+            "url": "https://www.transfermarkt.it/davide-di-pasquale/profil/spieler/287498"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "125000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854718+00:00",
+            "url": "https://www.transfermarkt.it/davide-di-pasquale/profil/spieler/287498"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "30",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854721+00:00",
+            "url": "https://www.transfermarkt.it/davide-di-pasquale/profil/spieler/287498",
+            "nota": "da data di nascita 1996-01-27"
+          }
+        ]
+      }
+    },
+    "foot": "sinistro",
+    "market_value": 125000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "125 mila €",
+    "height_cm": 181,
+    "birth_date": "1996-01-27",
+    "tm_url": "https://www.transfermarkt.it/davide-di-pasquale/profil/spieler/287498",
+    "current_club": "Calcio Foggia 1920",
+    "player_profile": {
+      "foot": "sinistro",
+      "market_value": 125000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "125 mila €",
+      "height_cm": 181,
+      "birth_date": "1996-01-27",
+      "tm_url": "https://www.transfermarkt.it/davide-di-pasquale/profil/spieler/287498",
+      "current_club": "Calcio Foggia 1920"
+    },
+    "age": 30,
+    "role_name": "Difensore centrale",
+    "role": "Difensore centrale",
+    "tm_enriched": true
   },
   {
     "id": "47c2deda3eadd57074db1af658c4b1ce",
@@ -25215,7 +25367,58 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=445833",
     "discovered_at": "2026-09-18T20:41:16.841541",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Torres",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:27:50.054158+00:00",
+            "url": "https://www.transfermarkt.it/daniele-sorrentino/profil/spieler/700631"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "150000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:27:50.054160+00:00",
+            "url": "https://www.transfermarkt.it/daniele-sorrentino/profil/spieler/700631"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "29",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:27:50.054163+00:00",
+            "url": "https://www.transfermarkt.it/daniele-sorrentino/profil/spieler/700631",
+            "nota": "da data di nascita 1997-06-24"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 150000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "150 mila €",
+    "height_cm": 178,
+    "birth_date": "1997-06-24",
+    "tm_url": "https://www.transfermarkt.it/daniele-sorrentino/profil/spieler/700631",
+    "current_club": "Torres",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 150000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "150 mila €",
+      "height_cm": 178,
+      "birth_date": "1997-06-24",
+      "tm_url": "https://www.transfermarkt.it/daniele-sorrentino/profil/spieler/700631",
+      "current_club": "Torres"
+    },
+    "age": 29,
+    "role_name": "Punta centrale",
+    "role": "Punta centrale",
+    "tm_enriched": true
   },
   {
     "id": "19b1643b33fe801f87f83b4e5649e5f6",
@@ -26148,7 +26351,58 @@
     "source_name": "www.sportitalia.it",
     "source_url": "https://www.sportitalia.it/2026/09/23/frattesi-lancia-romano-mi-ricorda-matic-poi-svela-tutta-la-verita-sulladdio-allinter/",
     "discovered_at": "2026-09-24T04:01:47.453629",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "SS Lazio",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854735+00:00",
+            "url": "https://www.transfermarkt.it/davide-frattesi/profil/spieler/394300"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "30000000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854737+00:00",
+            "url": "https://www.transfermarkt.it/davide-frattesi/profil/spieler/394300"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "27",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854740+00:00",
+            "url": "https://www.transfermarkt.it/davide-frattesi/profil/spieler/394300",
+            "nota": "da data di nascita 1999-09-22"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 30000000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "30,00 mln €",
+    "height_cm": 178,
+    "birth_date": "1999-09-22",
+    "tm_url": "https://www.transfermarkt.it/davide-frattesi/profil/spieler/394300",
+    "current_club": "SS Lazio",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 30000000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "30,00 mln €",
+      "height_cm": 178,
+      "birth_date": "1999-09-22",
+      "tm_url": "https://www.transfermarkt.it/davide-frattesi/profil/spieler/394300",
+      "current_club": "SS Lazio"
+    },
+    "age": 27,
+    "role_name": "Centrocampista",
+    "role": "Centrocampista",
+    "tm_enriched": true
   },
   {
     "id": "da5be66a9f72862f19edcb83c13a3914",
@@ -29709,7 +29963,58 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=447277",
     "discovered_at": "2026-10-14T04:14:02.084841",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "AZ Picerno",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:35:19.165462+00:00",
+            "url": "https://www.transfermarkt.it/dario-del-fabro/profil/spieler/110475"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "200000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:35:19.165465+00:00",
+            "url": "https://www.transfermarkt.it/dario-del-fabro/profil/spieler/110475"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "31",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:35:19.165468+00:00",
+            "url": "https://www.transfermarkt.it/dario-del-fabro/profil/spieler/110475",
+            "nota": "da data di nascita 1995-03-24"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 200000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "200 mila €",
+    "height_cm": 190,
+    "birth_date": "1995-03-24",
+    "tm_url": "https://www.transfermarkt.it/dario-del-fabro/profil/spieler/110475",
+    "current_club": "AZ Picerno",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 200000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "200 mila €",
+      "height_cm": 190,
+      "birth_date": "1995-03-24",
+      "tm_url": "https://www.transfermarkt.it/dario-del-fabro/profil/spieler/110475",
+      "current_club": "AZ Picerno"
+    },
+    "age": 31,
+    "role_name": "Difensore centrale",
+    "role": "Difensore centrale",
+    "tm_enriched": true
   },
   {
     "id": "72f8f7dae798e8759e61391b01ebe71d",
@@ -30535,7 +30840,58 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=447426",
     "discovered_at": "2026-10-17T03:43:32.027264",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Dolomiti Bellunesi",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:23:19.174698+00:00",
+            "url": "https://www.transfermarkt.it/daniele-mignanelli/profil/spieler/167801"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "200000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:23:19.174702+00:00",
+            "url": "https://www.transfermarkt.it/daniele-mignanelli/profil/spieler/167801"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "33",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:23:19.174710+00:00",
+            "url": "https://www.transfermarkt.it/daniele-mignanelli/profil/spieler/167801",
+            "nota": "da data di nascita 1993-05-10"
+          }
+        ]
+      }
+    },
+    "foot": "sinistro",
+    "market_value": 200000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "200 mila €",
+    "height_cm": 185,
+    "birth_date": "1993-05-10",
+    "tm_url": "https://www.transfermarkt.it/daniele-mignanelli/profil/spieler/167801",
+    "current_club": "Dolomiti Bellunesi",
+    "player_profile": {
+      "foot": "sinistro",
+      "market_value": 200000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "200 mila €",
+      "height_cm": 185,
+      "birth_date": "1993-05-10",
+      "tm_url": "https://www.transfermarkt.it/daniele-mignanelli/profil/spieler/167801",
+      "current_club": "Dolomiti Bellunesi"
+    },
+    "age": 33,
+    "role_name": "Esterno di sinistra",
+    "role": "Esterno di sinistra",
+    "tm_enriched": true
   },
   {
     "id": "c547ebdb3b15c4a8321a744a3e872566",
@@ -31130,7 +31486,56 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=447691",
     "discovered_at": "2026-10-21T11:25:57.323298",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Union Brescia",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:35:19.165500+00:00",
+            "url": "https://www.transfermarkt.com/davide-balestrero/profil/spieler/392166"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "375000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:35:19.165502+00:00",
+            "url": "https://www.transfermarkt.com/davide-balestrero/profil/spieler/392166"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "31",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:35:19.165506+00:00",
+            "url": "https://www.transfermarkt.com/davide-balestrero/profil/spieler/392166",
+            "nota": "da data di nascita 1995-10-06"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 375000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "€375.0K",
+    "height_cm": 187,
+    "birth_date": "1995-10-06",
+    "tm_url": "https://www.transfermarkt.com/davide-balestrero/profil/spieler/392166",
+    "current_club": "Union Brescia",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 375000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "€375.0K",
+      "height_cm": 187,
+      "birth_date": "1995-10-06",
+      "tm_url": "https://www.transfermarkt.com/davide-balestrero/profil/spieler/392166",
+      "current_club": "Union Brescia"
+    },
+    "age": 31,
+    "tm_enriched": true
   },
   {
     "id": "416e6de1226df5156dc5790a493244b6",
@@ -31572,7 +31977,34 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=447837",
     "discovered_at": "2026-10-24T03:56:42.176006",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Ritiro",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:35:19.165485+00:00",
+            "url": "https://www.transfermarkt.it/davide-baiocco/profil/spieler/5761"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "enrichment_source": "Enrichment:sports-skills",
+    "height_cm": 172,
+    "tm_url": "https://www.transfermarkt.it/davide-baiocco/profil/spieler/5761",
+    "current_club": "Ritiro",
+    "player_profile": {
+      "foot": "destro",
+      "enrichment_source": "Enrichment:sports-skills",
+      "height_cm": 172,
+      "tm_url": "https://www.transfermarkt.it/davide-baiocco/profil/spieler/5761",
+      "current_club": "Ritiro"
+    },
+    "role_name": "Mediano",
+    "role": "Mediano",
+    "tm_enriched": true
   },
   {
     "id": "1ebb22dfd0a8e8c9cd47900022ec9b82",
@@ -36158,7 +36590,44 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=450775",
     "discovered_at": "2026-12-10T13:48:36.740413",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "market_value": [
+          {
+            "valore": "75000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:27:50.054177+00:00",
+            "url": "https://www.transfermarkt.it/antonio-pio-iervolino/profil/spieler/704347"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "23",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:27:50.054181+00:00",
+            "url": "https://www.transfermarkt.it/antonio-pio-iervolino/profil/spieler/704347",
+            "nota": "da data di nascita 2003-05-23"
+          }
+        ]
+      }
+    },
+    "market_value": 75000,
+    "enrichment_source": "Enrichment:unknown",
+    "market_value_formatted": "75 mila €",
+    "birth_date": "2003-05-23",
+    "tm_url": "https://www.transfermarkt.it/antonio-pio-iervolino/profil/spieler/704347",
+    "player_profile": {
+      "market_value": 75000,
+      "enrichment_source": "Enrichment:unknown",
+      "market_value_formatted": "75 mila €",
+      "birth_date": "2003-05-23",
+      "tm_url": "https://www.transfermarkt.it/antonio-pio-iervolino/profil/spieler/704347"
+    },
+    "age": 23,
+    "role_name": "Centrocampista",
+    "role": "Centrocampista",
+    "tm_enriched": true
   },
   {
     "id": "9797ffdc94c2510157ea37d5ddf80028",
@@ -36194,7 +36663,44 @@
     "source_name": "www.lacasadic.com",
     "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460992",
     "discovered_at": "2026-12-10T13:48:36.740891",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Ars et Labor Ferrara",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:35:19.165430+00:00",
+            "url": "https://www.transfermarkt.com/daouda-peeters/profil/spieler/365451"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "27",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:35:19.165437+00:00",
+            "url": "https://www.transfermarkt.com/daouda-peeters/profil/spieler/365451",
+            "nota": "da data di nascita 1999-01-26"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "enrichment_source": "Enrichment:sports-skills",
+    "height_cm": 185,
+    "birth_date": "1999-01-26",
+    "tm_url": "https://www.transfermarkt.com/daouda-peeters/profil/spieler/365451",
+    "current_club": "Ars et Labor Ferrara",
+    "player_profile": {
+      "foot": "destro",
+      "enrichment_source": "Enrichment:sports-skills",
+      "height_cm": 185,
+      "birth_date": "1999-01-26",
+      "tm_url": "https://www.transfermarkt.com/daouda-peeters/profil/spieler/365451",
+      "current_club": "Ars et Labor Ferrara"
+    },
+    "age": 27,
+    "tm_enriched": true
   },
   {
     "id": "c25b64b1dd39a04d141e71f25600c8a5",
@@ -37767,15 +38273,15 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "4326080858847cabacf0e47dbea12fad",
+    "id": "fa0fb3e9b2fca54463c80c79d90ca080",
     "player_name": "Mario Gargiulo",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Accordo chiuso, passa al Casarano",
-    "ob1_score": 58,
-    "source_name": "www.lacasadic.com",
-    "source_url": "https://www.lacasadic.com/?action=read&idnotizia=461514",
-    "discovered_at": "2026-12-23T22:42:02.219479",
+    "description": "Firma per il Casarano, proveniente dal Campobasso",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451914",
+    "discovered_at": "2026-12-29T14:45:27.656906",
     "league_id": "italy_serie_c_d"
   },
   {
@@ -38211,7 +38717,58 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451781",
     "discovered_at": "2026-12-27T12:52:56.461230",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "SSC Bari",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854658+00:00",
+            "url": "https://www.transfermarkt.it/vincenzo-colangiuli/profil/spieler/1186074"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "125000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854662+00:00",
+            "url": "https://www.transfermarkt.it/vincenzo-colangiuli/profil/spieler/1186074"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "21",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:43:24.854669+00:00",
+            "url": "https://www.transfermarkt.it/vincenzo-colangiuli/profil/spieler/1186074",
+            "nota": "da data di nascita 2005-06-01"
+          }
+        ]
+      }
+    },
+    "foot": "sinistro",
+    "market_value": 125000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "125 mila €",
+    "height_cm": 174,
+    "birth_date": "2005-06-01",
+    "tm_url": "https://www.transfermarkt.it/vincenzo-colangiuli/profil/spieler/1186074",
+    "current_club": "SSC Bari",
+    "player_profile": {
+      "foot": "sinistro",
+      "market_value": 125000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "125 mila €",
+      "height_cm": 174,
+      "birth_date": "2005-06-01",
+      "tm_url": "https://www.transfermarkt.it/vincenzo-colangiuli/profil/spieler/1186074",
+      "current_club": "SSC Bari"
+    },
+    "age": 21,
+    "role_name": "Centrocampista",
+    "role": "Centrocampista",
+    "tm_enriched": true
   },
   {
     "id": "9903789e513daf2027d55bed4bb6b5bb",
@@ -38271,7 +38828,58 @@
     "source_name": "www.tuttoc.com",
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451859",
     "discovered_at": "2026-12-28T15:56:06.887885",
-    "league_id": "italy_serie_c_d"
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "Barletta 1922",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:27:50.054133+00:00",
+            "url": "https://www.transfermarkt.it/daniele-solcia/profil/spieler/536814"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "150000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:27:50.054136+00:00",
+            "url": "https://www.transfermarkt.it/daniele-solcia/profil/spieler/536814"
+          }
+        ],
+        "eta": [
+          {
+            "valore": "25",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:27:50.054140+00:00",
+            "url": "https://www.transfermarkt.it/daniele-solcia/profil/spieler/536814",
+            "nota": "da data di nascita 2001-03-07"
+          }
+        ]
+      }
+    },
+    "foot": "destro",
+    "market_value": 150000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "150 mila €",
+    "height_cm": 186,
+    "birth_date": "2001-03-07",
+    "tm_url": "https://www.transfermarkt.it/daniele-solcia/profil/spieler/536814",
+    "current_club": "Barletta 1922",
+    "player_profile": {
+      "foot": "destro",
+      "market_value": 150000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "150 mila €",
+      "height_cm": 186,
+      "birth_date": "2001-03-07",
+      "tm_url": "https://www.transfermarkt.it/daniele-solcia/profil/spieler/536814",
+      "current_club": "Barletta 1922"
+    },
+    "age": 25,
+    "role_name": "Difensore centrale",
+    "role": "Difensore centrale",
+    "tm_enriched": true
   },
   {
     "id": "48c6aae8ddb82b5415294b36c984e9e2",
@@ -38933,18 +39541,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "208e2d8412b7a3f5dc2cdb3b68bd7191",
-    "player_name": "Rafael Juwer",
-    "region": "ITALY",
-    "opportunity_type": "prestito",
-    "description": "Rafael Juwer in prestito alla Lucchese",
-    "ob1_score": 62,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451921",
-    "discovered_at": "2026-12-29T14:45:27.656228",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "816ab3992b24bdaa836245159879152c",
     "player_name": "Davide Mancini",
     "region": "ITALY",
@@ -39044,27 +39640,64 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "6980aabef066d246fc01b7e9fb3adbd9",
-    "player_name": "Enrico Baldini",
+    "id": "135db3de82e7cb9b919531f7de4112b0",
+    "player_name": "Pro Vercelli",
     "region": "ITALY",
     "opportunity_type": "talento",
-    "description": "Possibile partenza dal Gubbio nella finestra di mercato",
-    "ob1_score": 60,
+    "description": "La Lega Pro ha un salvadanaio riservato a chi fa giocare gli Under 23: in campo sei under 23, cinque dei quali di proprietà.",
+    "ob1_score": 62,
     "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451894",
-    "discovered_at": "2026-12-29T14:45:27.656800",
+    "source_url": "https://www.tuttoc.com/girone-a/minutaggio-u23-giovani-proprieta-pro-vercelli-speciale-classifica-450726",
+    "discovered_at": "2026-12-29T23:18:48.162972",
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "fa0fb3e9b2fca54463c80c79d90ca080",
-    "player_name": "Mario Gargiulo",
+    "id": "81a2aefe4b6c6150798c3c55557f83f4",
+    "player_name": "Andrea Cagnano",
     "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Firma per il Casarano, proveniente dal Campobasso",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451914",
-    "discovered_at": "2026-12-29T14:45:27.656906",
-    "league_id": "italy_serie_c_d"
+    "opportunity_type": "prestito",
+    "description": "# AndreaCagnano\nItalia\n\nPescara\n\n32\n\nDifensore\n\nSinistro\n\nIl difensore del Pescara Andrea Cagnano ha giocato 19 partite in Serie B in questa stagione, con 11 di queste che sono state per la sua attuale squadra. Ha giocato anche per Avellino durante la stagione 2025/2026.\n\nLa sua ultima apparizione in campionato è stata il 25 aprile, gara in cui ha giocato 90 minuti con la maglia del Pescara contro Juve Stabia, nel pareggio per 1-1. In totale il difensore ha realizzato 1 rete in questa stagione; ha inoltre registrato 1 assist. Ha ricevuto 4 cartellini gialli, oltre a essere stato espulso 1 volta.\n\nIl suo primo gol nel campionato è arrivato in una vittoria 3-0 contro la Virtus Entella il 18 marzo.\n\nLa trasferta contro Padova, l'1 maggio, sarà la prossima sfida di Serie B per il Pescara. [...] Cagnano ha giocato 17 partite di Serie C e Serie B nell'ultima stagione con Avellino (14) e Südtirol (3), realizzando 1 gol.\n\nIl difensore è passato a giocare in prestito con il Pescara nel febbraio 2026. In precedenza giocava per Avellino, per cui ha collezionato 22 presenze in campionato, con 1 gol, mentre prima giocava per Südtirol.\n\nLuogo e Data di nascita\n:   Cantù, 17/06/1998 (27 anni)\n\nAltezza\n:   182 cm\n\nPeso\n:   79 kg",
+    "ob1_score": 69,
+    "source_name": "www.tuttosport.com",
+    "source_url": "https://www.tuttosport.com/giocatore/calcio/andrea-cagnano/487923",
+    "discovered_at": "2026-12-29T23:18:48.163374",
+    "league_id": "italy_serie_c_d",
+    "grafo_fonti": {
+      "p": {
+        "club": [
+          {
+            "valore": "SS Arezzo",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:23:19.174636+00:00"
+          }
+        ],
+        "market_value": [
+          {
+            "valore": "350000",
+            "fonte": "transfermarkt",
+            "osservato_il": "2026-12-29T23:23:19.174652+00:00"
+          }
+        ]
+      }
+    },
+    "market_value": 350000,
+    "enrichment_source": "Enrichment:sports-skills",
+    "market_value_formatted": "€350.0K",
+    "current_club": "SS Arezzo",
+    "player_profile": {
+      "market_value": 350000,
+      "enrichment_source": "Enrichment:sports-skills",
+      "market_value_formatted": "€350.0K",
+      "current_club": "SS Arezzo"
+    },
+    "tm_enriched": true,
+    "tm_url": "https://www.transfermarkt.it/andrea-cagnano/profil/spieler/418884",
+    "tm_verified_at": "2026-12-29T23:43:39+00:00",
+    "birth_date": "17/06/1998",
+    "age": 28,
+    "role_name": "Terzino sinistro",
+    "foot": "sinistro",
+    "contract_expires": "30/06/2028",
+    "agent": "GB1"
   }
 ]
