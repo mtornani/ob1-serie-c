@@ -21330,69 +21330,6 @@
     "tm_enriched": true
   },
   {
-    "id": "6339a6ee6bee346ac5c8bd95081c090e",
-    "player_name": "Davide Di Molfetta",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Centrocampista dell'Union Brescia, esprime felicità per il gol",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=444846",
-    "discovered_at": "2026-09-03T16:06:38.119847",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "Union Brescia",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T23:43:24.854692+00:00",
-            "url": "https://www.transfermarkt.it/davide-di-molfetta/profil/spieler/238951"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "250000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T23:43:24.854695+00:00",
-            "url": "https://www.transfermarkt.it/davide-di-molfetta/profil/spieler/238951"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "30",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T23:43:24.854698+00:00",
-            "url": "https://www.transfermarkt.it/davide-di-molfetta/profil/spieler/238951",
-            "nota": "da data di nascita 1996-06-23"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 250000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "250 mila €",
-    "height_cm": 179,
-    "birth_date": "1996-06-23",
-    "tm_url": "https://www.transfermarkt.it/davide-di-molfetta/profil/spieler/238951",
-    "current_club": "Union Brescia",
-    "player_profile": {
-      "foot": "destro",
-      "market_value": 250000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "250 mila €",
-      "height_cm": 179,
-      "birth_date": "1996-06-23",
-      "tm_url": "https://www.transfermarkt.it/davide-di-molfetta/profil/spieler/238951",
-      "current_club": "Union Brescia"
-    },
-    "age": 30,
-    "role_name": "Seconda punta",
-    "role": "Seconda punta",
-    "tm_enriched": true
-  },
-  {
     "id": "48ac4b5bc9b22ae458f7c48254c474e6",
     "player_name": "Marco Baldan",
     "region": "ITALY",
@@ -26340,69 +26277,6 @@
     "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460293",
     "discovered_at": "2026-11-20T15:05:52.470052",
     "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "f40de4f5fa5f69390629ec21e0a1c310",
-    "player_name": "Davide Frattesi",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Frattesi paragona l'addio all'Inter a Matic",
-    "ob1_score": 58,
-    "source_name": "www.sportitalia.it",
-    "source_url": "https://www.sportitalia.it/2026/09/23/frattesi-lancia-romano-mi-ricorda-matic-poi-svela-tutta-la-verita-sulladdio-allinter/",
-    "discovered_at": "2026-09-24T04:01:47.453629",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "SS Lazio",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T23:43:24.854735+00:00",
-            "url": "https://www.transfermarkt.it/davide-frattesi/profil/spieler/394300"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "30000000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T23:43:24.854737+00:00",
-            "url": "https://www.transfermarkt.it/davide-frattesi/profil/spieler/394300"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "27",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T23:43:24.854740+00:00",
-            "url": "https://www.transfermarkt.it/davide-frattesi/profil/spieler/394300",
-            "nota": "da data di nascita 1999-09-22"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 30000000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "30,00 mln €",
-    "height_cm": 178,
-    "birth_date": "1999-09-22",
-    "tm_url": "https://www.transfermarkt.it/davide-frattesi/profil/spieler/394300",
-    "current_club": "SS Lazio",
-    "player_profile": {
-      "foot": "destro",
-      "market_value": 30000000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "30,00 mln €",
-      "height_cm": 178,
-      "birth_date": "1999-09-22",
-      "tm_url": "https://www.transfermarkt.it/davide-frattesi/profil/spieler/394300",
-      "current_club": "SS Lazio"
-    },
-    "age": 27,
-    "role_name": "Centrocampista",
-    "role": "Centrocampista",
-    "tm_enriched": true
   },
   {
     "id": "da5be66a9f72862f19edcb83c13a3914",
@@ -31475,67 +31349,6 @@
     "source_url": "https://www.tuttoc.com/?action=read&idnotizia=447695",
     "discovered_at": "2026-10-21T11:25:57.322875",
     "league_id": "italy_serie_c_d"
-  },
-  {
-    "id": "1df5f40799c6f587f944fcf2cedb0fa0",
-    "player_name": "Davide Balestrero",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Citato nella conferenza post-partita dell'Union Brescia",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=447691",
-    "discovered_at": "2026-10-21T11:25:57.323298",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "Union Brescia",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T23:35:19.165500+00:00",
-            "url": "https://www.transfermarkt.com/davide-balestrero/profil/spieler/392166"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "375000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T23:35:19.165502+00:00",
-            "url": "https://www.transfermarkt.com/davide-balestrero/profil/spieler/392166"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "31",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T23:35:19.165506+00:00",
-            "url": "https://www.transfermarkt.com/davide-balestrero/profil/spieler/392166",
-            "nota": "da data di nascita 1995-10-06"
-          }
-        ]
-      }
-    },
-    "foot": "destro",
-    "market_value": 375000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "€375.0K",
-    "height_cm": 187,
-    "birth_date": "1995-10-06",
-    "tm_url": "https://www.transfermarkt.com/davide-balestrero/profil/spieler/392166",
-    "current_club": "Union Brescia",
-    "player_profile": {
-      "foot": "destro",
-      "market_value": 375000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "€375.0K",
-      "height_cm": 187,
-      "birth_date": "1995-10-06",
-      "tm_url": "https://www.transfermarkt.com/davide-balestrero/profil/spieler/392166",
-      "current_club": "Union Brescia"
-    },
-    "age": 31,
-    "tm_enriched": true
   },
   {
     "id": "416e6de1226df5156dc5790a493244b6",
@@ -38708,69 +38521,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "d4f410e5f1161be22673e9b2812e2d02",
-    "player_name": "Davide Colangiuli",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "Possibile cessione di Davide Colangiuli nella sessione invernale",
-    "ob1_score": 60,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451781",
-    "discovered_at": "2026-12-27T12:52:56.461230",
-    "league_id": "italy_serie_c_d",
-    "grafo_fonti": {
-      "p": {
-        "club": [
-          {
-            "valore": "SSC Bari",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T23:43:24.854658+00:00",
-            "url": "https://www.transfermarkt.it/vincenzo-colangiuli/profil/spieler/1186074"
-          }
-        ],
-        "market_value": [
-          {
-            "valore": "125000",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T23:43:24.854662+00:00",
-            "url": "https://www.transfermarkt.it/vincenzo-colangiuli/profil/spieler/1186074"
-          }
-        ],
-        "eta": [
-          {
-            "valore": "21",
-            "fonte": "transfermarkt",
-            "osservato_il": "2026-12-29T23:43:24.854669+00:00",
-            "url": "https://www.transfermarkt.it/vincenzo-colangiuli/profil/spieler/1186074",
-            "nota": "da data di nascita 2005-06-01"
-          }
-        ]
-      }
-    },
-    "foot": "sinistro",
-    "market_value": 125000,
-    "enrichment_source": "Enrichment:sports-skills",
-    "market_value_formatted": "125 mila €",
-    "height_cm": 174,
-    "birth_date": "2005-06-01",
-    "tm_url": "https://www.transfermarkt.it/vincenzo-colangiuli/profil/spieler/1186074",
-    "current_club": "SSC Bari",
-    "player_profile": {
-      "foot": "sinistro",
-      "market_value": 125000,
-      "enrichment_source": "Enrichment:sports-skills",
-      "market_value_formatted": "125 mila €",
-      "height_cm": 174,
-      "birth_date": "2005-06-01",
-      "tm_url": "https://www.transfermarkt.it/vincenzo-colangiuli/profil/spieler/1186074",
-      "current_club": "SSC Bari"
-    },
-    "age": 21,
-    "role_name": "Centrocampista",
-    "role": "Centrocampista",
-    "tm_enriched": true
-  },
-  {
     "id": "9903789e513daf2027d55bed4bb6b5bb",
     "player_name": "Gennaro Sportiello",
     "region": "ITALY",
@@ -39640,18 +39390,6 @@
     "league_id": "italy_serie_c_d"
   },
   {
-    "id": "135db3de82e7cb9b919531f7de4112b0",
-    "player_name": "Pro Vercelli",
-    "region": "ITALY",
-    "opportunity_type": "talento",
-    "description": "La Lega Pro ha un salvadanaio riservato a chi fa giocare gli Under 23: in campo sei under 23, cinque dei quali di proprietà.",
-    "ob1_score": 62,
-    "source_name": "www.tuttoc.com",
-    "source_url": "https://www.tuttoc.com/girone-a/minutaggio-u23-giovani-proprieta-pro-vercelli-speciale-classifica-450726",
-    "discovered_at": "2026-12-29T23:18:48.162972",
-    "league_id": "italy_serie_c_d"
-  },
-  {
     "id": "81a2aefe4b6c6150798c3c55557f83f4",
     "player_name": "Andrea Cagnano",
     "region": "ITALY",
@@ -39699,5 +39437,77 @@
     "foot": "sinistro",
     "contract_expires": "30/06/2028",
     "agent": "GB1"
+  },
+  {
+    "id": "8377e0ff4f3f788e147e7ccdea30a035",
+    "player_name": "Emmanuel Gyasi",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Cerca nuova squadra in mercato invernale",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451934",
+    "discovered_at": "2026-12-30T05:38:22.672985",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "4bb90cac40a7a14373cccc74bd419f57",
+    "player_name": "Antonello Vona",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Rinnovo contratto con Barletta fino al 2029",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451959",
+    "discovered_at": "2026-12-30T05:38:22.673339",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "10a9660679f2dcd6ab4f3037c3a7d416",
+    "player_name": "Mateus Da Silva",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Futuro incerto, possibile trasferimento",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451958",
+    "discovered_at": "2026-12-30T05:38:22.673552",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "dc3caf29a3e5ef4e559678fe328974bc",
+    "player_name": "Federico Bergonzi",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Lascia il club bergamasco per Cittadella con opzione biennale",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451956",
+    "discovered_at": "2026-12-30T05:38:22.673763",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "e79deb41e745b8c6803e69ceb5e3e876",
+    "player_name": "Salvatore Molinaro",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "In procinto di lasciare Scafatese per andare in Serie D al Brindisi",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451952",
+    "discovered_at": "2026-12-30T05:38:22.673915",
+    "league_id": "italy_serie_c_d"
+  },
+  {
+    "id": "9b4c44743e8ba33a2adc2e3058ba716c",
+    "player_name": "Simone Colombi",
+    "region": "ITALY",
+    "opportunity_type": "talento",
+    "description": "Firma contratto con Foggia fino al 2028",
+    "ob1_score": 60,
+    "source_name": "www.tuttoc.com",
+    "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451936",
+    "discovered_at": "2026-12-30T05:38:22.674057",
+    "league_id": "italy_serie_c_d"
   }
 ]

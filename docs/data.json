@@ -30,10 +30,10 @@
       "tm_verified_at": "2026-12-29T23:43:39+00:00",
       "data_verified": true,
       "discovered_at": "2026-12-29T23:18:48.163374",
-      "ob1_score": 77,
+      "ob1_score": 76,
       "classification": "hot",
       "score_breakdown": {
-        "freshness": 100,
+        "freshness": 95,
         "opportunity_type": 70,
         "experience": 50,
         "age": 75,
@@ -76,7 +76,7 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 0,
+      "signal_age_days": 1,
       "assessment": {
         "yes": [
           "Disponibile in prestito — investimento contenuto",
@@ -165,9 +165,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2004 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 161,
+      "days_without_contract": 162,
       "stale_free_agent": false,
-      "signal_age_days": 161,
+      "signal_age_days": 162,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -176,12 +176,12 @@
           "Profilo in fascia Lega Pro"
         ],
         "no": [
-          "Segnalazione vecchia di 161 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 162 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "161 giorni senza club — perché non è stato preso?",
+          "162 giorni senza club — perché non è stato preso?",
           "Fonte debole o generica"
         ],
-        "action": "Da riverificare — segnalazione di 161 giorni fa"
+        "action": "Da riverificare — segnalazione di 162 giorni fa"
       }
     },
     {
@@ -269,7 +269,7 @@
       "contract_expires": "30/06/2030",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 303,
+      "signal_age_days": 304,
       "assessment": {
         "yes": [
           "Giovane (20 anni) — non occupa posto Over in lista",
@@ -278,11 +278,11 @@
           "Profilo in fascia Lega Pro"
         ],
         "no": [
-          "Segnalazione vecchia di 303 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 304 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 303 giorni fa"
+        "action": "Da riverificare — segnalazione di 304 giorni fa"
       }
     },
     {
@@ -359,9 +359,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2005 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 119,
+      "days_without_contract": 120,
       "stale_free_agent": false,
-      "signal_age_days": 119,
+      "signal_age_days": 120,
       "assessment": {
         "yes": [
           "Ha rescisso — in uscita, trattativa possibile",
@@ -370,11 +370,11 @@
           "Fonte specializzata"
         ],
         "no": [
-          "Segnalazione vecchia di 119 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 120 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "119 giorni senza club — perché non è stato preso?"
+          "120 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 119 giorni fa"
+        "action": "Da riverificare — segnalazione di 120 giorni fa"
       }
     },
     {
@@ -451,9 +451,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2006 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 119,
+      "days_without_contract": 120,
       "stale_free_agent": false,
-      "signal_age_days": 119,
+      "signal_age_days": 120,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -462,11 +462,11 @@
           "Fonte specializzata"
         ],
         "no": [
-          "Segnalazione vecchia di 119 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 120 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "119 giorni senza club — perché non è stato preso?"
+          "120 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 119 giorni fa"
+        "action": "Da riverificare — segnalazione di 120 giorni fa"
       }
     },
     {
@@ -543,9 +543,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2005 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 67,
+      "days_without_contract": 68,
       "stale_free_agent": false,
-      "signal_age_days": 67,
+      "signal_age_days": 68,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -554,9 +554,9 @@
           "Fonte specializzata"
         ],
         "no": [
-          "Segnalazione di 67 giorni fa: situazione probabilmente cambiata",
+          "Segnalazione di 68 giorni fa: situazione probabilmente cambiata",
           "Presenze non verificate — controllare Transfermarkt",
-          "67 giorni senza club — perché non è stato preso?"
+          "68 giorni senza club — perché non è stato preso?"
         ],
         "action": "Da tenere d'occhio — conferma che sia ancora disponibile"
       }
@@ -635,9 +635,9 @@
         "lista_dettaglio": "Over classe 2001 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 103,
+      "days_without_contract": 104,
       "stale_free_agent": false,
-      "signal_age_days": 103,
+      "signal_age_days": 104,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -646,11 +646,11 @@
           "Fonte specializzata"
         ],
         "no": [
-          "Segnalazione vecchia di 103 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 104 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "103 giorni senza club — perché non è stato preso?"
+          "104 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 103 giorni fa"
+        "action": "Da riverificare — segnalazione di 104 giorni fa"
       }
     },
     {
@@ -727,9 +727,9 @@
         "lista_dettaglio": "Over classe 2000 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 118,
+      "days_without_contract": 119,
       "stale_free_agent": false,
-      "signal_age_days": 118,
+      "signal_age_days": 119,
       "assessment": {
         "yes": [
           "Ha rescisso — in uscita, trattativa possibile",
@@ -738,11 +738,11 @@
           "Fonte specializzata"
         ],
         "no": [
-          "Segnalazione vecchia di 118 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 119 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "118 giorni senza club — perché non è stato preso?"
+          "119 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 118 giorni fa"
+        "action": "Da riverificare — segnalazione di 119 giorni fa"
       }
     },
     {
@@ -819,9 +819,9 @@
         "lista_dettaglio": "Over classe 2000 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 117,
+      "days_without_contract": 118,
       "stale_free_agent": false,
-      "signal_age_days": 117,
+      "signal_age_days": 118,
       "assessment": {
         "yes": [
           "Ha rescisso — in uscita, trattativa possibile",
@@ -830,11 +830,11 @@
           "Fonte specializzata"
         ],
         "no": [
-          "Segnalazione vecchia di 117 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 118 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "117 giorni senza club — perché non è stato preso?"
+          "118 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 117 giorni fa"
+        "action": "Da riverificare — segnalazione di 118 giorni fa"
       }
     },
     {
@@ -911,9 +911,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2003 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 106,
+      "days_without_contract": 107,
       "stale_free_agent": false,
-      "signal_age_days": 106,
+      "signal_age_days": 107,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -922,11 +922,11 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 106 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 107 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "106 giorni senza club — perché non è stato preso?"
+          "107 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 106 giorni fa"
+        "action": "Da riverificare — segnalazione di 107 giorni fa"
       }
     },
     {
@@ -1003,7 +1003,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 302,
+      "signal_age_days": 303,
       "assessment": {
         "yes": [
           "Disponibile in prestito — investimento contenuto",
@@ -1012,10 +1012,10 @@
           "Valore di mercato interessante (150 mila €)"
         ],
         "no": [
-          "Segnalazione vecchia di 302 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 303 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 302 giorni fa"
+        "action": "Da riverificare — segnalazione di 303 giorni fa"
       }
     },
     {
@@ -1092,9 +1092,9 @@
         "lista_dettaglio": "Over classe 1999 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 116,
+      "days_without_contract": 117,
       "stale_free_agent": false,
-      "signal_age_days": 116,
+      "signal_age_days": 117,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -1103,11 +1103,11 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 116 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 117 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "116 giorni senza club — perché non è stato preso?"
+          "117 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 116 giorni fa"
+        "action": "Da riverificare — segnalazione di 117 giorni fa"
       }
     },
     {
@@ -1193,7 +1193,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 301,
+      "signal_age_days": 302,
       "assessment": {
         "yes": [
           "Giovane (18 anni) — non occupa posto Over in lista",
@@ -1202,11 +1202,11 @@
           "Fonte specializzata"
         ],
         "no": [
-          "Segnalazione vecchia di 301 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 302 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 301 giorni fa"
+        "action": "Da riverificare — segnalazione di 302 giorni fa"
       }
     },
     {
@@ -1286,7 +1286,7 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 200,
+      "signal_age_days": 201,
       "assessment": {
         "yes": [
           "25 anni — nel pieno della carriera",
@@ -1295,12 +1295,12 @@
           "Profilo in fascia Lega Pro"
         ],
         "no": [
-          "Segnalazione vecchia di 200 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 201 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare",
           "Fonte debole o generica"
         ],
-        "action": "Da riverificare — segnalazione di 200 giorni fa"
+        "action": "Da riverificare — segnalazione di 201 giorni fa"
       }
     },
     {
@@ -1378,9 +1378,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2007 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 13,
+      "days_without_contract": 14,
       "stale_free_agent": false,
-      "signal_age_days": 13,
+      "signal_age_days": 14,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -1470,9 +1470,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2007 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 210,
+      "days_without_contract": 211,
       "stale_free_agent": false,
-      "signal_age_days": 210,
+      "signal_age_days": 211,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -1480,12 +1480,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 210 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 211 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "210 giorni senza club — perché non è stato preso?",
+          "211 giorni senza club — perché non è stato preso?",
           "Fonte debole o generica"
         ],
-        "action": "Da riverificare — segnalazione di 210 giorni fa"
+        "action": "Da riverificare — segnalazione di 211 giorni fa"
       }
     },
     {
@@ -1563,9 +1563,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2007 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 151,
+      "days_without_contract": 152,
       "stale_free_agent": false,
-      "signal_age_days": 151,
+      "signal_age_days": 152,
       "assessment": {
         "yes": [
           "Ha rescisso — in uscita, trattativa possibile",
@@ -1573,106 +1573,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 151 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 152 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "151 giorni senza club — perché non è stato preso?",
+          "152 giorni senza club — perché non è stato preso?",
           "Fonte debole o generica"
         ],
-        "action": "Da riverificare — segnalazione di 151 giorni fa"
-      }
-    },
-    {
-      "id": "645ff73ee9528295c70f7e97b94c334d",
-      "player_name": "Nicola Fasan",
-      "age": 28,
-      "role": "",
-      "role_name": "Seconda punta",
-      "opportunity_type": "mercato",
-      "type_reconciled_from": "svincolato",
-      "reported_date": "2026-12-28",
-      "source_name": "www.tuttoc.com",
-      "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451853",
-      "previous_clubs": [],
-      "current_club": "Calcio Lecco",
-      "appearances": null,
-      "goals": null,
-      "assists": null,
-      "minutes_played": null,
-      "summary": "",
-      "nationality": null,
-      "second_nationality": null,
-      "foot": "destro",
-      "market_value": null,
-      "market_value_formatted": null,
-      "player_image_url": null,
-      "agent": null,
-      "tm_url": "https://www.transfermarkt.it/nicola-fasan/profil/spieler/404972",
-      "tm_link_ok": true,
-      "tm_verified_at": "2026-12-28T16:06:59+00:00",
-      "data_verified": true,
-      "discovered_at": "2026-12-28T15:56:06.888121",
-      "ob1_score": 66,
-      "classification": "warm",
-      "score_breakdown": {
-        "freshness": 95,
-        "opportunity_type": 50,
-        "experience": 50,
-        "age": 75,
-        "market_value": 40,
-        "league_fit": 80,
-        "source": 95
-      },
-      "score_senza_dato": [
-        "opportunity_type",
-        "experience",
-        "market_value"
-      ],
-      "peso_misurato": 0.53,
-      "identity_complete": true,
-      "corroborated": true,
-      "publishable": true,
-      "review_flags": "",
-      "n_sources": 2,
-      "out_of_scope": false,
-      "out_of_scope_reason": "",
-      "market_identity_complete": true,
-      "market_corroborated": true,
-      "market_publishable": true,
-      "market_n_sources": 2,
-      "recommendation": "Piena maturità (28 anni), pronto per impatto immediato.",
-      "intel": {
-        "roi_class": "none",
-        "roi_label": "NO CONTRIB.",
-        "roi_color": "gray",
-        "coefficiente_eta": 0,
-        "moltiplicatore": 0,
-        "proiezione_stagionale": 0,
-        "traffic_light": "green",
-        "traffic_label": "OK",
-        "traffic_icon": "🟢",
-        "is_over": true,
-        "signals": [],
-        "birth_year": 1998,
-        "roi_dettaglio": "Classe 1998 — non contribuisce al minutaggio giovani",
-        "lista_dettaglio": "Over classe 1998 — 23 slot disponibili (0/23)"
-      },
-      "contract_expires": "30/06/2028",
-      "days_without_contract": 0,
-      "stale_free_agent": false,
-      "signal_age_days": 1,
-      "assessment": {
-        "yes": [
-          "Profilo in fascia Lega Pro",
-          "Segnalazione fresca",
-          "Fonte specializzata",
-          "Confermato da più fonti / profilo TM"
-        ],
-        "no": [
-          "Presenze non verificate — controllare Transfermarkt",
-          "Solo voce di mercato — non è libero",
-          "Valore di mercato assente o molto basso"
-        ],
-        "action": "Da tenere d'occhio"
+        "action": "Da riverificare — segnalazione di 152 giorni fa"
       }
     },
     {
@@ -1749,9 +1655,9 @@
         "lista_dettaglio": "Over classe 1999 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 118,
+      "days_without_contract": 119,
       "stale_free_agent": false,
-      "signal_age_days": 118,
+      "signal_age_days": 119,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -1759,11 +1665,11 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 118 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 119 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "118 giorni senza club — perché non è stato preso?"
+          "119 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 118 giorni fa"
+        "action": "Da riverificare — segnalazione di 119 giorni fa"
       }
     },
     {
@@ -1843,7 +1749,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 111,
+      "signal_age_days": 112,
       "assessment": {
         "yes": [
           "25 anni — nel pieno della carriera",
@@ -1852,12 +1758,12 @@
           "Fonte specializzata"
         ],
         "no": [
-          "Segnalazione vecchia di 111 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 112 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 111 giorni fa"
+        "action": "Da riverificare — segnalazione di 112 giorni fa"
       }
     },
     {
@@ -1935,9 +1841,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2006 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 109,
+      "days_without_contract": 110,
       "stale_free_agent": false,
-      "signal_age_days": 109,
+      "signal_age_days": 110,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -1946,12 +1852,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 109 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 110 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "109 giorni senza club — perché non è stato preso?",
+          "110 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 109 giorni fa"
+        "action": "Da riverificare — segnalazione di 110 giorni fa"
       }
     },
     {
@@ -2029,9 +1935,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2003 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 194,
+      "days_without_contract": 195,
       "stale_free_agent": false,
-      "signal_age_days": 194,
+      "signal_age_days": 195,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -2039,12 +1945,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 194 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 195 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "194 giorni senza club — perché non è stato preso?",
+          "195 giorni senza club — perché non è stato preso?",
           "Fonte debole o generica"
         ],
-        "action": "Da riverificare — segnalazione di 194 giorni fa"
+        "action": "Da riverificare — segnalazione di 195 giorni fa"
       }
     },
     {
@@ -2123,7 +2029,7 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 301,
+      "signal_age_days": 302,
       "assessment": {
         "yes": [
           "Giovane (22 anni) — non occupa posto Over in lista",
@@ -2132,11 +2038,11 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 301 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 302 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 301 giorni fa"
+        "action": "Da riverificare — segnalazione di 302 giorni fa"
       }
     },
     {
@@ -2215,7 +2121,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 303,
+      "signal_age_days": 304,
       "assessment": {
         "yes": [
           "Giovane (19 anni) — non occupa posto Over in lista",
@@ -2224,12 +2130,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 303 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 304 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 303 giorni fa"
+        "action": "Da riverificare — segnalazione di 304 giorni fa"
       }
     },
     {
@@ -2307,9 +2213,9 @@
         "lista_dettaglio": "Over classe 1995 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 150,
+      "days_without_contract": 151,
       "stale_free_agent": false,
-      "signal_age_days": 150,
+      "signal_age_days": 151,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -2318,12 +2224,106 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 150 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 151 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "31 anni — poco margine, nessun bonus lista giovani",
-          "150 giorni senza club — perché non è stato preso?"
+          "151 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 150 giorni fa"
+        "action": "Da riverificare — segnalazione di 151 giorni fa"
+      }
+    },
+    {
+      "id": "645ff73ee9528295c70f7e97b94c334d",
+      "player_name": "Nicola Fasan",
+      "age": 28,
+      "role": "",
+      "role_name": "Seconda punta",
+      "opportunity_type": "mercato",
+      "type_reconciled_from": "svincolato",
+      "reported_date": "2026-12-28",
+      "source_name": "www.tuttoc.com",
+      "source_url": "https://www.tuttoc.com/?action=read&idnotizia=451853",
+      "previous_clubs": [],
+      "current_club": "Calcio Lecco",
+      "appearances": null,
+      "goals": null,
+      "assists": null,
+      "minutes_played": null,
+      "summary": "",
+      "nationality": null,
+      "second_nationality": null,
+      "foot": "destro",
+      "market_value": null,
+      "market_value_formatted": null,
+      "player_image_url": null,
+      "agent": null,
+      "tm_url": "https://www.transfermarkt.it/nicola-fasan/profil/spieler/404972",
+      "tm_link_ok": true,
+      "tm_verified_at": "2026-12-28T16:06:59+00:00",
+      "data_verified": true,
+      "discovered_at": "2026-12-28T15:56:06.888121",
+      "ob1_score": 65,
+      "classification": "warm",
+      "score_breakdown": {
+        "freshness": 85,
+        "opportunity_type": 50,
+        "experience": 50,
+        "age": 75,
+        "market_value": 40,
+        "league_fit": 80,
+        "source": 95
+      },
+      "score_senza_dato": [
+        "opportunity_type",
+        "experience",
+        "market_value"
+      ],
+      "peso_misurato": 0.53,
+      "identity_complete": true,
+      "corroborated": true,
+      "publishable": true,
+      "review_flags": "",
+      "n_sources": 2,
+      "out_of_scope": false,
+      "out_of_scope_reason": "",
+      "market_identity_complete": true,
+      "market_corroborated": true,
+      "market_publishable": true,
+      "market_n_sources": 2,
+      "recommendation": "Piena maturità (28 anni), pronto per impatto immediato.",
+      "intel": {
+        "roi_class": "none",
+        "roi_label": "NO CONTRIB.",
+        "roi_color": "gray",
+        "coefficiente_eta": 0,
+        "moltiplicatore": 0,
+        "proiezione_stagionale": 0,
+        "traffic_light": "green",
+        "traffic_label": "OK",
+        "traffic_icon": "🟢",
+        "is_over": true,
+        "signals": [],
+        "birth_year": 1998,
+        "roi_dettaglio": "Classe 1998 — non contribuisce al minutaggio giovani",
+        "lista_dettaglio": "Over classe 1998 — 23 slot disponibili (0/23)"
+      },
+      "contract_expires": "30/06/2028",
+      "days_without_contract": 0,
+      "stale_free_agent": false,
+      "signal_age_days": 2,
+      "assessment": {
+        "yes": [
+          "Profilo in fascia Lega Pro",
+          "Segnalazione fresca",
+          "Fonte specializzata",
+          "Confermato da più fonti / profilo TM"
+        ],
+        "no": [
+          "Presenze non verificate — controllare Transfermarkt",
+          "Solo voce di mercato — non è libero",
+          "Valore di mercato assente o molto basso"
+        ],
+        "action": "Da tenere d'occhio"
       }
     },
     {
@@ -2400,9 +2400,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2005 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 119,
+      "days_without_contract": 120,
       "stale_free_agent": false,
-      "signal_age_days": 119,
+      "signal_age_days": 120,
       "assessment": {
         "yes": [
           "Ha rescisso — in uscita, trattativa possibile",
@@ -2411,11 +2411,11 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 119 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 120 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "119 giorni senza club — perché non è stato preso?"
+          "120 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 119 giorni fa"
+        "action": "Da riverificare — segnalazione di 120 giorni fa"
       }
     },
     {
@@ -2493,9 +2493,9 @@
         "lista_dettaglio": "Over classe 2000 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 110,
+      "days_without_contract": 111,
       "stale_free_agent": false,
-      "signal_age_days": 110,
+      "signal_age_days": 111,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -2504,12 +2504,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 110 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 111 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "110 giorni senza club — perché non è stato preso?",
+          "111 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 110 giorni fa"
+        "action": "Da riverificare — segnalazione di 111 giorni fa"
       }
     },
     {
@@ -2587,9 +2587,9 @@
         "lista_dettaglio": "Over classe 2001 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 75,
+      "days_without_contract": 76,
       "stale_free_agent": false,
-      "signal_age_days": 75,
+      "signal_age_days": 76,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -2599,7 +2599,7 @@
         ],
         "no": [
           "Presenze non verificate — controllare Transfermarkt",
-          "75 giorni senza club — perché non è stato preso?",
+          "76 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
         ],
         "action": "Da tenere d'occhio"
@@ -2680,9 +2680,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2006 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 17,
+      "days_without_contract": 18,
       "stale_free_agent": false,
-      "signal_age_days": 17,
+      "signal_age_days": 18,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -2772,9 +2772,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2005 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 17,
+      "days_without_contract": 18,
       "stale_free_agent": false,
-      "signal_age_days": 17,
+      "signal_age_days": 18,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -2864,9 +2864,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2007 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 17,
+      "days_without_contract": 18,
       "stale_free_agent": false,
-      "signal_age_days": 17,
+      "signal_age_days": 18,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -2957,9 +2957,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2007 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 208,
+      "days_without_contract": 209,
       "stale_free_agent": false,
-      "signal_age_days": 208,
+      "signal_age_days": 209,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -2967,12 +2967,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 208 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 209 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "208 giorni senza club — perché non è stato preso?",
+          "209 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 208 giorni fa"
+        "action": "Da riverificare — segnalazione di 209 giorni fa"
       }
     },
     {
@@ -3051,9 +3051,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2004 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 170,
+      "days_without_contract": 171,
       "stale_free_agent": false,
-      "signal_age_days": 170,
+      "signal_age_days": 171,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -3061,12 +3061,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 170 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 171 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "170 giorni senza club — perché non è stato preso?",
+          "171 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 170 giorni fa"
+        "action": "Da riverificare — segnalazione di 171 giorni fa"
       }
     },
     {
@@ -3145,9 +3145,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2006 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 161,
+      "days_without_contract": 162,
       "stale_free_agent": false,
-      "signal_age_days": 161,
+      "signal_age_days": 162,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -3155,12 +3155,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 161 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 162 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "161 giorni senza club — perché non è stato preso?",
+          "162 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 161 giorni fa"
+        "action": "Da riverificare — segnalazione di 162 giorni fa"
       }
     },
     {
@@ -3241,7 +3241,7 @@
       "contract_expires": "30/06/2029",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 169,
+      "signal_age_days": 170,
       "assessment": {
         "yes": [
           "Giovane (21 anni) — non occupa posto Over in lista",
@@ -3250,12 +3250,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 169 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 170 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 169 giorni fa"
+        "action": "Da riverificare — segnalazione di 170 giorni fa"
       }
     },
     {
@@ -3332,9 +3332,9 @@
         "lista_dettaglio": "Over classe 1997 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 88,
+      "days_without_contract": 89,
       "stale_free_agent": false,
-      "signal_age_days": 88,
+      "signal_age_days": 89,
       "assessment": {
         "yes": [
           "Ha rescisso — in uscita, trattativa possibile",
@@ -3343,7 +3343,7 @@
         ],
         "no": [
           "Presenze non verificate — controllare Transfermarkt",
-          "88 giorni senza club — perché non è stato preso?"
+          "89 giorni senza club — perché non è stato preso?"
         ],
         "action": "Da tenere d'occhio"
       }
@@ -3423,9 +3423,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2003 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 63,
+      "days_without_contract": 64,
       "stale_free_agent": false,
-      "signal_age_days": 63,
+      "signal_age_days": 64,
       "assessment": {
         "yes": [
           "Ha rescisso — in uscita, trattativa possibile",
@@ -3435,7 +3435,7 @@
         ],
         "no": [
           "Presenze non verificate — controllare Transfermarkt",
-          "63 giorni senza club — perché non è stato preso?",
+          "64 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
         ],
         "action": "Da tenere d'occhio"
@@ -3516,9 +3516,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2002 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 58,
+      "days_without_contract": 59,
       "stale_free_agent": false,
-      "signal_age_days": 58,
+      "signal_age_days": 59,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -3611,7 +3611,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 8,
+      "signal_age_days": 9,
       "assessment": {
         "yes": [
           "25 anni — nel pieno della carriera",
@@ -3701,9 +3701,9 @@
         "lista_dettaglio": "Over classe 1995 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 119,
+      "days_without_contract": 120,
       "stale_free_agent": false,
-      "signal_age_days": 119,
+      "signal_age_days": 120,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -3712,12 +3712,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 119 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 120 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "31 anni — poco margine, nessun bonus lista giovani",
-          "119 giorni senza club — perché non è stato preso?"
+          "120 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 119 giorni fa"
+        "action": "Da riverificare — segnalazione di 120 giorni fa"
       }
     },
     {
@@ -3795,9 +3795,9 @@
         "lista_dettaglio": "Over classe 1999 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 8,
+      "days_without_contract": 9,
       "stale_free_agent": false,
-      "signal_age_days": 8,
+      "signal_age_days": 9,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -3887,9 +3887,9 @@
         "lista_dettaglio": "Non occupa slot Over — classe 2002 (cutoff: 2002)"
       },
       "contract_expires": "",
-      "days_without_contract": 194,
+      "days_without_contract": 195,
       "stale_free_agent": false,
-      "signal_age_days": 194,
+      "signal_age_days": 195,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -3897,12 +3897,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 194 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 195 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "194 giorni senza club — perché non è stato preso?",
+          "195 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 194 giorni fa"
+        "action": "Da riverificare — segnalazione di 195 giorni fa"
       }
     },
     {
@@ -3980,9 +3980,9 @@
         "lista_dettaglio": "Over classe 1997 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 117,
+      "days_without_contract": 118,
       "stale_free_agent": false,
-      "signal_age_days": 117,
+      "signal_age_days": 118,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -3990,12 +3990,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 117 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 118 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "117 giorni senza club — perché non è stato preso?",
+          "118 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 117 giorni fa"
+        "action": "Da riverificare — segnalazione di 118 giorni fa"
       }
     },
     {
@@ -4072,9 +4072,9 @@
         "lista_dettaglio": "Over classe 1993 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 115,
+      "days_without_contract": 116,
       "stale_free_agent": false,
-      "signal_age_days": 115,
+      "signal_age_days": 116,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -4083,12 +4083,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 115 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 116 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "33 anni — poco margine, nessun bonus lista giovani",
-          "115 giorni senza club — perché non è stato preso?"
+          "116 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 115 giorni fa"
+        "action": "Da riverificare — segnalazione di 116 giorni fa"
       }
     },
     {
@@ -4168,7 +4168,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 62,
+      "signal_age_days": 63,
       "assessment": {
         "yes": [
           "Giovane (21 anni) — non occupa posto Over in lista",
@@ -4259,9 +4259,9 @@
         "lista_dettaglio": "Over classe 1998 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 41,
+      "days_without_contract": 42,
       "stale_free_agent": false,
-      "signal_age_days": 41,
+      "signal_age_days": 42,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -4350,9 +4350,9 @@
         "lista_dettaglio": "Over classe 1997 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 39,
+      "days_without_contract": 40,
       "stale_free_agent": false,
-      "signal_age_days": 39,
+      "signal_age_days": 40,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -4442,7 +4442,7 @@
       "contract_expires": "",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 302,
+      "signal_age_days": 303,
       "assessment": {
         "yes": [
           "Disponibile in prestito — investimento contenuto",
@@ -4451,11 +4451,11 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 302 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 303 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Notizia datata — disponibilità da ricontrollare",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 302 giorni fa"
+        "action": "Da riverificare — segnalazione di 303 giorni fa"
       }
     },
     {
@@ -4533,9 +4533,9 @@
         "lista_dettaglio": "Over classe 1992 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "30/06/2026",
-      "days_without_contract": 161,
+      "days_without_contract": 162,
       "stale_free_agent": false,
-      "signal_age_days": 161,
+      "signal_age_days": 162,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -4544,12 +4544,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 161 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 162 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "34 anni — poco margine, nessun bonus lista giovani",
-          "161 giorni senza club — perché non è stato preso?"
+          "162 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 161 giorni fa"
+        "action": "Da riverificare — segnalazione di 162 giorni fa"
       }
     },
     {
@@ -4628,7 +4628,7 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 302,
+      "signal_age_days": 303,
       "assessment": {
         "yes": [
           "26 anni — nel pieno della carriera",
@@ -4637,11 +4637,11 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 302 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 303 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 302 giorni fa"
+        "action": "Da riverificare — segnalazione di 303 giorni fa"
       }
     },
     {
@@ -4722,7 +4722,7 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 158,
+      "signal_age_days": 159,
       "assessment": {
         "yes": [
           "24 anni — nel pieno della carriera",
@@ -4730,12 +4730,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 158 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 159 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 158 giorni fa"
+        "action": "Da riverificare — segnalazione di 159 giorni fa"
       }
     },
     {
@@ -4813,9 +4813,9 @@
         "lista_dettaglio": "Over classe 1998 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 118,
+      "days_without_contract": 119,
       "stale_free_agent": false,
-      "signal_age_days": 118,
+      "signal_age_days": 119,
       "assessment": {
         "yes": [
           "Ha rescisso — in uscita, trattativa possibile",
@@ -4823,12 +4823,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 118 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 119 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "118 giorni senza club — perché non è stato preso?",
+          "119 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 118 giorni fa"
+        "action": "Da riverificare — segnalazione di 119 giorni fa"
       }
     },
     {
@@ -4905,9 +4905,9 @@
         "lista_dettaglio": "Over classe 1995 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 77,
+      "days_without_contract": 78,
       "stale_free_agent": false,
-      "signal_age_days": 77,
+      "signal_age_days": 78,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -4917,7 +4917,7 @@
         "no": [
           "Presenze non verificate — controllare Transfermarkt",
           "31 anni — poco margine, nessun bonus lista giovani",
-          "77 giorni senza club — perché non è stato preso?"
+          "78 giorni senza club — perché non è stato preso?"
         ],
         "action": "Da tenere d'occhio"
       }
@@ -4997,9 +4997,9 @@
         "lista_dettaglio": "Over classe 1998 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 25,
+      "days_without_contract": 26,
       "stale_free_agent": false,
-      "signal_age_days": 25,
+      "signal_age_days": 26,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -5088,9 +5088,9 @@
         "lista_dettaglio": "Over classe 1999 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 17,
+      "days_without_contract": 18,
       "stale_free_agent": false,
-      "signal_age_days": 17,
+      "signal_age_days": 18,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -5182,7 +5182,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 8,
+      "signal_age_days": 9,
       "assessment": {
         "yes": [
           "Giovane (22 anni) — non occupa posto Over in lista",
@@ -5273,21 +5273,21 @@
         "lista_dettaglio": "Over classe 1998 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 196,
+      "days_without_contract": 197,
       "stale_free_agent": false,
-      "signal_age_days": 196,
+      "signal_age_days": 197,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 196 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 197 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "196 giorni senza club — perché non è stato preso?",
+          "197 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 196 giorni fa"
+        "action": "Da riverificare — segnalazione di 197 giorni fa"
       }
     },
     {
@@ -5366,21 +5366,21 @@
         "lista_dettaglio": "Over classe 1999 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 170,
+      "days_without_contract": 171,
       "stale_free_agent": false,
-      "signal_age_days": 170,
+      "signal_age_days": 171,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 170 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 171 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
-          "170 giorni senza club — perché non è stato preso?",
+          "171 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 170 giorni fa"
+        "action": "Da riverificare — segnalazione di 171 giorni fa"
       }
     },
     {
@@ -5458,9 +5458,9 @@
         "lista_dettaglio": "Over classe 1994 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 150,
+      "days_without_contract": 151,
       "stale_free_agent": false,
-      "signal_age_days": 150,
+      "signal_age_days": 151,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -5468,12 +5468,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 150 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 151 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "32 anni — poco margine, nessun bonus lista giovani",
-          "150 giorni senza club — perché non è stato preso?"
+          "151 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 150 giorni fa"
+        "action": "Da riverificare — segnalazione di 151 giorni fa"
       }
     },
     {
@@ -5551,9 +5551,9 @@
         "lista_dettaglio": "Over classe 1995 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 155,
+      "days_without_contract": 156,
       "stale_free_agent": false,
-      "signal_age_days": 155,
+      "signal_age_days": 156,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -5561,12 +5561,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 155 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 156 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "31 anni — poco margine, nessun bonus lista giovani",
-          "155 giorni senza club — perché non è stato preso?"
+          "156 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 155 giorni fa"
+        "action": "Da riverificare — segnalazione di 156 giorni fa"
       }
     },
     {
@@ -5647,7 +5647,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 163,
+      "signal_age_days": 164,
       "assessment": {
         "yes": [
           "Valore di mercato interessante",
@@ -5655,12 +5655,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 163 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 164 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 163 giorni fa"
+        "action": "Da riverificare — segnalazione di 164 giorni fa"
       }
     },
     {
@@ -5741,7 +5741,7 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 118,
+      "signal_age_days": 119,
       "assessment": {
         "yes": [
           "Giovane (21 anni) — non occupa posto Over in lista",
@@ -5750,12 +5750,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 118 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 119 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 118 giorni fa"
+        "action": "Da riverificare — segnalazione di 119 giorni fa"
       }
     },
     {
@@ -5833,9 +5833,9 @@
         "lista_dettaglio": "Over classe 1991 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 114,
+      "days_without_contract": 115,
       "stale_free_agent": false,
-      "signal_age_days": 114,
+      "signal_age_days": 115,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -5843,12 +5843,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 114 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 115 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "35 anni — poco margine, nessun bonus lista giovani",
-          "114 giorni senza club — perché non è stato preso?"
+          "115 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 114 giorni fa"
+        "action": "Da riverificare — segnalazione di 115 giorni fa"
       }
     },
     {
@@ -5925,9 +5925,9 @@
         "lista_dettaglio": "Over classe 1992 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 80,
+      "days_without_contract": 81,
       "stale_free_agent": false,
-      "signal_age_days": 80,
+      "signal_age_days": 81,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -5938,7 +5938,7 @@
         "no": [
           "Presenze non verificate — controllare Transfermarkt",
           "34 anni — poco margine, nessun bonus lista giovani",
-          "80 giorni senza club — perché non è stato preso?"
+          "81 giorni senza club — perché non è stato preso?"
         ],
         "action": "Da tenere d'occhio"
       }
@@ -6019,9 +6019,9 @@
         "lista_dettaglio": "Over classe 1997 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 77,
+      "days_without_contract": 78,
       "stale_free_agent": false,
-      "signal_age_days": 77,
+      "signal_age_days": 78,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -6029,7 +6029,7 @@
         ],
         "no": [
           "Presenze non verificate — controllare Transfermarkt",
-          "77 giorni senza club — perché non è stato preso?",
+          "78 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso",
           "Fonte debole o generica"
         ],
@@ -6110,9 +6110,9 @@
         "lista_dettaglio": "Over classe 1992 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 118,
+      "days_without_contract": 119,
       "stale_free_agent": false,
-      "signal_age_days": 118,
+      "signal_age_days": 119,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -6121,12 +6121,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 118 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 119 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "34 anni — poco margine, nessun bonus lista giovani",
-          "118 giorni senza club — perché non è stato preso?"
+          "119 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 118 giorni fa"
+        "action": "Da riverificare — segnalazione di 119 giorni fa"
       }
     },
     {
@@ -6207,7 +6207,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 96,
+      "signal_age_days": 97,
       "assessment": {
         "yes": [
           "26 anni — nel pieno della carriera",
@@ -6216,12 +6216,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 96 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 97 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 96 giorni fa"
+        "action": "Da riverificare — segnalazione di 97 giorni fa"
       }
     },
     {
@@ -6298,9 +6298,9 @@
         "lista_dettaglio": "Over classe 1993 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 80,
+      "days_without_contract": 81,
       "stale_free_agent": false,
-      "signal_age_days": 80,
+      "signal_age_days": 81,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -6311,7 +6311,7 @@
         "no": [
           "Presenze non verificate — controllare Transfermarkt",
           "33 anni — poco margine, nessun bonus lista giovani",
-          "80 giorni senza club — perché non è stato preso?"
+          "81 giorni senza club — perché non è stato preso?"
         ],
         "action": "Da tenere d'occhio"
       }
@@ -6394,7 +6394,7 @@
       "contract_expires": "30/06/2031",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 23,
+      "signal_age_days": 24,
       "assessment": {
         "yes": [
           "Giovane (19 anni) — non occupa posto Over in lista",
@@ -6486,7 +6486,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 26,
+      "signal_age_days": 27,
       "assessment": {
         "yes": [
           "Giovane (22 anni) — non occupa posto Over in lista",
@@ -6578,19 +6578,19 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 209,
+      "signal_age_days": 210,
       "assessment": {
         "yes": [
           "Giovane (19 anni) — non occupa posto Over in lista",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 209 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 210 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 209 giorni fa"
+        "action": "Da riverificare — segnalazione di 210 giorni fa"
       }
     },
     {
@@ -6672,7 +6672,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 170,
+      "signal_age_days": 171,
       "assessment": {
         "yes": [
           "Giovane (18 anni) — non occupa posto Over in lista",
@@ -6680,12 +6680,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 170 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 171 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 170 giorni fa"
+        "action": "Da riverificare — segnalazione di 171 giorni fa"
       }
     },
     {
@@ -6764,7 +6764,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 302,
+      "signal_age_days": 303,
       "assessment": {
         "yes": [
           "Disponibile in prestito — investimento contenuto",
@@ -6773,11 +6773,11 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 302 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 303 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Notizia datata — disponibilità da ricontrollare",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 302 giorni fa"
+        "action": "Da riverificare — segnalazione di 303 giorni fa"
       }
     },
     {
@@ -6857,7 +6857,7 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 103,
+      "signal_age_days": 104,
       "assessment": {
         "yes": [
           "23 anni — nel pieno della carriera",
@@ -6866,12 +6866,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 103 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 104 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Notizia datata — disponibilità da ricontrollare",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 103 giorni fa"
+        "action": "Da riverificare — segnalazione di 104 giorni fa"
       }
     },
     {
@@ -6953,7 +6953,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 157,
+      "signal_age_days": 158,
       "assessment": {
         "yes": [
           "Giovane (20 anni) — non occupa posto Over in lista",
@@ -6961,12 +6961,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 157 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 158 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 157 giorni fa"
+        "action": "Da riverificare — segnalazione di 158 giorni fa"
       }
     },
     {
@@ -7046,7 +7046,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 108,
+      "signal_age_days": 109,
       "assessment": {
         "yes": [
           "Giovane (22 anni) — non occupa posto Over in lista",
@@ -7054,12 +7054,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 108 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 109 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 108 giorni fa"
+        "action": "Da riverificare — segnalazione di 109 giorni fa"
       }
     },
     {
@@ -7136,9 +7136,9 @@
         "lista_dettaglio": "Over classe 1993 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 116,
+      "days_without_contract": 117,
       "stale_free_agent": false,
-      "signal_age_days": 116,
+      "signal_age_days": 117,
       "assessment": {
         "yes": [
           "Ha rescisso — in uscita, trattativa possibile",
@@ -7146,12 +7146,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 116 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 117 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "33 anni — poco margine, nessun bonus lista giovani",
-          "116 giorni senza club — perché non è stato preso?"
+          "117 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 116 giorni fa"
+        "action": "Da riverificare — segnalazione di 117 giorni fa"
       }
     },
     {
@@ -7229,9 +7229,9 @@
         "lista_dettaglio": "Over classe 1994 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 83,
+      "days_without_contract": 84,
       "stale_free_agent": false,
-      "signal_age_days": 83,
+      "signal_age_days": 84,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -7241,100 +7241,8 @@
         "no": [
           "Presenze non verificate — controllare Transfermarkt",
           "32 anni — poco margine, nessun bonus lista giovani",
-          "83 giorni senza club — perché non è stato preso?",
+          "84 giorni senza club — perché non è stato preso?",
           "Valore di mercato assente o molto basso"
-        ],
-        "action": "Da tenere d'occhio"
-      }
-    },
-    {
-      "id": "0086ac4d8830e9fe591b4d3b92d667b2",
-      "player_name": "Ismael Cajazzo",
-      "age": 22,
-      "role": "",
-      "role_name": "Ala destra",
-      "opportunity_type": "talento",
-      "type_reconciled_from": "",
-      "reported_date": "2026-11-29",
-      "source_name": "www.lacasadic.com",
-      "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460640",
-      "previous_clubs": [],
-      "current_club": "Mantova 1911",
-      "appearances": null,
-      "goals": null,
-      "assists": null,
-      "minutes_played": null,
-      "summary": "",
-      "nationality": null,
-      "second_nationality": null,
-      "foot": "destro",
-      "market_value": null,
-      "market_value_formatted": null,
-      "player_image_url": null,
-      "agent": "Bola",
-      "tm_url": "https://www.transfermarkt.it/ismael-cajazzo/profil/spieler/1180701",
-      "tm_link_ok": true,
-      "tm_verified_at": "2026-12-17T05:24:27+00:00",
-      "data_verified": true,
-      "discovered_at": "2026-11-29T20:09:58.756582",
-      "ob1_score": 57,
-      "classification": "warm",
-      "score_breakdown": {
-        "freshness": 45,
-        "opportunity_type": 50,
-        "experience": 50,
-        "age": 100,
-        "market_value": 40,
-        "league_fit": 50,
-        "source": 50
-      },
-      "score_senza_dato": [
-        "experience",
-        "market_value",
-        "source"
-      ],
-      "peso_misurato": 0.6,
-      "identity_complete": true,
-      "corroborated": true,
-      "publishable": true,
-      "review_flags": "",
-      "n_sources": 2,
-      "out_of_scope": false,
-      "out_of_scope_reason": "",
-      "market_identity_complete": true,
-      "market_corroborated": true,
-      "market_publishable": true,
-      "market_n_sources": 2,
-      "recommendation": "Età ideale (22 anni), nel pieno della maturazione.",
-      "intel": {
-        "roi_class": "low",
-        "roi_label": "CONTRIBUTO BASSO",
-        "roi_color": "#94a3b8",
-        "coefficiente_eta": 1.0,
-        "moltiplicatore": 1.0,
-        "proiezione_stagionale": 1750,
-        "traffic_light": "green",
-        "traffic_label": "UNDER",
-        "traffic_icon": "🟢",
-        "is_over": false,
-        "signals": [],
-        "birth_year": 2004,
-        "roi_dettaglio": "Classe 2004: ogni minuto giocato vale ×1.0 per i contributi FIGC — stima su una stagione: 1.750 minuti ponderati",
-        "lista_dettaglio": "Non occupa slot Over — classe 2004 (cutoff: 2002)"
-      },
-      "contract_expires": "30/06/2029",
-      "days_without_contract": 0,
-      "stale_free_agent": false,
-      "signal_age_days": 30,
-      "assessment": {
-        "yes": [
-          "Giovane (22 anni) — non occupa posto Over in lista",
-          "Confermato da più fonti / profilo TM"
-        ],
-        "no": [
-          "Presenze non verificate — controllare Transfermarkt",
-          "Valore di mercato assente o molto basso",
-          "Fonte debole o generica"
         ],
         "action": "Da tenere d'occhio"
       }
@@ -7417,19 +7325,19 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 157,
+      "signal_age_days": 158,
       "assessment": {
         "yes": [
           "Giovane (22 anni) — non occupa posto Over in lista",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 157 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 158 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 157 giorni fa"
+        "action": "Da riverificare — segnalazione di 158 giorni fa"
       }
     },
     {
@@ -7508,7 +7416,7 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 303,
+      "signal_age_days": 304,
       "assessment": {
         "yes": [
           "23 anni — nel pieno della carriera",
@@ -7516,12 +7424,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 303 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 304 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 303 giorni fa"
+        "action": "Da riverificare — segnalazione di 304 giorni fa"
       }
     },
     {
@@ -7599,9 +7507,9 @@
         "lista_dettaglio": "Over classe 1995 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "30/06/2026",
-      "days_without_contract": 119,
+      "days_without_contract": 120,
       "stale_free_agent": false,
-      "signal_age_days": 119,
+      "signal_age_days": 120,
       "assessment": {
         "yes": [
           "Ha rescisso — in uscita, trattativa possibile",
@@ -7609,12 +7517,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 119 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 120 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "31 anni — poco margine, nessun bonus lista giovani",
-          "119 giorni senza club — perché non è stato preso?"
+          "120 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 119 giorni fa"
+        "action": "Da riverificare — segnalazione di 120 giorni fa"
       }
     },
     {
@@ -7695,7 +7603,7 @@
       "contract_expires": "31/05/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 112,
+      "signal_age_days": 113,
       "assessment": {
         "yes": [
           "Giovane (19 anni) — non occupa posto Over in lista",
@@ -7703,12 +7611,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 112 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 113 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 112 giorni fa"
+        "action": "Da riverificare — segnalazione di 113 giorni fa"
       }
     },
     {
@@ -7788,7 +7696,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 75,
+      "signal_age_days": 76,
       "assessment": {
         "yes": [
           "24 anni — nel pieno della carriera",
@@ -7881,7 +7789,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 65,
+      "signal_age_days": 66,
       "assessment": {
         "yes": [
           "Giovane (20 anni) — non occupa posto Over in lista",
@@ -7975,7 +7883,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 53,
+      "signal_age_days": 54,
       "assessment": {
         "yes": [
           "Giovane (21 anni) — non occupa posto Over in lista",
@@ -8066,21 +7974,21 @@
         "lista_dettaglio": "Over classe 1988 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 164,
+      "days_without_contract": 165,
       "stale_free_agent": false,
-      "signal_age_days": 164,
+      "signal_age_days": 165,
       "assessment": {
         "yes": [
           "Ha rescisso — in uscita, trattativa possibile",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 164 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 165 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "38 anni — poco margine, nessun bonus lista giovani",
-          "164 giorni senza club — perché non è stato preso?"
+          "165 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 164 giorni fa"
+        "action": "Da riverificare — segnalazione di 165 giorni fa"
       }
     },
     {
@@ -8159,18 +8067,18 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 301,
+      "signal_age_days": 302,
       "assessment": {
         "yes": [
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 301 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 302 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 301 giorni fa"
+        "action": "Da riverificare — segnalazione di 302 giorni fa"
       }
     },
     {
@@ -8248,21 +8156,21 @@
         "lista_dettaglio": "Over classe 1991 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 150,
+      "days_without_contract": 151,
       "stale_free_agent": false,
-      "signal_age_days": 150,
+      "signal_age_days": 151,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 150 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 151 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "35 anni — poco margine, nessun bonus lista giovani",
-          "150 giorni senza club — perché non è stato preso?"
+          "151 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 150 giorni fa"
+        "action": "Da riverificare — segnalazione di 151 giorni fa"
       }
     },
     {
@@ -8342,7 +8250,7 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 62,
+      "signal_age_days": 63,
       "assessment": {
         "yes": [
           "Giovane (20 anni) — non occupa posto Over in lista",
@@ -8432,9 +8340,9 @@
         "lista_dettaglio": "Over classe 1996 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 25,
+      "days_without_contract": 26,
       "stale_free_agent": false,
-      "signal_age_days": 25,
+      "signal_age_days": 26,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -8524,9 +8432,9 @@
         "lista_dettaglio": "Over classe 1996 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 25,
+      "days_without_contract": 26,
       "stale_free_agent": false,
-      "signal_age_days": 25,
+      "signal_age_days": 26,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -8616,9 +8524,9 @@
         "lista_dettaglio": "Over classe 1995 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 17,
+      "days_without_contract": 18,
       "stale_free_agent": false,
-      "signal_age_days": 17,
+      "signal_age_days": 18,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -8711,19 +8619,19 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 171,
+      "signal_age_days": 172,
       "assessment": {
         "yes": [
           "Giovane (20 anni) — non occupa posto Over in lista",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 171 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 172 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Notizia datata — disponibilità da ricontrollare",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 171 giorni fa"
+        "action": "Da riverificare — segnalazione di 172 giorni fa"
       }
     },
     {
@@ -8804,19 +8712,19 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 174,
+      "signal_age_days": 175,
       "assessment": {
         "yes": [
           "Giovane (21 anni) — non occupa posto Over in lista",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 174 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 175 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Notizia datata — disponibilità da ricontrollare",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 174 giorni fa"
+        "action": "Da riverificare — segnalazione di 175 giorni fa"
       }
     },
     {
@@ -8897,7 +8805,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 150,
+      "signal_age_days": 151,
       "assessment": {
         "yes": [
           "Valore di mercato interessante",
@@ -8905,12 +8813,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 150 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 151 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "32 anni — poco margine, nessun bonus lista giovani",
           "Solo voce di mercato — non è libero"
         ],
-        "action": "Da riverificare — segnalazione di 150 giorni fa"
+        "action": "Da riverificare — segnalazione di 151 giorni fa"
       }
     },
     {
@@ -8991,19 +8899,19 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 167,
+      "signal_age_days": 168,
       "assessment": {
         "yes": [
           "Giovane (19 anni) — non occupa posto Over in lista",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 167 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 168 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Notizia datata — disponibilità da ricontrollare",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 167 giorni fa"
+        "action": "Da riverificare — segnalazione di 168 giorni fa"
       }
     },
     {
@@ -9084,18 +8992,18 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 161,
+      "signal_age_days": 162,
       "assessment": {
         "yes": [
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 161 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 162 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 161 giorni fa"
+        "action": "Da riverificare — segnalazione di 162 giorni fa"
       }
     },
     {
@@ -9176,7 +9084,7 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 153,
+      "signal_age_days": 154,
       "assessment": {
         "yes": [
           "Valore di mercato interessante",
@@ -9184,12 +9092,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 153 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 154 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "31 anni — poco margine, nessun bonus lista giovani",
           "Solo voce di mercato — non è libero"
         ],
-        "action": "Da riverificare — segnalazione di 153 giorni fa"
+        "action": "Da riverificare — segnalazione di 154 giorni fa"
       }
     },
     {
@@ -9268,21 +9176,21 @@
         "lista_dettaglio": "Over classe 1994 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 150,
+      "days_without_contract": 151,
       "stale_free_agent": false,
-      "signal_age_days": 150,
+      "signal_age_days": 151,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 150 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 151 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "32 anni — poco margine, nessun bonus lista giovani",
-          "150 giorni senza club — perché non è stato preso?"
+          "151 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 150 giorni fa"
+        "action": "Da riverificare — segnalazione di 151 giorni fa"
       }
     },
     {
@@ -9363,7 +9271,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 53,
+      "signal_age_days": 54,
       "assessment": {
         "yes": [
           "23 anni — nel pieno della carriera",
@@ -9375,6 +9283,99 @@
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare",
           "Valore di mercato assente o molto basso"
+        ],
+        "action": "Bassa priorità"
+      }
+    },
+    {
+      "id": "0086ac4d8830e9fe591b4d3b92d667b2",
+      "player_name": "Ismael Cajazzo",
+      "age": 22,
+      "role": "",
+      "role_name": "Ala destra",
+      "opportunity_type": "talento",
+      "type_reconciled_from": "",
+      "reported_date": "2026-11-29",
+      "source_name": "www.lacasadic.com",
+      "source_url": "https://www.lacasadic.com/?action=read&idnotizia=460640",
+      "previous_clubs": [],
+      "current_club": "Mantova 1911",
+      "appearances": null,
+      "goals": null,
+      "assists": null,
+      "minutes_played": null,
+      "summary": "",
+      "nationality": null,
+      "second_nationality": null,
+      "foot": "destro",
+      "market_value": null,
+      "market_value_formatted": null,
+      "player_image_url": null,
+      "agent": "Bola",
+      "tm_url": "https://www.transfermarkt.it/ismael-cajazzo/profil/spieler/1180701",
+      "tm_link_ok": true,
+      "tm_verified_at": "2026-12-17T05:24:27+00:00",
+      "data_verified": true,
+      "discovered_at": "2026-11-29T20:09:58.756582",
+      "ob1_score": 54,
+      "classification": "cold",
+      "score_breakdown": {
+        "freshness": 25,
+        "opportunity_type": 50,
+        "experience": 50,
+        "age": 100,
+        "market_value": 40,
+        "league_fit": 50,
+        "source": 50
+      },
+      "score_senza_dato": [
+        "experience",
+        "market_value",
+        "source"
+      ],
+      "peso_misurato": 0.6,
+      "identity_complete": true,
+      "corroborated": true,
+      "publishable": true,
+      "review_flags": "",
+      "n_sources": 2,
+      "out_of_scope": false,
+      "out_of_scope_reason": "",
+      "market_identity_complete": true,
+      "market_corroborated": true,
+      "market_publishable": true,
+      "market_n_sources": 2,
+      "recommendation": "Età ideale (22 anni), nel pieno della maturazione.",
+      "intel": {
+        "roi_class": "low",
+        "roi_label": "CONTRIBUTO BASSO",
+        "roi_color": "#94a3b8",
+        "coefficiente_eta": 1.0,
+        "moltiplicatore": 1.0,
+        "proiezione_stagionale": 1750,
+        "traffic_light": "green",
+        "traffic_label": "UNDER",
+        "traffic_icon": "🟢",
+        "is_over": false,
+        "signals": [],
+        "birth_year": 2004,
+        "roi_dettaglio": "Classe 2004: ogni minuto giocato vale ×1.0 per i contributi FIGC — stima su una stagione: 1.750 minuti ponderati",
+        "lista_dettaglio": "Non occupa slot Over — classe 2004 (cutoff: 2002)"
+      },
+      "contract_expires": "30/06/2029",
+      "days_without_contract": 0,
+      "stale_free_agent": false,
+      "signal_age_days": 31,
+      "assessment": {
+        "yes": [
+          "Giovane (22 anni) — non occupa posto Over in lista",
+          "Confermato da più fonti / profilo TM"
+        ],
+        "no": [
+          "Presenze non verificate — controllare Transfermarkt",
+          "Notizia datata — disponibilità da ricontrollare",
+          "Valore di mercato assente o molto basso",
+          "Fonte debole o generica"
         ],
         "action": "Bassa priorità"
       }
@@ -9454,9 +9455,9 @@
         "lista_dettaglio": "Over classe 1991 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 8,
+      "days_without_contract": 9,
       "stale_free_agent": false,
-      "signal_age_days": 8,
+      "signal_age_days": 9,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -9549,19 +9550,19 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 182,
+      "signal_age_days": 183,
       "assessment": {
         "yes": [
           "Giovane (19 anni) — non occupa posto Over in lista",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 182 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 183 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 182 giorni fa"
+        "action": "Da riverificare — segnalazione di 183 giorni fa"
       }
     },
     {
@@ -9642,19 +9643,19 @@
       "contract_expires": "30/06/2026",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 165,
+      "signal_age_days": 166,
       "assessment": {
         "yes": [
           "25 anni — nel pieno della carriera",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 165 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 166 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Notizia datata — disponibilità da ricontrollare",
           "Valore di mercato assente o molto basso"
         ],
-        "action": "Da riverificare — segnalazione di 165 giorni fa"
+        "action": "Da riverificare — segnalazione di 166 giorni fa"
       }
     },
     {
@@ -9734,18 +9735,18 @@
       "contract_expires": "",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 209,
+      "signal_age_days": 210,
       "assessment": {
         "yes": [
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 209 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 210 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Notizia datata — disponibilità da ricontrollare",
           "Fonte debole o generica"
         ],
-        "action": "Da riverificare — segnalazione di 209 giorni fa"
+        "action": "Da riverificare — segnalazione di 210 giorni fa"
       }
     },
     {
@@ -9827,19 +9828,19 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 161,
+      "signal_age_days": 162,
       "assessment": {
         "yes": [
           "25 anni — nel pieno della carriera",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 161 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 162 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 161 giorni fa"
+        "action": "Da riverificare — segnalazione di 162 giorni fa"
       }
     },
     {
@@ -9921,19 +9922,19 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 151,
+      "signal_age_days": 152,
       "assessment": {
         "yes": [
           "24 anni — nel pieno della carriera",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 151 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 152 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 151 giorni fa"
+        "action": "Da riverificare — segnalazione di 152 giorni fa"
       }
     },
     {
@@ -10015,19 +10016,19 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 161,
+      "signal_age_days": 162,
       "assessment": {
         "yes": [
           "24 anni — nel pieno della carriera",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 161 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 162 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 161 giorni fa"
+        "action": "Da riverificare — segnalazione di 162 giorni fa"
       }
     },
     {
@@ -10105,9 +10106,9 @@
         "lista_dettaglio": "Over classe 1992 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 146,
+      "days_without_contract": 147,
       "stale_free_agent": false,
-      "signal_age_days": 146,
+      "signal_age_days": 147,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -10115,12 +10116,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 146 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 147 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "34 anni — poco margine, nessun bonus lista giovani",
-          "146 giorni senza club — perché non è stato preso?"
+          "147 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 146 giorni fa"
+        "action": "Da riverificare — segnalazione di 147 giorni fa"
       }
     },
     {
@@ -10201,7 +10202,7 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 77,
+      "signal_age_days": 78,
       "assessment": {
         "yes": [
           "Fonte specializzata",
@@ -10294,7 +10295,7 @@
       "contract_expires": "30/06/2031",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 62,
+      "signal_age_days": 63,
       "assessment": {
         "yes": [
           "Fonte specializzata",
@@ -10384,9 +10385,9 @@
         "lista_dettaglio": "Over classe 1993 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 25,
+      "days_without_contract": 26,
       "stale_free_agent": false,
-      "signal_age_days": 25,
+      "signal_age_days": 26,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
@@ -10477,21 +10478,21 @@
         "lista_dettaglio": "Over classe 1989 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 164,
+      "days_without_contract": 165,
       "stale_free_agent": false,
-      "signal_age_days": 164,
+      "signal_age_days": 165,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 164 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 165 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "37 anni — poco margine, nessun bonus lista giovani",
-          "164 giorni senza club — perché non è stato preso?"
+          "165 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 164 giorni fa"
+        "action": "Da riverificare — segnalazione di 165 giorni fa"
       }
     },
     {
@@ -10572,19 +10573,19 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 155,
+      "signal_age_days": 156,
       "assessment": {
         "yes": [
           "Valore di mercato interessante",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 155 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 156 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "30 anni — poco margine, nessun bonus lista giovani",
           "Solo voce di mercato — non è libero"
         ],
-        "action": "Da riverificare — segnalazione di 155 giorni fa"
+        "action": "Da riverificare — segnalazione di 156 giorni fa"
       }
     },
     {
@@ -10662,21 +10663,21 @@
         "lista_dettaglio": "Over classe 1985 — 23 slot disponibili (0/23)"
       },
       "contract_expires": "",
-      "days_without_contract": 111,
+      "days_without_contract": 112,
       "stale_free_agent": false,
-      "signal_age_days": 111,
+      "signal_age_days": 112,
       "assessment": {
         "yes": [
           "Libero a zero — nessun costo di cartellino",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 111 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 112 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "41 anni — poco margine, nessun bonus lista giovani",
-          "111 giorni senza club — perché non è stato preso?"
+          "112 giorni senza club — perché non è stato preso?"
         ],
-        "action": "Da riverificare — segnalazione di 111 giorni fa"
+        "action": "Da riverificare — segnalazione di 112 giorni fa"
       }
     },
     {
@@ -10758,18 +10759,18 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 151,
+      "signal_age_days": 152,
       "assessment": {
         "yes": [
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 151 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 152 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 151 giorni fa"
+        "action": "Da riverificare — segnalazione di 152 giorni fa"
       }
     },
     {
@@ -10851,18 +10852,18 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 210,
+      "signal_age_days": 211,
       "assessment": {
         "yes": [
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 210 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 211 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "Solo voce di mercato — non è libero",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 210 giorni fa"
+        "action": "Da riverificare — segnalazione di 211 giorni fa"
       }
     },
     {
@@ -10943,7 +10944,7 @@
       "contract_expires": "30/06/2031",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 23,
+      "signal_age_days": 24,
       "assessment": {
         "yes": [
           "Fonte specializzata",
@@ -11036,7 +11037,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 68,
+      "signal_age_days": 69,
       "assessment": {
         "yes": [
           "Giovane (17 anni) — non occupa posto Over in lista",
@@ -11130,7 +11131,7 @@
       "contract_expires": "30/06/2029",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 23,
+      "signal_age_days": 24,
       "assessment": {
         "yes": [
           "Fonte specializzata",
@@ -11224,19 +11225,19 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 158,
+      "signal_age_days": 159,
       "assessment": {
         "yes": [
           "Profilo in fascia Lega Pro",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 158 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 159 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "32 anni — poco margine, nessun bonus lista giovani",
           "Solo voce di mercato — non è libero"
         ],
-        "action": "Da riverificare — segnalazione di 158 giorni fa"
+        "action": "Da riverificare — segnalazione di 159 giorni fa"
       }
     },
     {
@@ -11317,19 +11318,19 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 210,
+      "signal_age_days": 211,
       "assessment": {
         "yes": [
           "Profilo in fascia Lega Pro",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 210 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 211 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "30 anni — poco margine, nessun bonus lista giovani",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 210 giorni fa"
+        "action": "Da riverificare — segnalazione di 211 giorni fa"
       }
     },
     {
@@ -11411,19 +11412,19 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 112,
+      "signal_age_days": 113,
       "assessment": {
         "yes": [
           "Profilo in fascia Lega Pro",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 112 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 113 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "32 anni — poco margine, nessun bonus lista giovani",
           "Solo voce di mercato — non è libero"
         ],
-        "action": "Da riverificare — segnalazione di 112 giorni fa"
+        "action": "Da riverificare — segnalazione di 113 giorni fa"
       }
     },
     {
@@ -11504,7 +11505,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 118,
+      "signal_age_days": 119,
       "assessment": {
         "yes": [
           "Profilo in fascia Lega Pro",
@@ -11512,12 +11513,12 @@
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 118 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 119 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "33 anni — poco margine, nessun bonus lista giovani",
           "Solo voce di mercato — non è libero"
         ],
-        "action": "Da riverificare — segnalazione di 118 giorni fa"
+        "action": "Da riverificare — segnalazione di 119 giorni fa"
       }
     },
     {
@@ -11598,19 +11599,19 @@
       "contract_expires": "30/06/2028",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 117,
+      "signal_age_days": 118,
       "assessment": {
         "yes": [
           "Fonte specializzata",
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 117 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 118 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "32 anni — poco margine, nessun bonus lista giovani",
           "Solo voce di mercato — non è libero"
         ],
-        "action": "Da riverificare — segnalazione di 117 giorni fa"
+        "action": "Da riverificare — segnalazione di 118 giorni fa"
       }
     },
     {
@@ -11691,7 +11692,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 74,
+      "signal_age_days": 75,
       "assessment": {
         "yes": [
           "Fonte specializzata",
@@ -11783,18 +11784,18 @@
       "contract_expires": "",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 196,
+      "signal_age_days": 197,
       "assessment": {
         "yes": [
           "Confermato da più fonti / profilo TM"
         ],
         "no": [
-          "Segnalazione vecchia di 196 giorni: prima di chiamare, verifica che sia ancora disponibile",
+          "Segnalazione vecchia di 197 giorni: prima di chiamare, verifica che sia ancora disponibile",
           "Presenze non verificate — controllare Transfermarkt",
           "33 anni — poco margine, nessun bonus lista giovani",
           "Notizia datata — disponibilità da ricontrollare"
         ],
-        "action": "Da riverificare — segnalazione di 196 giorni fa"
+        "action": "Da riverificare — segnalazione di 197 giorni fa"
       }
     },
     {
@@ -11875,7 +11876,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 81,
+      "signal_age_days": 82,
       "assessment": {
         "yes": [
           "Fonte specializzata",
@@ -11968,7 +11969,7 @@
       "contract_expires": "30/06/2027",
       "days_without_contract": 0,
       "stale_free_agent": false,
-      "signal_age_days": 39,
+      "signal_age_days": 40,
       "assessment": {
         "yes": [
           "Fonte specializzata",
@@ -11987,9 +11988,9 @@
   "stats": {
     "total": 129,
     "hot": 9,
-    "warm": 70,
-    "cold": 50,
-    "today": 1,
+    "warm": 69,
+    "cold": 51,
+    "today": 0,
     "svincolati": 63,
     "stale_free_agents": 0,
     "intel_roi": {
@@ -11999,14 +12000,14 @@
       "low": 19,
       "none": 81
     },
-    "tracking_total": 713,
-    "tracking_only": 584,
+    "tracking_total": 709,
+    "tracking_only": 580,
     "publishable": 129,
     "corroborated": 129
   },
-  "last_update": "2026-12-29T23:48:51.874727",
+  "last_update": "2026-12-30T05:53:26.559608",
   "version": "1.0.0",
-  "build": "30f0754",
+  "build": "5c64efd",
   "scoring_version": "SCORE-003",
   "intel_version": "INTEL-001",
   "quality_gate": "identity_complete+corroborated"
